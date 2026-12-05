@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import datetime as dt
 import io
+import json
 import shutil
 import tempfile
 import unittest
@@ -379,6 +380,65 @@ class Build(unittest.TestCase):
         forced = Builder(repo=ROOT, dist=self.dist, cache=self.cache, get=self.web.get,
                          now=T0 + dt.timedelta(days=31, hours=1), min_entries=1, allow_swing=True).run(["complement"])
         self.assertTrue(forced.ok)
+
+    def tif(self, n: int, prefix: str = "tif") -> bytes:
+        return ("[Adblock Plus]\n" + "".join(f"||{prefix}{i}.com^\n" for i in range(n))).encode()
+
+    def test_hagezi_size_changes_are_taken_as_published(self) -> None:
+        self.web.pages[url("phishing-database")] = b"".join(f"db{i}.net\n".encode() for i in range(2000))
+        self.web.pages[url("hagezi-tif")] = self.tif(5000)
+        self.run_build()
+        self.run_build(now=T0 + dt.timedelta(hours=1))      # sets the baseline without HaGeZi
+        self.web.pages[url("hagezi-tif")] = self.tif(2000)  # a 60% cleanup upstream
+        report = self.run_build(now=T0 + dt.timedelta(hours=9))
+        self.assertEqual(report.sources["hagezi-tif"].how, "fetched")
+        self.assertTrue(report.ok, report.builds["all-in-one"].failure)
+        self.assertIn("leaves out hagezi-tif", report.builds["all-in-one"].note)
+        self.assertNotIn("tif3000.com", self.listed("all-in-one"))
+        self.web.pages[url("hagezi-tif")] = self.tif(9000)  # and a big growth
+        report = self.run_build(now=T0 + dt.timedelta(hours=18))
+        self.assertTrue(report.ok, report.builds["all-in-one"].failure)
+        self.assertIn("tif8000.com", self.listed("all-in-one"))
+
+    def test_first_run_without_a_saved_count_starts_one(self) -> None:
+        self.web.pages[url("hagezi-tif")] = self.tif(5000)
+        self.run_build()
+        state = json.loads((self.dist / "state" / "state.json").read_text())
+        del state["build_checked"]                           # as left by the older code
+        (self.dist / "state" / "state.json").write_text(json.dumps(state))
+        self.web.pages[url("hagezi-tif")] = self.tif(2000)
+        report = self.run_build(now=T0 + dt.timedelta(hours=9))
+        self.assertTrue(report.ok, report.builds["all-in-one"].failure)
+        self.assertIn("starting a count", report.builds["all-in-one"].note)
+
+    def test_hagezi_collapse_is_still_refused(self) -> None:
+        self.web.pages[url("hagezi-tif")] = self.tif(5000)
+        self.run_build()
+        self.web.pages[url("hagezi-tif")] = self.tif(100)   # a truncated or broken file
+        report = self.run_build(now=T0 + dt.timedelta(hours=9))
+        self.assertEqual(report.sources["hagezi-tif"].how, "snapshot")
+        self.assertTrue(any("hagezi-tif" in w and "--allow-swing" in w for w in report.warnings))
+        self.assertIn("tif4000.com", self.listed("all-in-one"))
+
+    def test_other_sources_still_trip_the_all_in_one_gate(self) -> None:
+        self.web.pages[url("phishing-database")] = b"".join(f"db{i}.net\n".encode() for i in range(2000))
+        self.web.pages[url("hagezi-tif")] = self.tif(50000)
+        self.run_build()
+        self.run_build(now=T0 + dt.timedelta(hours=1))
+        self.web.pages[url("phishing-database")] = FetchError("HTTP Error 503")
+        report = self.run_build(now=T0 + dt.timedelta(days=8))   # past its max_stale
+        self.assertFalse(report.builds["all-in-one"].published)
+        self.assertIn("without hagezi-tif", report.builds["all-in-one"].failure)
+
+    def test_losing_hagezi_still_trips_the_all_in_one_gate(self) -> None:
+        self.web.pages[url("hagezi-tif")] = self.tif(5000)
+        self.run_build()
+        self.run_build(now=T0 + dt.timedelta(hours=1))
+        self.web.pages[url("hagezi-tif")] = FetchError("HTTP Error 503")
+        report = self.run_build(now=T0 + dt.timedelta(days=8))   # past its max_stale
+        self.assertFalse(report.builds["all-in-one"].published)
+        self.assertIn("change", report.builds["all-in-one"].failure)
+        self.assertNotIn("without", report.builds["all-in-one"].failure)
 
     def test_approved_source_without_settings_is_refused(self) -> None:
         reg = lic.load()

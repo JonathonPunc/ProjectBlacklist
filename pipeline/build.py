@@ -44,6 +44,7 @@ MIN_ENTRIES = 50
 BUILD_SWING = 0.30          # a build may not grow or shrink more than this between runs
 SMALL_BUILD = 1_000         # below this size, allow a larger swing
 SMALL_SWING = 0.75
+TRUSTED_COLLAPSE = 0.90     # a size-trusted source that shrinks more than this is a broken file
 # The all-in-one list is mostly HaGeZi TIF, which HaGeZi already publishes in
 # dnsmasq, Unbound and RPZ form. Re-hosting those at 70-95 MiB each, three times
 # a day, isn't worth the churn, so all-in-one ships the formats most people use.
@@ -153,19 +154,22 @@ class Builder:
             rep.notes.append("fetch returned no entries")
             return None
         prev = state.source_counts.get(feed.source_id)
+        n, what = len(parsed.entries), ""
         if feed.swing_limit is not None and prev:
-            change = abs(len(parsed.entries) - prev) / prev
+            change = abs(n - prev) / prev
             if change > feed.swing_limit:
-                what = (f"{prev} -> {len(parsed.entries)} entries "
-                        f"({change:.0%} change, limit {feed.swing_limit:.0%})")
-                if not self.allow_swing:
-                    rep.notes.append(f"rejected: {what}")
-                    # Loud, because the saved copy only lasts max_stale: a real change
-                    # needs someone to look and re-run with --allow-swing.
-                    self.report.warnings.append(f"{feed.source_id}: size change rejected, {what}; "
-                                                "re-run with --allow-swing if it is genuine")
-                    return None
-                rep.notes.append(f"accepted with --allow-swing: {what}")
+                what = f"{prev} -> {n} entries ({change:.0%} change, limit {feed.swing_limit:.0%})"
+        elif feed.size_trusted and prev and n < prev * (1 - TRUSTED_COLLAPSE):
+            what = f"{prev} -> {n} entries (shrank {1 - n / prev:.0%}, more than a real cleanup would)"
+        if what:
+            if not self.allow_swing:
+                rep.notes.append(f"rejected: {what}")
+                # Loud, because the saved copy only lasts max_stale: a real change
+                # needs someone to look and re-run with --allow-swing.
+                self.report.warnings.append(f"{feed.source_id}: size change rejected, {what}; "
+                                            "re-run with --allow-swing if it is genuine")
+                return None
+            rep.notes.append(f"accepted with --allow-swing: {what}")
         state.mark_fetched(feed.source_id, self.now)
         state.source_counts[feed.source_id] = len(parsed.entries)
         return parsed.entries
@@ -229,24 +233,39 @@ class Builder:
             f"Report false positives: {ISSUES}",
         ]
 
-    def _gate(self, build: str, hosts: set[str], present: list[str], state: State, rep: BuildReport) -> str:
+    def _gate(self, build: str, hosts: set[str], checked: set[str], present: list[str],
+              state: State, rep: BuildReport) -> str:
+        """Why the build mustn't be published, or "". `checked` is the build
+        without its size-trusted sources, which is what the swing check compares
+        while all of those sources are still there."""
         if build in NO_GATES:
             return ""
         if len(hosts) < self.min_entries:
             return f"only {len(hosts)} entries (minimum {self.min_entries})"
-        prev = state.build_counts.get(build)
+        prev, n = state.build_counts.get(build), len(hosts)
         before = set(state.build_sources.get(build, ()))
         added = sorted(set(present) - before)
+        trusted = sorted(s for s in present if FEEDS[s].size_trusted)
+        lost_trusted = any(FEEDS[s].size_trusted for s in before - set(present))
         if before and added and before <= set(present):
             # A source joined (or came back) and none went missing: growth is expected.
             rep.note = f"swing check skipped: new source(s) {', '.join(added)}"
         elif self.allow_swing:
             rep.note = "swing check skipped: --allow-swing"
+        elif trusted and not lost_trusted and build not in state.build_checked:
+            # Nothing to compare yet (the first run that keeps this count).
+            rep.note = f"swing check skipped: starting a count without {', '.join(trusted)}"
         elif prev:
+            without = ""
+            # Losing a trusted source altogether still compares the whole build.
+            if trusted and not lost_trusted:
+                prev, n = state.build_checked[build], len(checked)
+                without = f" without {', '.join(trusted)}"
+                rep.note = f"swing check leaves out {', '.join(trusted)}"
             limit = SMALL_SWING if prev < SMALL_BUILD else BUILD_SWING
-            change = abs(len(hosts) - prev) / prev
+            change = abs(n - prev) / prev if prev else 0.0
             if change > limit:
-                return f"{prev} -> {len(hosts)} entries ({change:.0%} change, limit {limit:.0%})"
+                return f"{prev} -> {n} entries{without} ({change:.0%} change, limit {limit:.0%})"
         return ""
 
     def _write(self, build: str, hosts: set[str], used: list[str], guard: Guard, rep: BuildReport) -> str:
@@ -332,12 +351,18 @@ class Builder:
             for s in self.reg.feeding(build):
                 hosts |= kept.get(s.id, set())
             present = sorted(s.id for s in self.reg.feeding(build) if s.id in kept)
+            checked: set[str] = set()
+            for s in self.reg.feeding(build):
+                if not FEEDS[s.id].size_trusted:
+                    checked |= kept.get(s.id, set())
             rep.entries = len(hosts)
-            rep.failure = self._gate(build, hosts, present, state, rep) or self._write(build, hosts, present, guard, rep)
+            rep.failure = (self._gate(build, hosts, checked, present, state, rep)
+                           or self._write(build, hosts, present, guard, rep))
             if not rep.failure:
                 rep.published = True
                 state.build_counts[build] = len(hosts)
                 state.build_sources[build] = present
+                state.build_checked[build] = len(checked)
 
         state.save()
         (self.dist / "README.md").write_text(dist_readme(self.reg, state, self.now), encoding="utf-8")

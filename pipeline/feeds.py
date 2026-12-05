@@ -28,6 +28,10 @@ class Feed:
     tranco_limit: int = 10_000
     # Reject a mirror fetch whose entry count moves more than this vs the last good one.
     swing_limit: float | None = 0.3
+    # Take the maintainer's size changes as they come: no swing check on this
+    # source, and its hosts are left out of the swing check of the builds it
+    # feeds. A fetch that shrinks by more than 90% is still refused as broken.
+    size_trusted: bool = False
     # Reject a fetch where more than this share of lines don't parse (an HTML error page, say).
     max_junk: float = 0.10
 
@@ -44,8 +48,11 @@ FEEDS: dict[str, Feed] = {f.source_id: f for f in (
     # CERT Polska entries stay listed for 6 months upstream, so an old copy is still useful.
     # 50 minutes, not an hour, so a scheduled run that starts a little late still fetches it.
     Feed("cert-pl", "domains", "mirror", min_interval=timedelta(minutes=50), max_stale=timedelta(days=30)),
-    # HaGeZi's list header says "Expires: 8 hours".
-    Feed("hagezi-tif", "abp", "mirror", min_interval=timedelta(hours=8), max_stale=timedelta(days=7)),
+    # HaGeZi's list header says "Expires: 8 hours". HaGeZi reshapes the list
+    # now and then (2.17M -> 0.87M in Dec 2026, when gambling got its own list),
+    # so its size is the maintainer's call, not something we gate.
+    Feed("hagezi-tif", "abp", "mirror", min_interval=timedelta(hours=8), max_stale=timedelta(days=7),
+         swing_limit=None, size_trusted=True),
     Feed("phishing-database", "domains", "mirror", min_interval=timedelta(hours=8), max_stale=timedelta(days=7)),
     # PhishDestroy's own finds. Aggressive (it lists some popular real sites), so
     # it gets the same top-1M popular-site check as the unvetted feeds.

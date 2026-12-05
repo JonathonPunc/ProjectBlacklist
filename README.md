@@ -14,7 +14,7 @@ published within minutes of a maintainer adding it to the allowlist.
 | List | What's in it | Rebuilt | Licence |
 | --- | --- | --- | --- |
 | **complement** | Fresh feeds only (phishunt, CERT Polska, our own entries). Small and quick to refresh. Meant to run *alongside* [HaGeZi TIF](https://github.com/hagezi/dns-blocklists). | hourly | CC0 (public domain) |
-| **all-in-one** | complement plus HaGeZi TIF, PhishDestroy's Destroylist and Phishing.Database, for one URL that covers it all. Large (~1.7 million entries), so Adblock, hosts and plain-domain formats only. | every 8 hours | GPL-3.0 |
+| **all-in-one** | complement plus HaGeZi TIF, PhishDestroy's Destroylist and Phishing.Database, for one URL that covers it all. Large (~1.1 million entries), so Adblock, hosts and plain-domain formats only. | every 8 hours | GPL-3.0 |
 | **early-warning** *(experimental)* | Hosts whose brand-new TLS certificates look like a brand's login page (`paypal-login-verify.com`, `fасebook` written with Cyrillic letters), often before anyone has reported them. Expect more mistakes than the other lists. | hourly | CC0 (public domain) |
 
 Use **complement** if you already run HaGeZi TIF, or want something light.
@@ -147,7 +147,11 @@ live sources and publishes nothing. Before anything is published:
   where these lists are served from). Every file is checked against it.
 - **Sanity gates stop bad builds.** A source that returns an error page, or whose
   size jumps or collapses, is set aside and its last good copy used instead. A
-  build that changes by more than 30% isn't published.
+  build that changes by more than 30% isn't published. HaGeZi TIF is the
+  exception: its maintainer reshapes it now and then, so we take its size as
+  published (refusing only a file that shrinks by more than 90%) and leave it out
+  when measuring how much all-in-one changed. Losing HaGeZi altogether still
+  stops the build.
 - **Stale entries expire.** Hosts from the live phishunt feed are kept for 14
   days after they were last reported; early-warning hosts for 14 days.
 - **Sources are fetched politely,** never more often than their maintainers ask.

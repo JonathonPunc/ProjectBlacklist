@@ -35,6 +35,8 @@ class State:
         self.source_counts: dict[str, int] = data.get("source_counts", {})
         self.build_counts: dict[str, int] = data.get("build_counts", {})
         self.build_sources: dict[str, list[str]] = data.get("build_sources", {})
+        # Entry counts of each build without its size-trusted sources (see feeds.Feed).
+        self.build_checked: dict[str, int] = data.get("build_checked", {})
         self.seen: dict[str, dict[str, list[str]]] = data.get("seen", {})
 
     # -- fetch times --------------------------------------------------------
@@ -91,6 +93,7 @@ class State:
         self.dir.mkdir(parents=True, exist_ok=True)
         data = {"version": VERSION, "fetched": self.fetched, "source_counts": self.source_counts,
                 "build_counts": self.build_counts, "build_sources": self.build_sources,
+                "build_checked": self.build_checked,
                 "seen": self.seen}
         tmp = self.path.with_suffix(".tmp")
         tmp.write_text(json.dumps(data, indent=1, sort_keys=True) + "\n", encoding="utf-8")
