@@ -8,10 +8,14 @@ scores every hostname (pipeline.lookalike), and:
                      now and on later runs for up to a day, and flagged if the
                      page asks for a password or secret and names the brand
 
+Names that only lead to a registry's catch-all server (pipeline.catchall)
+were never registered, so they're skipped, and dropped if already held.
+
 Flagged hosts stay listed for TTL. To measure how well this works, each run
-also notes when a flagged host later shows up in one of the other feeds
-(phishunt, CERT Polska, HaGeZi, ...) and how much earlier we had it. Hosts
-that never show up there aren't necessarily wrong: those feeds miss plenty.
+also notes when a flagged host shows up in one of the other feeds (phishunt,
+CERT Polska, HaGeZi, ...): already there when we flagged it, or later, and
+then how much later. Hosts that never show up there aren't necessarily wrong:
+those feeds miss plenty.
 
 State lives in state/early-warning.json on the dist branch.
 """
@@ -27,7 +31,7 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from . import ct, pagecheck
+from . import catchall, ct, pagecheck
 from .fetch import FetchError, Getter, cached
 from .seen import SeenDomains
 from .hosts import ancestors, normalize
@@ -91,7 +95,8 @@ class Result:
 class EarlyWarning:
     def __init__(self, *, dist: Path, cache: Path, get: Getter, detector: Detector,
                  now: dt.datetime, page_get: pagecheck.PageGetter | None = None,
-                 clock: Callable[[], float] = time.monotonic, seen: SeenDomains | None = None) -> None:
+                 clock: Callable[[], float] = time.monotonic, seen: SeenDomains | None = None,
+                 resolve: catchall.Resolver | None = None) -> None:
         self.path = dist / "state" / "early-warning.json"
         self.cache, self.get, self.det, self.now = cache, get, detector, now
         self.page_get = page_get or pagecheck.fetch_page
@@ -101,6 +106,8 @@ class EarlyWarning:
         self.cursors: dict[str, int] = data.get("cursors", {})
         self.pending: dict[str, dict] = data.get("pending", {})
         self.flagged: dict[str, dict] = data.get("flagged", {})
+        self.catchall = catchall.CatchAll(detector.psl, resolve or catchall.resolve,
+                                          data.get("catchall", {}), now)
 
     # -- certificates -------------------------------------------------------
     def _new_names(self, notes: list[str]) -> tuple[set[str], int]:
@@ -166,6 +173,19 @@ class EarlyWarning:
             return [brand.lower()]
         return [brand.lower(), *b.strong, *b.weak]
 
+    def _password_counts(self, host: str) -> bool:
+        """False when every brand name in host is a service that signs in
+        without a password (WhatsApp, Telegram)."""
+        flat = host.replace("-", "")
+        named = {t for t in self.det.strong if t not in self.det.short and t in flat}
+        return not named or not named <= self.det.no_password_login
+
+    def _page_proof(self, host: str, f: dict) -> bool:
+        """f was flagged on what its page asked for, by the current rules."""
+        return any(r.startswith("page asks") and
+                   (self._password_counts(host) or not r.startswith("page asks for a password"))
+                   for r in f.get("reasons", []))
+
     def _owned(self, host: str) -> bool:
         reg = self.det.psl.registrable(host, private=False)
         return self.det.owns(reg) if reg else False
@@ -191,7 +211,8 @@ class EarlyWarning:
             p["last"] = _iso(self.now)
             if page is None:
                 continue
-            kind, why = pagecheck.verdict(page, self._terms(p["brand"]), self._owned)
+            kind, why = pagecheck.verdict(page, self._terms(p["brand"]), self._owned,
+                                          password_counts=self._password_counts(host))
             if kind == "phish":
                 self._flag(host, p["score"] + 2, p["reasons"] + [why], first=p["first"])
                 del self.pending[host]
@@ -204,19 +225,31 @@ class EarlyWarning:
         """Apply detector changes to names already held, not just new ones.
 
         A name now on a brand's own domain (one added to brands.toml, say) is
-        dropped. A name flagged on its name alone that no longer scores FLAG
-        goes back for a page check, unless another feed has since listed it."""
+        dropped. A name that no longer scores FLAG, and whose page didn't
+        prove it by the current rules, goes back for a page check, unless
+        another feed has since listed it."""
         self.pending = {h: p for h, p in self.pending.items() if self.det.score(h) is not None}
         for host, f in list(self.flagged.items()):
             s = self.det.score(host)
             if s is None:
                 del self.flagged[host]
-            elif (s.score < FLAG and not f.get("confirmed")
-                  and not any(r.startswith("page asks") for r in f.get("reasons", []))):
+            elif s.score < FLAG and not f.get("confirmed") and not self._page_proof(host, f):
                 del self.flagged[host]
                 if s.score == FLAG - 1:
                     self.pending[host] = {"first": _iso(self.now), "last": _iso(self.now), "tries": 0,
                                           "score": s.score, "reasons": s.reasons, "brand": s.brand}
+
+    def _drop_unregistered(self) -> int:
+        """Drop held names that only lead to a catch-all, and mark the rest
+        under a catch-all ending as registered so they aren't looked up again."""
+        held = {**self.pending, **self.flagged}
+        junk, real = self.catchall.unregistered(h for h, f in held.items() if not f.get("registered"))
+        for h in real:
+            held[h]["registered"] = True
+        for h in junk:
+            self.flagged.pop(h, None)
+            self.pending.pop(h, None)
+        return len(junk)
 
     def _flag(self, host: str, score: int, reasons: list[str], *, first: str | None = None) -> None:
         if host not in self.flagged:
@@ -238,13 +271,16 @@ class EarlyWarning:
         flagged = list(self.flagged.values())
         conf = [f for f in flagged if f.get("confirmed")]
         lead = [(_parse(f["confirmed"]["at"]) - _parse(f["flagged"])).total_seconds() / 3600 for f in conf]
+        ahead = [h for h in lead if h > 0]           # confirmed the run we flagged it: already there
         return {"listed": len(flagged), "pending page check": len(self.pending),
-                "later seen in other feeds": len(conf),
-                "median hours ahead": round(statistics.median(lead), 1) if lead else None}
+                "already in other feeds": len(lead) - len(ahead),
+                "later seen in other feeds": len(ahead),
+                "median hours ahead": round(statistics.median(ahead), 1) if ahead else None}
 
     def run(self) -> Result:
         notes: list[str] = []
         self._rescore()
+        dropped = self._drop_unregistered()
         names, certs = self._new_names(notes)
         hosts = {normalize(n[2:] if n.startswith("*.") else n) for n in names}
         hosts.discard(None)
@@ -256,23 +292,30 @@ class EarlyWarning:
                 if r:
                     reg_of[h] = r
             new_regs = self.seen.add(reg_of.values())
-        new_flags = new_pending = 0
+        candidates = []
         for h in hosts:
             if h in self.flagged:
                 continue
             s = self.det.score(h)
-            if s is None:
+            if s is not None and (s.score >= FLAG or (s.score == FLAG - 1 and h not in self.pending)):
+                candidates.append((h, s))
+        junk, real = self.catchall.unregistered(h for h, _ in candidates)
+        new_flags = new_pending = 0
+        for h, s in candidates:
+            if h in junk:
                 continue
             if s.score >= FLAG:
                 self._flag(h, s.score, s.reasons)
                 self.pending.pop(h, None)
                 new_flags += 1
-            elif s.score == FLAG - 1 and h not in self.pending:
+            else:
                 self.pending[h] = {"first": _iso(self.now), "last": _iso(self.now), "tries": 0,
                                    "score": s.score, "reasons": s.reasons, "brand": s.brand}
                 if h in reg_of:
                     self.pending[h]["new_domain"] = reg_of[h] in new_regs
                 new_pending += 1
+            if h in real:
+                (self.flagged.get(h) or self.pending[h])["registered"] = True
         before = len(self.flagged)
         checked = self._check_pages(notes)
         by_page = len(self.flagged) - before
@@ -282,6 +325,10 @@ class EarlyWarning:
                         if p["tries"] < MAX_TRIES and self.now - _parse(p["first"]) <= PENDING_FOR}
         notes.insert(0, f"{certs:,} new certificates, {len(hosts):,} names: {new_flags} flagged by name, "
                         f"{new_pending} borderline, {checked} pages checked, {by_page} flagged by page")
+        if junk or dropped:
+            traps = sorted(e for e, k in self.catchall.known.items() if k["ips"])
+            notes.append(f"catch-all endings ({', '.join(traps)}): skipped {len(junk):,} new names "
+                         f"and dropped {dropped:,} held ones that nobody registered")
         if self.seen is not None:
             regs = set(reg_of.values())
             warm = "" if self.seen.warm else " (still warming up: most look new for the first 60 days)"
@@ -292,7 +339,8 @@ class EarlyWarning:
 
     def save(self) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        data = {"cursors": self.cursors, "pending": self.pending, "flagged": self.flagged}
+        data = {"cursors": self.cursors, "pending": self.pending, "flagged": self.flagged,
+                "catchall": self.catchall.known}
         tmp = self.path.with_suffix(".tmp")
         tmp.write_text(json.dumps(data, indent=1, sort_keys=True) + "\n", encoding="utf-8")
         tmp.replace(self.path)

@@ -111,6 +111,7 @@ class Detector:
         self.keywords = {k.replace("-", "") for k in config.get("keywords", ())}
         self.risky_tlds = set(config.get("risky_tlds", ()))
         self.tunnel_words = set(config.get("tunnel_words", ()))
+        self.no_password_login = set(config.get("no_password_login", ()))
         nb = sorted(config.get("not_brands", ()), key=len, reverse=True)
         self._not_brands = re.compile("|".join(map(re.escape, nb))) if nb else None
         self.owned = {d for b in self.brands for d in b.domains}

@@ -13,6 +13,7 @@ from pathlib import Path
 from licensing import registry as lic
 
 from . import formats
+from .catchall import Resolver
 from .feeds import FEEDS, Feed
 from .fetch import FetchError, Getter, cached
 from .early import EarlyWarning
@@ -105,10 +106,12 @@ class Builder:
     def __init__(self, *, repo: Path, dist: Path, cache: Path, get: Getter,
                  now: dt.datetime | None = None, registry: lic.Registry | None = None,
                  min_entries: int = MIN_ENTRIES, allow_swing: bool = False,
-                 page_get: PageGetter | None = None, seen: Path | None = None) -> None:
+                 page_get: PageGetter | None = None, seen: Path | None = None,
+                 resolve: Resolver | None = None) -> None:
         self.repo, self.dist, self.cache, self.get = repo, dist, cache, get
         self.seen = seen                              # directory for the early-warning domain memory
         self.page_get = page_get
+        self.resolve = resolve                        # DNS lookups for the catch-all check
         self.early: EarlyWarning | None = None
         self.min_entries = min_entries
         self.allow_swing = allow_swing
@@ -173,7 +176,8 @@ class Builder:
             det = Detector.load(self.repo / "data" / "brands.toml", self.guard.psl)
             memory = SeenDomains(self.seen, self.now) if self.seen else None
             self.early = EarlyWarning(dist=self.dist, cache=self.cache, get=self.get, detector=det,
-                                      now=self.now, page_get=self.page_get, seen=memory)
+                                      now=self.now, page_get=self.page_get, seen=memory,
+                                      resolve=self.resolve)
             result = self.early.run()
             rep.how = "scanned"
             rep.notes += result.notes

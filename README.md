@@ -113,16 +113,22 @@ brands in [`data/brands.toml`](data/brands.toml):
 Names that score high are listed straight away. Borderline ones get their home
 page checked, now and over the next day, and are listed only if the page asks
 for a password or a secret (card number, recovery phrase) and names the brand.
+WhatsApp and Telegram don't sign in with a password, so for names built on
+theirs a password box isn't enough; the page has to ask for a code or secret.
 Names on domains we have never seen a certificate for (most likely just
 registered) are checked first; the detector remembers every domain it has seen
 for at least 60 days, privately, and uses that only to order the checks.
 Hosts on a brand's own domains, popular sites and the allowlist are never
-listed. Entries stay for 14 days.
+listed. Neither are names nobody registered: some domain endings (.ph, for
+one) send every unregistered name to a parking server that gets a certificate
+for whatever name it's asked for, so we skip names that lead only there.
+Entries stay for 14 days.
 
-Each run also records when an early-warning host later shows up in one of the
-other feeds, and how many hours earlier we had it; the numbers are in each
-run's summary. A host that never shows up there isn't necessarily a mistake,
-because those feeds miss plenty, so it's a lower bound on how often we're right.
+Each run also records which early-warning hosts show up in one of the other
+feeds: how many were already there when we flagged them, how many turned up
+later, and how many hours earlier we had those; the numbers are in each run's
+summary. A host that never shows up there isn't necessarily a mistake, because
+those feeds miss plenty, so it's a lower bound on how often we're right.
 
 ## How it's built
 

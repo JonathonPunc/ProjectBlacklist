@@ -13,7 +13,7 @@ import unittest
 from unittest import mock
 from pathlib import Path
 
-from pipeline import ct, early, pagecheck, seen
+from pipeline import catchall, ct, early, pagecheck, seen
 from pipeline.seen import SeenDomains
 from pipeline.build import PSL_URL, TRANCO_URL, Builder
 from pipeline.fetch import FetchError
@@ -27,6 +27,7 @@ CONFIG = {
     "keywords": ["login", "verify", "secure", "account", "wallet"],
     "risky_tlds": ["top"],
     "tunnel_words": ["vpn", "vless"],
+    "no_password_login": ["whatsapp"],
     "not_brands": ["finance", "enpass", "applied"],
     "brand": [
         {"name": "PayPal", "strong": ["paypal"], "domains": ["paypal.com"]},
@@ -34,7 +35,7 @@ CONFIG = {
          "domains": ["apple.com", "icloud.com"]},
         {"name": "Discord", "strong": ["discord"], "domains": ["discord.com"]},
         {"name": "Binance", "strong": ["binance"], "domains": ["binance.com"]},
-        {"name": "Meta", "strong": ["facebook"], "domains": ["facebook.com"]},
+        {"name": "Meta", "strong": ["facebook", "whatsapp"], "domains": ["facebook.com"]},
         {"name": "DHL", "strong": ["dhl"], "domains": ["dhl.com", "dhlparcel.nl", "cloud.com"]},
         {"name": "Chase", "weak": ["chase"], "domains": ["chase.com"]},
         {"name": "E-ZPass", "strong": ["ezpass"], "domains": []},
@@ -170,6 +171,13 @@ class PageCheck(unittest.TestCase):
         self.assertEqual(pagecheck.verdict(pagecheck.Page("x.top", '<input type="password">'),
                                            ["paypal"], self.owned)[0], "none")
 
+    def test_password_alone_does_not_count_when_told(self) -> None:
+        tool = pagecheck.Page("x.top", '<title>WhatsApp sender</title><input type="password">')
+        code = pagecheck.Page("x.top", "<title>WhatsApp</title><p>Enter your verification code</p>")
+        self.assertEqual(pagecheck.verdict(tool, ["whatsapp"], self.owned)[0], "phish")
+        self.assertEqual(pagecheck.verdict(tool, ["whatsapp"], self.owned, password_counts=False)[0], "none")
+        self.assertEqual(pagecheck.verdict(code, ["whatsapp"], self.owned, password_counts=False)[0], "phish")
+
 
 # -------------------------------------------------------------- early ---
 
@@ -196,6 +204,8 @@ class FakeCT:
         self.pages: dict[str, pagecheck.Page | None] = {}
         self.calls: list[str] = []
         self.page_calls: list[str] = []
+        self.dns: dict[str, frozenset[str] | None] = {}    # exact names, or "*.ending" for a catch-all
+        self.lookups: list[str] = []
 
     def get(self, u: str) -> bytes:
         self.calls.append(u)
@@ -219,6 +229,17 @@ class FakeCT:
         self.page_calls.append(host)
         return self.pages.get(host)
 
+    def resolve(self, host: str) -> frozenset[str] | None:
+        self.lookups.append(host)
+        if host in self.dns:
+            return self.dns[host]
+        labels = host.split(".")
+        for i in range(1, len(labels)):
+            wild = "*." + ".".join(labels[i:])
+            if wild in self.dns:
+                return self.dns[wild]
+        return None
+
 
 class EarlyWarningTests(unittest.TestCase):
     def setUp(self) -> None:
@@ -231,7 +252,8 @@ class EarlyWarningTests(unittest.TestCase):
 
     def ew(self, now: dt.datetime) -> early.EarlyWarning:
         return early.EarlyWarning(dist=self.dist, cache=self.cache, get=self.web.get,
-                                  detector=detector(), now=now, page_get=self.web.page)
+                                  detector=detector(), now=now, page_get=self.web.page,
+                                  resolve=self.web.resolve)
 
     def run_once(self, now: dt.datetime) -> early.Result:
         e = self.ew(now)
@@ -255,7 +277,7 @@ class EarlyWarningTests(unittest.TestCase):
         with mock.patch.object(early, "CT_CHUNK", 1):
             e = early.EarlyWarning(dist=self.dist, cache=self.cache, get=self.web.get, detector=detector(),
                                    now=T0 + dt.timedelta(hours=1), page_get=self.web.page,
-                                   clock=lambda: next(ticks))
+                                   resolve=self.web.resolve, clock=lambda: next(ticks))
             r = e.run()
             e.save()
         self.assertEqual(r.hosts, {"paypal-login-verify.com"})
@@ -347,6 +369,62 @@ class EarlyWarningTests(unittest.TestCase):
         r = self.run_once(t + early.TTL + dt.timedelta(hours=1))
         self.assertEqual(r.hosts, set())
 
+    def test_already_listed_elsewhere_is_not_counted_as_ahead(self) -> None:
+        self.run_once(T0)
+        self.web.size = 3 * ct.TILE
+        self.web.tiles[2] = names_tile([["paypal-login-verify.com"], ["facebook-login-verify.com"]])
+        e = self.ew(T0 + dt.timedelta(minutes=30))
+        e.run()
+        e.confirm({"hagezi-tif": {"facebook-login-verify.com"}})          # the same run: no lead
+        stats = e._stats()
+        self.assertEqual((stats["already in other feeds"], stats["later seen in other feeds"]), (1, 0))
+        self.assertIsNone(stats["median hours ahead"])
+
+    def test_unregistered_names_under_a_catch_all_are_skipped(self) -> None:
+        self.run_once(T0)
+        path = self.dist / "state" / "early-warning.json"
+        state = json.loads(path.read_text())
+        old = {"first": early._iso(T0), "flagged": early._iso(T0), "score": 5, "reasons": []}
+        state["flagged"] = {"4facebook-login-verify.ph": old, "paypal-login-verify.com": old}
+        path.write_text(json.dumps(state))
+        self.web.dns = {"*.ph": frozenset({"162.4.84.242"}),             # the registry's parking server
+                        "paypal-secure-login.ph": frozenset({"203.0.113.9"}),   # really registered
+                        "paypal-login-verify.com": frozenset({"203.0.113.7"})}
+        self.web.size = 3 * ct.TILE
+        self.web.tiles[2] = names_tile([["facebook-login-verify.ph"], ["www.facebook-login-verify.com.ph"],
+                                        ["paypal-secure-login.ph"], ["facebook-login-verify.top"]])
+        r = self.run_once(T0 + dt.timedelta(minutes=30))
+        self.assertEqual(r.hosts, {"paypal-login-verify.com", "paypal-secure-login.ph", "facebook-login-verify.top"})
+        self.assertTrue(any("skipped 2 new names and dropped 1 held" in n for n in r.notes), r.notes)
+        state = json.loads(path.read_text())
+        self.assertTrue(state["flagged"]["paypal-secure-login.ph"]["registered"])
+        self.assertEqual(state["catchall"]["ph"]["ips"], ["162.4.84.242"])
+        self.assertEqual(state["catchall"]["top"]["ips"], [])
+        self.assertNotIn("paypal-login-verify.com", self.web.lookups)    # .com isn't a catch-all
+        self.web.lookups.clear()
+        self.run_once(T0 + dt.timedelta(hours=1))                       # endings and registered names remembered
+        self.assertEqual(self.web.lookups, [])
+
+    def test_password_box_alone_does_not_flag_a_whatsapp_tool(self) -> None:
+        self.run_once(T0)
+        path = self.dist / "state" / "early-warning.json"
+        state = json.loads(path.read_text())
+        def by_page(term: str) -> dict:
+            return {"first": early._iso(T0), "flagged": early._iso(T0), "score": 5,
+                    "reasons": ["brand Meta", f"page asks for a password and names {term}"]}
+        state["flagged"] = {"whatsapp-gifts.com": by_page("whatsapp"), "facebook-gifts.com": by_page("facebook")}
+        path.write_text(json.dumps(state))
+        self.web.pages["whatsapp-gifts.com"] = pagecheck.Page(
+            "whatsapp-gifts.com", "<title>WhatsApp bulk sender</title><input type='password'>")
+        self.web.pages["whatsapp-prizes.com"] = pagecheck.Page(
+            "whatsapp-prizes.com", "<title>WhatsApp</title><p>Enter the verification code we sent</p>")
+        self.web.size = 3 * ct.TILE
+        self.web.tiles[2] = names_tile([["whatsapp-prizes.com"]])
+        r = self.run_once(T0 + dt.timedelta(minutes=30))
+        self.assertEqual(r.hosts, {"facebook-gifts.com", "whatsapp-prizes.com"})
+        self.assertIn("whatsapp-gifts.com", json.loads(path.read_text())["pending"])   # back for a check
+        self.assertIn("whatsapp-gifts.com", self.web.page_calls)
+
     def test_log_failure_keeps_cursor(self) -> None:
         self.run_once(T0)
         self.web.size = 3 * ct.TILE
@@ -370,11 +448,11 @@ class BuilderIntegration(unittest.TestCase):
             web = FakeCT()
             dist, cache = tmp / "dist", tmp / "cache"
             Builder(repo=ROOT, dist=dist, cache=cache, get=web.get, now=T0,
-                    page_get=web.page).run(["early-warning"])
+                    page_get=web.page, resolve=web.resolve).run(["early-warning"])
             web.size = 3 * ct.TILE
             web.tiles[2] = names_tile([["paypal-login-verify.com"]])
             rep = Builder(repo=ROOT, dist=dist, cache=cache, get=web.get, now=T0 + dt.timedelta(minutes=30),
-                          page_get=web.page).run(["early-warning"])
+                          page_get=web.page, resolve=web.resolve).run(["early-warning"])
             self.assertTrue(rep.builds["early-warning"].published, rep.builds["early-warning"].failure)
             text = (dist / "early-warning" / "domains.txt").read_text()
             self.assertIn("\npaypal-login-verify.com\n", text)
@@ -453,7 +531,7 @@ class SeenDomainsTests(unittest.TestCase):
 class SeenInEarlyWarning(EarlyWarningTests):
     def ew(self, now: dt.datetime) -> early.EarlyWarning:
         return early.EarlyWarning(dist=self.dist, cache=self.cache, get=self.web.get, detector=detector(),
-                                  now=now, page_get=self.web.page,
+                                  now=now, page_get=self.web.page, resolve=self.web.resolve,
                                   seen=SeenDomains(self.tmp / "seen", now, bits=1 << 16))
 
     def test_names_on_new_domains_are_checked_first(self) -> None:
@@ -476,3 +554,36 @@ class SeenInEarlyWarning(EarlyWarningTests):
         with mock.patch.object(early, "PAGE_CHECKS", 1):
             self.run_once(T0 + dt.timedelta(hours=3))
         self.assertEqual(self.web.page_calls, ["paypal-mart.com"])
+
+
+class CatchAllTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.web = FakeCT()
+        self.web.dns = {"*.ph": frozenset({"162.4.84.242", "162.4.84.243"}),
+                        "*.workers.dev": frozenset({"104.21.0.1"}),
+                        "shop.paypal-help.ph": frozenset({"162.4.84.242", "198.51.100.4"})}
+        self.psl = PublicSuffixList(PSL_PLUS + "\n// ===BEGIN PRIVATE DOMAINS===\nworkers.dev\n")
+
+    def ca(self, now: dt.datetime = T0, known: dict | None = None) -> catchall.CatchAll:
+        return catchall.CatchAll(self.psl, self.web.resolve, known or {}, now)
+
+    def test_only_names_that_reach_nothing_but_the_catch_all_are_junk(self) -> None:
+        junk, real = self.ca().unregistered(["a.paypal-login.ph", "paypal.com.ph", "shop.paypal-help.ph",
+                                             "paypal-login.workers.dev", "paypal-login.com"])
+        self.assertEqual(junk, {"a.paypal-login.ph", "paypal.com.ph"})
+        self.assertEqual(real, {"shop.paypal-help.ph"})                 # one address of its own
+        self.assertNotIn("paypal-login.workers.dev", self.web.lookups)  # platforms aren't probed
+
+    def test_failed_lookup_is_neither(self) -> None:
+        self.web.dns = {"*.nl": frozenset({"192.0.2.1"}), "gone.nl": None}
+        self.assertEqual(self.ca().unregistered(["gone.nl"]), (set(), set()))
+
+    def test_probe_results_expire(self) -> None:
+        c = self.ca()
+        c.catchalls(["a.ph", "b.com"])
+        self.assertEqual(len(self.web.lookups), 2 * catchall.PROBES)
+        self.web.lookups.clear()
+        self.ca(T0 + dt.timedelta(hours=23), c.known).catchalls(["c.ph", "d.com"])
+        self.assertEqual(self.web.lookups, [])
+        self.ca(T0 + catchall.RECHECK, c.known).catchalls(["c.ph"])
+        self.assertEqual(len(self.web.lookups), catchall.PROBES)

@@ -61,8 +61,12 @@ def fetch_page(host: str, *, timeout: float = 8) -> Page | None:
         return Page(final, data.decode("utf-8", "replace"))
 
 
-def verdict(page: Page, terms: Iterable[str], owned: Callable[[str], bool]) -> tuple[str, str]:
-    """("phish" | "brand-site" | "none", why)."""
+def verdict(page: Page, terms: Iterable[str], owned: Callable[[str], bool], *,
+            password_counts: bool = True) -> tuple[str, str]:
+    """("phish" | "brand-site" | "none", why).
+
+    password_counts=False: a password box alone isn't enough, for a service
+    whose real sign-in doesn't use one."""
     if owned(page.final_host):
         return "brand-site", f"redirects to {page.final_host}"
     if not page.html:
@@ -70,7 +74,7 @@ def verdict(page: Page, terms: Iterable[str], owned: Callable[[str], bool]) -> t
     title = " ".join(_TITLE.findall(page.html)).lower()
     text = _TAGS.sub(" ", page.html).lower()
     named = next((t for t in terms if t and (t in title or t in text)), "")
-    asks = "a password" if _PASSWORD.search(page.html) else ""
+    asks = "a password" if password_counts and _PASSWORD.search(page.html) else ""
     if not asks:
         m = _SECRET.search(text)
         asks = f"\"{m.group().lower()}\"" if m else ""

@@ -36,6 +36,13 @@ not_brands = [
 # domain to slip past network filters, not phishing pages. Not flagged.
 tunnel_words = ["vpn", "vless", "vmess", "trojan", "v2ray", "xray", "ssh", "proxy", "tunnel", "socks"]
 
+# Services whose real sign-in never asks for a password: WhatsApp and Telegram
+# send a code to your phone. A page with a password box on a host named after
+# one of these is nearly always a tool built on it (a bulk sender, a chatbot or
+# support dashboard), not a copy of its login, so for these hosts the page
+# check needs a request for a code, recovery phrase or the like instead.
+no_password_login = ["whatsapp", "telegram"]
+
 # Top-level domains where abuse is far above average (Interisle and Spamhaus
 # reports). Being on one adds a little to the score; on its own it means nothing.
 risky_tlds = [
