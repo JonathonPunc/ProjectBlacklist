@@ -1,0 +1,7266 @@
+{
+ "build_checked": {
+  "all-in-one": 351079,
+  "complement": 129064,
+  "early-warning": 10464
+ },
+ "build_counts": {
+  "all-in-one": 1138004,
+  "complement": 129064,
+  "early-warning": 10464
+ },
+ "build_sources": {
+  "all-in-one": [
+   "cert-pl",
+   "destroylist",
+   "hagezi-tif",
+   "phishunt",
+   "projectblacklist"
+  ],
+  "complement": [
+   "cert-pl",
+   "phishunt",
+   "projectblacklist"
+  ],
+  "early-warning": [
+   "ct-lookalikes"
+  ]
+ },
+ "fetched": {
+  "cert-pl": "2026-12-05T18:00:41Z",
+  "destroylist": "2026-12-05T10:27:12Z",
+  "hagezi-tif": "2026-12-05T11:52:02Z",
+  "phishunt": "2026-12-05T18:00:41Z"
+ },
+ "seen": {
+  "phishunt": {
+   "098432-kraken.com": [
+    "2026-11-24T05:53:41Z",
+    "2026-11-24T11:00:44Z"
+   ],
+   "098532-kraken.com": [
+    "2026-11-28T18:00:44Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "108-174-1-78.fwd.paypal-com-aspi-dll.us": [
+    "2026-11-17T07:42:56Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "18274-coinbase.com": [
+    "2026-12-03T06:00:50Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "18kraken.cc": [
+    "2026-12-01T23:00:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "1920489-coinbase.com": [
+    "2026-11-24T18:00:41Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "19349144-coinbase.com": [
+    "2026-11-26T18:00:40Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "199281-coinbase.com": [
+    "2026-11-15T17:45:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "2017-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "21839-coinbase.com": [
+    "2026-11-20T18:00:44Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "2krn-kraken.com": [
+    "2026-11-25T00:00:51Z",
+    "2026-11-25T12:00:52Z"
+   ],
+   "2rzl.paypal-support.antimoney-laundering.org": [
+    "2026-11-28T06:00:47Z",
+    "2026-11-28T06:00:47Z"
+   ],
+   "3-trustwallet.com": [
+    "2026-12-05T16:00:39Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "30ee17940a1b0dec.netflix.memberaccess-recovery.40-113-33-046.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "30ee17940a1b0dec.www.netflix.memberaccess-recovery.40-113-33-046.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "31719-coinbase.com": [
+    "2026-12-01T06:00:52Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "3177550-coinbase.com": [
+    "2026-11-17T07:42:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "393845-coinbase.com": [
+    "2026-12-04T00:00:57Z",
+    "2026-12-04T06:00:50Z"
+   ],
+   "5b4f274d-f144-418e-b36a-7f441776a305.8331202-coinbase.com": [
+    "2026-11-26T23:42:45Z",
+    "2026-11-26T23:42:45Z"
+   ],
+   "68eceizabaupowoecheo.paypal.com-securerefund.com.flipd.gg": [
+    "2026-12-03T18:01:08Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "7.zaikan2.account-paypal.antimoney-laundering.org": [
+    "2026-11-28T06:00:47Z",
+    "2026-11-28T06:00:47Z"
+   ],
+   "73a2370016b7.7pc28.account-paypal.antimoney-laundering.org": [
+    "2026-11-27T18:00:56Z",
+    "2026-11-27T18:00:56Z"
+   ],
+   "73a2370016b7.a.12904.account-paypal.antimoney-laundering.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "73a2370016b7.accounts-paypal.antimoney-laundering.org": [
+    "2026-11-27T06:00:42Z",
+    "2026-11-27T06:00:42Z"
+   ],
+   "73a2370016b7.ams.adver.account-paypal.antimoney-laundering.org": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "73a2370016b7.av-udl.account-paypal.antimoney-laundering.org": [
+    "2026-12-02T00:01:02Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "73a2370016b7.cdnjennifer.paypal-updates.antimoney-laundering.org": [
+    "2026-12-05T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "73a2370016b7.d.i37.paypal-updates.antimoney-laundering.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "73a2370016b7.dl1wiki.paypal-updates.antimoney-laundering.org": [
+    "2026-11-25T18:00:42Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "73a2370016b7.dp-dev.account-paypal.antimoney-laundering.org": [
+    "2026-11-27T06:00:42Z",
+    "2026-11-27T11:00:51Z"
+   ],
+   "73a2370016b7.jadwiga.paypal-login.antimoney-laundering.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "73a2370016b7.jforce.paypal-signin.antimoney-laundering.org": [
+    "2026-12-02T06:00:50Z",
+    "2026-12-02T06:00:50Z"
+   ],
+   "73a2370016b7.louie.account-paypal.antimoney-laundering.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "73a2370016b7.lp.web18762.account-paypal.antimoney-laundering.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "73a2370016b7.paypal-account.antimoney-laundering.org": [
+    "2026-11-28T06:00:47Z",
+    "2026-11-28T06:00:47Z"
+   ],
+   "73a2370016b7.pstraining.paypal-password.antimoney-laundering.org": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-04T12:00:53Z"
+   ],
+   "73a2370016b7.web11373.accounts-paypal.antimoney-laundering.org": [
+    "2026-11-23T18:00:48Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "73a2370016b7.wwos-services.paypal-login.antimoney-laundering.org": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-04T06:00:50Z"
+   ],
+   "7e19afoigheiwaiquaji.7bf6jibeeremapaechae.224-157.santander-serfin.com": [
+    "2026-12-03T00:00:53Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "7wcontinental.coinbase-secured.com": [
+    "2026-11-19T18:00:41Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "822312-coinbase.com": [
+    "2026-11-17T20:46:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "8973823-coinbase.com": [
+    "2026-11-20T18:00:44Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "a.12904.account-paypal.antimoney-laundering.org": [
+    "2026-11-17T02:25:55Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "a2zapk.co": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "a2zapk.dev": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "a3.coinbase-secured.com": [
+    "2026-11-27T06:00:42Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "a6c.binance-web.com": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "aadcdn.microsoft-login.cloud": [
+    "2026-11-26T00:00:53Z",
+    "2026-11-26T06:00:43Z"
+   ],
+   "aadcdn.microsoftspros.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "abcrt1-10.anthonyrobbie302rir3.workers.dev": [
+    "2026-11-29T14:00:56Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "account-netflix.top": [
+    "2026-11-26T23:42:45Z",
+    "2026-11-28T23:00:57Z"
+   ],
+   "account-paypal.antimoney-laundering.org": [
+    "2026-11-26T00:00:53Z",
+    "2026-11-26T00:00:53Z"
+   ],
+   "account.microsoft-login.cloud": [
+    "2026-11-26T00:00:53Z",
+    "2026-11-26T06:00:43Z"
+   ],
+   "account.microsoft.signin.resetting.password.21512121.dogsitters.ie": [
+    "2026-11-17T20:46:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "account.microsoftspros.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "accounts-google.playerportalhub.com": [
+    "2026-11-25T14:00:44Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "accounts-google.wallet-veriffy.com": [
+    "2026-11-21T23:50:05Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "accounts.binanceuz.co": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "accounts.google.com.asso-entrautres.fr": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "accounts.google.com.search.er.in": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "accounts.google.taxes2013.com": [
+    "2026-12-01T00:01:12Z",
+    "2026-12-02T06:00:50Z"
+   ],
+   "acct-goog1e.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "achiit.github.io": [
+    "2026-11-17T20:46:59Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "acounts-google.duckdns.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-27T18:00:56Z"
+   ],
+   "adb-viewersv.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "add-tx2-kraken.com": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "admin.bill-netflix-dashboard-account.104-248-114-136.cpanel.site": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "admin.coinbase-backup.com": [
+    "2026-11-26T18:00:40Z",
+    "2026-11-28T06:00:47Z"
+   ],
+   "admin.coinbase-secured.com": [
+    "2026-11-25T18:00:42Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "admin.foroshgahma.com": [
+    "2026-11-17T20:46:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "admin.glallegro.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "admin.google-amazon-tesla.com": [
+    "2026-11-21T12:00:38Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "admin.google-amazon-ultraman.cc": [
+    "2026-11-21T12:00:38Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "admin.kucoinus.my": [
+    "2026-11-18T11:28:50Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "admin.santandercitas.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "admin.ww6.icloudhelp.com": [
+    "2026-12-03T18:01:08Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "adobe-arfwttabzcrorcomluanvggh.pages.dev": [
+    "2026-11-29T17:40:04Z",
+    "2026-11-29T23:57:27Z"
+   ],
+   "adobe-chmvhqeevfrfcygkahnxmwzj.pages.dev": [
+    "2026-11-24T18:00:41Z",
+    "2026-11-24T23:01:08Z"
+   ],
+   "adobe-jnkjwenkgjnwjenkgje.pages.dev": [
+    "2026-11-27T18:00:56Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "adobe-oecikkqwuvaffpyruaysmftz.pages.dev": [
+    "2026-11-29T17:40:04Z",
+    "2026-11-29T23:57:27Z"
+   ],
+   "adobe-pqyahtkljrobfpahivnommhb.pages.dev": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "adobe-pqyncridiiazdyxxvaavchqp.pages.dev": [
+    "2026-11-30T18:01:03Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "adobe-qfbeideqsgarlvrhngmuwxri.pages.dev": [
+    "2026-12-03T18:01:08Z",
+    "2026-12-04T00:00:57Z"
+   ],
+   "adobe-readers.ru": [
+    "2026-11-22T14:00:38Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "adobe-wgebozsnvizgvlastwljtnvr.pages.dev": [
+    "2026-12-05T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "adobe-wxbkjlhqrnebuerlqhvfkmwa.pages.dev": [
+    "2026-12-02T06:00:50Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "adobe-xnhfolowajskuqbycagggwcr.pages.dev": [
+    "2026-11-23T18:00:48Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "adobe-ydqcswvkjjjhkqywhjmkbeve.pages.dev": [
+    "2026-11-29T23:57:27Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "adobe.subscribenet.com": [
+    "2026-11-19T01:15:22Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "adobebasicsstore.shop": [
+    "2026-11-21T18:00:21Z",
+    "2026-11-26T00:00:53Z"
+   ],
+   "adobedocviewer.help": [
+    "2026-11-19T21:00:53Z",
+    "2026-11-22T00:00:47Z"
+   ],
+   "adobefileviewer.dpdns.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "adobegivesthanks.com": [
+    "2026-12-03T00:00:53Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "adobeinstaller-virid.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "adobepdf-online.lat": [
+    "2026-11-26T06:00:43Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "adobeshareonline.icu": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "aeqr3i-10.rheagerard691u9j2.workers.dev": [
+    "2026-11-29T14:00:56Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "aflryvbz.microsoftonline-billing-verification-secured-help.52-234-33-034.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "agiletechsolutionsinc.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ai.binance-web.com": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ai.fifa-careerportal.com": [
+    "2026-11-22T18:00:38Z",
+    "2026-11-26T06:00:43Z"
+   ],
+   "aiapp2.outlook1.cc": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "akc.binance-web.com": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "alibabamobaile.ir": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "alibabasauce.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "alibabatradeonline.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "all-music-spotify-vnzx.netlify.app": [
+    "2026-11-18T20:23:05Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "allegro-lokalnie.bm521.cc": [
+    "2026-11-29T06:00:53Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "allegro.30402010.sbs": [
+    "2026-12-01T00:01:12Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "allegro.59h4hiiii6oo.casa": [
+    "2026-11-27T15:00:55Z",
+    "2026-11-27T18:00:56Z"
+   ],
+   "allegro.78439.sbs": [
+    "2026-11-21T23:50:05Z",
+    "2026-11-22T06:00:42Z"
+   ],
+   "allegro.bdbddb.sbs": [
+    "2026-11-27T21:00:46Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "allegro.bddbdb.sbs": [
+    "2026-11-28T13:00:41Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "allegro.bdddbw.sbs": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "allegro.centrumorientacji.pl": [
+    "2026-11-20T01:17:38Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "allegro.dbbdbdd.sbs": [
+    "2026-12-01T06:00:52Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "allegro.dbdbw.shop": [
+    "2026-11-24T21:16:28Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "allegro.domena788944.shop": [
+    "2026-11-22T01:00:48Z",
+    "2026-11-25T12:00:52Z"
+   ],
+   "allegro.egirls.lat": [
+    "2026-12-05T11:52:02Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "allegro.eofer234.sbs": [
+    "2026-11-24T21:16:28Z",
+    "2026-11-24T23:01:08Z"
+   ],
+   "allegro.eofert92345.cfd": [
+    "2026-11-27T17:00:53Z",
+    "2026-11-27T18:00:56Z"
+   ],
+   "allegro.eofet623452.sbs": [
+    "2026-11-25T21:00:49Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "allegro.eofetta863.cfd": [
+    "2026-11-26T14:00:45Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "allegro.guwno029402.sbs": [
+    "2026-12-04T11:00:55Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "allegro.id53455.shop": [
+    "2026-11-27T07:00:46Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "allegro.jfdaily.sbs": [
+    "2026-11-27T02:00:51Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "allegro.letnie-okazj343653180.sbs": [
+    "2026-11-25T08:00:51Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "allegro.letnie-okazj343653181.sbs": [
+    "2026-11-26T01:01:04Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "allegro.letnie-okazj3953305.cfd": [
+    "2026-11-27T10:00:41Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "allegro.o30303040.sbs": [
+    "2026-11-19T20:26:41Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "allegro.oe63rtaa.cfd": [
+    "2026-11-28T01:24:46Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "allegro.ofe.lol": [
+    "2026-11-22T18:00:38Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegro.ofe24ta.cfd": [
+    "2026-11-27T19:19:46Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "allegro.oferta90382.click": [
+    "2026-12-02T08:46:07Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "allegro.oferta948583902432.cfd": [
+    "2026-11-21T22:00:46Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "allegro.offer7939.shop": [
+    "2026-12-04T11:00:55Z",
+    "2026-12-04T12:00:53Z"
+   ],
+   "allegro.oplackoszyk.sbs": [
+    "2026-11-30T21:12:37Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "allegro.ospwpw.sbs": [
+    "2026-11-28T01:24:46Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "allegro.oswps.sbs": [
+    "2026-11-27T17:00:53Z",
+    "2026-11-27T18:00:56Z"
+   ],
+   "allegro.oswspw.sbs": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "allegro.owsows.sbs": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "allegro.pl-412542.cfd": [
+    "2026-12-04T16:52:53Z",
+    "2026-12-05T00:00:50Z"
+   ],
+   "allegro.pl-643639l4.cfd": [
+    "2026-12-02T19:19:53Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "allegro.pl-oferta-7308-8038-8038-8397.sbs": [
+    "2026-12-04T04:00:51Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "allegro.pl-oferta-7461-3819-3842.sbs": [
+    "2026-11-26T12:41:56Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "allegro.pl-oferta-8208-8028-9028-8039.sbs": [
+    "2026-12-04T13:00:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "allegro.pl-oferta-8938-8038-0982-8938.sbs": [
+    "2026-12-02T22:00:54Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "allegro.pl-oferta-9312-39123-342132-2312.sbs": [
+    "2026-11-30T01:23:52Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "allegro.pl-oferta0953124.cfd": [
+    "2026-12-04T11:00:55Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "allegro.pl-oferta19027150.sbs": [
+    "2026-12-04T19:19:43Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "allegro.pl-oferta802389426.sbs": [
+    "2026-11-30T01:23:52Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "allegro.pl-oferta8219319391.sbs": [
+    "2026-12-03T01:00:50Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "allegro.pl-oferta842165.cfd": [
+    "2026-11-27T02:00:51Z",
+    "2026-11-27T11:00:51Z"
+   ],
+   "allegro.pl-oferta90230982390.cfd": [
+    "2026-11-28T11:00:42Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "allegro.pl-zamow4219821.cfd": [
+    "2026-11-26T16:00:47Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "allegro.post2offer.top": [
+    "2026-12-04T11:00:55Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "allegro.postofferz.top": [
+    "2026-12-05T15:00:40Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "allegro.prod24.top": [
+    "2026-11-26T14:58:02Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "allegro.pspsp.sbs": [
+    "2026-11-24T21:16:28Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "allegro.pwpwpspwsps.sbs": [
+    "2026-12-03T15:01:11Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegro.sdspds.sbs": [
+    "2026-11-27T02:00:51Z",
+    "2026-11-27T18:00:56Z"
+   ],
+   "allegro.shslpskl.top": [
+    "2026-11-25T00:00:51Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegro.sklsklpss.top": [
+    "2026-11-24T23:01:08Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegro.slsaadsss.top": [
+    "2026-11-27T19:19:46Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "allegro.smart-ofert783.sbs": [
+    "2026-11-19T19:00:46Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "allegro.smart-zakupy24h.shop": [
+    "2026-11-19T19:00:46Z",
+    "2026-11-22T11:31:05Z"
+   ],
+   "allegro.spwspw.shop": [
+    "2026-11-24T01:00:50Z",
+    "2026-11-24T05:53:41Z"
+   ],
+   "allegro.stockstar.sbs": [
+    "2026-11-26T23:42:45Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "allegro.support24h.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "allegro.swsasps.shop": [
+    "2026-11-24T01:00:50Z",
+    "2026-11-24T05:53:41Z"
+   ],
+   "allegro.swsws.skin": [
+    "2026-12-02T22:00:54Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "allegro.swswsws.sbs": [
+    "2026-11-26T23:00:42Z",
+    "2026-11-27T06:00:42Z"
+   ],
+   "allegro.uppdw.sbs": [
+    "2026-11-24T04:18:36Z",
+    "2026-11-24T05:53:41Z"
+   ],
+   "allegro.yuwenmi.sbs": [
+    "2026-11-26T23:00:42Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "allegro.zzszs.sbs": [
+    "2026-11-24T21:16:28Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "allegrolokalne.1056804.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "allegrolokalnie.01097978.sbs": [
+    "2026-11-20T19:00:45Z",
+    "2026-11-22T00:00:47Z"
+   ],
+   "allegrolokalnie.049lfm2s8rezerwacja.top": [
+    "2026-11-29T02:00:56Z",
+    "2026-11-29T11:00:51Z"
+   ],
+   "allegrolokalnie.0ferta73618.top": [
+    "2026-11-25T22:00:45Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "allegrolokalnie.17836x872v21n1.click": [
+    "2026-11-23T21:12:20Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "allegrolokalnie.24h0ferttaa-cc.top": [
+    "2026-12-02T23:01:08Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegrolokalnie.302lrf9rezerwacja.top": [
+    "2026-11-27T14:00:54Z",
+    "2026-11-27T18:00:56Z"
+   ],
+   "allegrolokalnie.30402010.sbs": [
+    "2026-12-01T00:01:12Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "allegrolokalnie.4769375930296.cfd": [
+    "2026-11-29T11:00:51Z",
+    "2026-11-29T18:00:59Z"
+   ],
+   "allegrolokalnie.576441gh.top": [
+    "2026-11-23T19:19:43Z",
+    "2026-11-24T11:00:44Z"
+   ],
+   "allegrolokalnie.58733.sbs": [
+    "2026-11-23T19:19:43Z",
+    "2026-11-29T11:00:51Z"
+   ],
+   "allegrolokalnie.612736.cc": [
+    "2026-12-02T10:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "allegrolokalnie.6710014.cc": [
+    "2026-11-18T11:28:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "allegrolokalnie.6zq29sv30sj6vz12va7.cfd": [
+    "2026-11-28T16:00:46Z",
+    "2026-11-28T23:00:57Z"
+   ],
+   "allegrolokalnie.74212.top": [
+    "2026-12-02T01:00:52Z",
+    "2026-12-02T06:00:50Z"
+   ],
+   "allegrolokalnie.783632689236238.sbs": [
+    "2026-12-01T00:01:12Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "allegrolokalnie.78439.sbs": [
+    "2026-11-21T23:50:05Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "allegrolokalnie.7846325.lat": [
+    "2026-11-27T04:00:39Z",
+    "2026-11-27T06:00:42Z"
+   ],
+   "allegrolokalnie.7890453.lat": [
+    "2026-12-02T01:00:52Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "allegrolokalnie.83287273428732.sbs": [
+    "2026-12-02T01:00:52Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegrolokalnie.8563421.lat": [
+    "2026-11-25T00:00:51Z",
+    "2026-11-25T06:00:47Z"
+   ],
+   "allegrolokalnie.856428.top": [
+    "2026-12-03T02:00:52Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "allegrolokalnie.879512.top": [
+    "2026-11-28T00:00:44Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "allegrolokalnie.91691.top": [
+    "2026-11-26T23:42:45Z",
+    "2026-11-26T23:42:45Z"
+   ],
+   "allegrolokalnie.931831317221828222.sbs": [
+    "2026-11-27T02:00:51Z",
+    "2026-11-27T11:00:51Z"
+   ],
+   "allegrolokalnie.93lk38rezerwacja.top": [
+    "2026-12-01T04:00:51Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "allegrolokalnie.9605ng538rezerwacja.top": [
+    "2026-12-01T19:00:54Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "allegrolokalnie.allegrolokalnie.top": [
+    "2026-11-28T08:00:41Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "allegrolokalnie.aukcja-73114667.cfd": [
+    "2026-11-29T22:00:43Z",
+    "2026-11-29T23:57:27Z"
+   ],
+   "allegrolokalnie.aukcja-73819465.cfd": [
+    "2026-11-29T19:00:52Z",
+    "2026-11-29T23:57:27Z"
+   ],
+   "allegrolokalnie.aukcja-74352981.cfd": [
+    "2026-11-28T01:00:41Z",
+    "2026-11-28T06:00:47Z"
+   ],
+   "allegrolokalnie.aukcja136.shop": [
+    "2026-11-25T22:23:38Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "allegrolokalnie.aukcja555.shop": [
+    "2026-12-02T01:00:52Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "allegrolokalnie.authentication24.shop": [
+    "2026-11-26T14:00:45Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "allegrolokalnie.bbdbw.shop": [
+    "2026-11-28T18:00:44Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "allegrolokalnie.bdbddb.sbs": [
+    "2026-11-27T21:00:46Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "allegrolokalnie.bddbdb.sbs": [
+    "2026-11-27T18:00:56Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "allegrolokalnie.bdddbw.sbs": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegrolokalnie.dbbdbdd.sbs": [
+    "2026-12-01T06:00:52Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "allegrolokalnie.dbbdw.shop": [
+    "2026-11-20T22:00:43Z",
+    "2026-11-25T12:00:52Z"
+   ],
+   "allegrolokalnie.dbdbw.shop": [
+    "2026-11-23T21:00:49Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "allegrolokalnie.ddbdw.shop": [
+    "2026-11-22T22:00:41Z",
+    "2026-11-23T00:00:40Z"
+   ],
+   "allegrolokalnie.dk-31431941.sbs": [
+    "2026-11-21T23:00:54Z",
+    "2026-11-22T00:00:47Z"
+   ],
+   "allegrolokalnie.dk-oferta8376.sbs": [
+    "2026-11-25T22:23:38Z",
+    "2026-11-26T00:00:53Z"
+   ],
+   "allegrolokalnie.dk-oferta90451.sbs": [
+    "2026-11-26T23:00:42Z",
+    "2026-11-26T23:42:45Z"
+   ],
+   "allegrolokalnie.dk-oferta9157.sbs": [
+    "2026-11-28T01:24:46Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "allegrolokalnie.domena788944.shop": [
+    "2026-11-22T01:00:48Z",
+    "2026-11-22T06:00:42Z"
+   ],
+   "allegrolokalnie.emf8h5iogf.rest": [
+    "2026-11-26T16:00:47Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "allegrolokalnie.eofer234.sbs": [
+    "2026-11-24T21:16:28Z",
+    "2026-11-25T12:00:52Z"
+   ],
+   "allegrolokalnie.eofers23.cfd": [
+    "2026-11-22T22:00:41Z",
+    "2026-11-23T00:00:40Z"
+   ],
+   "allegrolokalnie.eofert92345.cfd": [
+    "2026-11-27T17:00:53Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "allegrolokalnie.eofetta863.cfd": [
+    "2026-11-26T14:00:45Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "allegrolokalnie.guwno029402.sbs": [
+    "2026-12-04T11:00:55Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "allegrolokalnie.id-237932sbns3.sbs": [
+    "2026-11-23T06:00:49Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "allegrolokalnie.id-hjjfk5as78jg.rest": [
+    "2026-11-24T23:01:08Z",
+    "2026-11-25T12:00:52Z"
+   ],
+   "allegrolokalnie.id-ungfjh4kf9zf.rest": [
+    "2026-11-24T21:16:28Z",
+    "2026-11-25T06:00:47Z"
+   ],
+   "allegrolokalnie.id-vjfh8fh2f.rest": [
+    "2026-12-02T23:01:08Z",
+    "2026-12-03T12:01:07Z"
+   ],
+   "allegrolokalnie.innpozycja543412.sbs": [
+    "2026-11-21T17:20:08Z",
+    "2026-11-22T00:00:47Z"
+   ],
+   "allegrolokalnie.jesienne-okazj382428.top": [
+    "2026-11-23T23:01:09Z",
+    "2026-11-24T11:00:44Z"
+   ],
+   "allegrolokalnie.koszyk.sbs": [
+    "2026-11-25T22:23:38Z",
+    "2026-11-26T00:00:53Z"
+   ],
+   "allegrolokalnie.letnie-okazj342353581.shop": [
+    "2026-11-21T00:49:45Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "allegrolokalnie.letnie-okazj343653180.sbs": [
+    "2026-11-25T08:00:51Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "allegrolokalnie.letnie-okazj343653181.sbs": [
+    "2026-11-26T00:00:53Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "allegrolokalnie.letnie-okazj3953305.cfd": [
+    "2026-11-27T10:00:41Z",
+    "2026-11-27T11:00:51Z"
+   ],
+   "allegrolokalnie.lokalna-ofera5982531.top": [
+    "2026-11-23T21:12:20Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "allegrolokalnie.nr-204-293-sn42sd.sbs": [
+    "2026-11-23T07:00:44Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "allegrolokalnie.o21o2o.sbs": [
+    "2026-11-27T17:00:53Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "allegrolokalnie.o30304340.sbs": [
+    "2026-11-19T23:00:48Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "allegrolokalnie.ochronakupujacych.sbs": [
+    "2026-11-22T07:00:46Z",
+    "2026-11-22T11:31:05Z"
+   ],
+   "allegrolokalnie.oe63rtaa.cfd": [
+    "2026-11-28T01:24:46Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "allegrolokalnie.ofartaa-944312.top": [
+    "2026-11-24T21:16:28Z",
+    "2026-11-24T23:01:08Z"
+   ],
+   "allegrolokalnie.ofe.lol": [
+    "2026-11-22T18:00:38Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegrolokalnie.oferta-2814.sbs": [
+    "2026-11-23T06:00:49Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "allegrolokalnie.oferta-2837.sbs": [
+    "2026-11-29T04:00:57Z",
+    "2026-11-29T11:00:51Z"
+   ],
+   "allegrolokalnie.oferta-3192.sbs": [
+    "2026-11-28T01:24:46Z",
+    "2026-11-28T11:53:07Z"
+   ],
+   "allegrolokalnie.oferta-3827.sbs": [
+    "2026-11-23T21:12:20Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "allegrolokalnie.oferta-4827.sbs": [
+    "2026-11-21T19:00:42Z",
+    "2026-11-22T00:00:47Z"
+   ],
+   "allegrolokalnie.oferta-4829.sbs": [
+    "2026-12-03T08:00:54Z",
+    "2026-12-03T12:01:07Z"
+   ],
+   "allegrolokalnie.oferta-4902.sbs": [
+    "2026-11-30T06:00:45Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "allegrolokalnie.oferta-7281.sbs": [
+    "2026-11-26T01:01:04Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "allegrolokalnie.oferta-8261.sbs": [
+    "2026-11-22T04:00:51Z",
+    "2026-11-22T06:00:42Z"
+   ],
+   "allegrolokalnie.oferta-9511.sbs": [
+    "2026-11-28T00:00:44Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "allegrolokalnie.oferta-9514.sbs": [
+    "2026-11-24T21:16:28Z",
+    "2026-11-24T23:01:08Z"
+   ],
+   "allegrolokalnie.oferta-9544.sbs": [
+    "2026-11-29T04:00:57Z",
+    "2026-11-29T11:00:51Z"
+   ],
+   "allegrolokalnie.oferta-nr32873292.sbs": [
+    "2026-11-21T19:00:42Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "allegrolokalnie.oferta1543215.cfd": [
+    "2026-11-22T21:00:41Z",
+    "2026-11-23T00:00:40Z"
+   ],
+   "allegrolokalnie.oferta1553215.cfd": [
+    "2026-11-23T06:00:49Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "allegrolokalnie.oferta2568902.top": [
+    "2026-11-29T00:00:55Z",
+    "2026-11-29T23:57:27Z"
+   ],
+   "allegrolokalnie.oferta28qpey2749xvxbw395qeux.sbs": [
+    "2026-11-29T10:00:50Z",
+    "2026-11-29T11:00:51Z"
+   ],
+   "allegrolokalnie.oferta38be29o8bwg38.cfd": [
+    "2026-11-23T08:00:56Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "allegrolokalnie.oferta6831.cfd": [
+    "2026-11-29T19:00:52Z",
+    "2026-11-29T23:57:27Z"
+   ],
+   "allegrolokalnie.oferta948583902432.cfd": [
+    "2026-11-21T22:00:46Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "allegrolokalnie.offer7939.shop": [
+    "2026-12-04T11:00:55Z",
+    "2026-12-04T12:00:53Z"
+   ],
+   "allegrolokalnie.ogoszenie-7893462.sbs": [
+    "2026-11-22T23:00:44Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "allegrolokalnie.ogoszenie-8690384.sbs": [
+    "2026-11-22T14:00:38Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "allegrolokalnie.oplackoszyk.sbs": [
+    "2026-11-30T21:12:37Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "allegrolokalnie.oswps.sbs": [
+    "2026-11-27T17:00:53Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "allegrolokalnie.oswspw.sbs": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-02T06:00:50Z"
+   ],
+   "allegrolokalnie.owsows.sbs": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "allegrolokalnie.panel-aukcje1026.lol": [
+    "2026-12-03T02:00:52Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "allegrolokalnie.payu-platnosc-kup.sbs": [
+    "2026-11-22T07:00:46Z",
+    "2026-11-22T11:31:05Z"
+   ],
+   "allegrolokalnie.pi-751757261.lat": [
+    "2026-11-22T06:00:42Z",
+    "2026-11-22T11:31:05Z"
+   ],
+   "allegrolokalnie.pi-75712.lat": [
+    "2026-12-02T04:00:56Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "allegrolokalnie.pi-8757887125.click": [
+    "2026-11-23T17:00:52Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "allegrolokalnie.pi-8758721.lat": [
+    "2026-11-29T06:00:53Z",
+    "2026-11-29T11:00:51Z"
+   ],
+   "allegrolokalnie.pi-oferta2378967856.sbs": [
+    "2026-11-21T17:20:08Z",
+    "2026-11-22T00:00:47Z"
+   ],
+   "allegrolokalnie.pi-oferta8704329826.sbs": [
+    "2026-11-21T23:00:54Z",
+    "2026-11-22T00:00:47Z"
+   ],
+   "allegrolokalnie.pk-auterization726593.cyou": [
+    "2026-11-24T02:00:55Z",
+    "2026-11-24T05:53:41Z"
+   ],
+   "allegrolokalnie.pl-0ferta541234.sbs": [
+    "2026-11-24T02:00:55Z",
+    "2026-11-24T05:53:41Z"
+   ],
+   "allegrolokalnie.pl-0ferta76523.sbs": [
+    "2026-11-27T02:00:51Z",
+    "2026-11-27T06:00:42Z"
+   ],
+   "allegrolokalnie.pl-106935.icu": [
+    "2026-11-30T23:01:09Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "allegrolokalnie.pl-124387a76.sbs": [
+    "2026-12-01T21:01:09Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "allegrolokalnie.pl-178911.sbs": [
+    "2026-12-02T01:00:52Z",
+    "2026-12-02T06:00:50Z"
+   ],
+   "allegrolokalnie.pl-23847a7.sbs": [
+    "2026-11-29T21:00:47Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "allegrolokalnie.pl-376252l72652726262oferta927263438h662.sbs": [
+    "2026-11-24T02:00:55Z",
+    "2026-11-24T11:00:44Z"
+   ],
+   "allegrolokalnie.pl-412542.cfd": [
+    "2026-12-04T16:52:53Z",
+    "2026-12-05T00:00:50Z"
+   ],
+   "allegrolokalnie.pl-5481314.cfd": [
+    "2026-11-26T00:00:53Z",
+    "2026-11-26T06:00:43Z"
+   ],
+   "allegrolokalnie.pl-555272h56238oferta44131415142333.sbs": [
+    "2026-11-22T06:00:42Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "allegrolokalnie.pl-567f786.sbs": [
+    "2026-11-28T00:00:44Z",
+    "2026-11-28T06:00:47Z"
+   ],
+   "allegrolokalnie.pl-643639l4.cfd": [
+    "2026-12-02T19:19:53Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "allegrolokalnie.pl-7131228.my": [
+    "2026-11-27T04:00:39Z",
+    "2026-11-27T06:00:42Z"
+   ],
+   "allegrolokalnie.pl-8752123.cfd": [
+    "2026-11-26T22:00:41Z",
+    "2026-11-26T23:42:45Z"
+   ],
+   "allegrolokalnie.pl-89756111.sbs": [
+    "2026-12-01T00:01:12Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "allegrolokalnie.pl-domenatestowa8462288.top": [
+    "2026-11-22T06:00:42Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "allegrolokalnie.pl-h11ps74915742.shop": [
+    "2026-11-22T07:00:46Z",
+    "2026-11-22T11:31:05Z"
+   ],
+   "allegrolokalnie.pl-httpsdigital738296.sbs": [
+    "2026-11-22T01:00:48Z",
+    "2026-11-22T11:31:05Z"
+   ],
+   "allegrolokalnie.pl-id-offer-3983-742-5712.sbs": [
+    "2026-11-24T13:00:49Z",
+    "2026-11-24T17:28:46Z"
+   ],
+   "allegrolokalnie.pl-of1cjalnie848284781.sbs": [
+    "2026-11-26T04:00:42Z",
+    "2026-11-27T06:00:42Z"
+   ],
+   "allegrolokalnie.pl-oferta-0731-3941-2931.sbs": [
+    "2026-11-26T00:00:53Z",
+    "2026-11-26T06:00:43Z"
+   ],
+   "allegrolokalnie.pl-oferta-7308-8038-8038-8397.sbs": [
+    "2026-12-04T04:00:51Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "allegrolokalnie.pl-oferta-8208-8028-9028-8039.sbs": [
+    "2026-12-04T11:00:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "allegrolokalnie.pl-oferta-8938-8038-0982-8938.sbs": [
+    "2026-12-02T21:00:56Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "allegrolokalnie.pl-oferta0432549.sbs": [
+    "2026-12-02T22:00:54Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "allegrolokalnie.pl-oferta0953124.cfd": [
+    "2026-12-04T09:00:59Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "allegrolokalnie.pl-oferta170296.icu": [
+    "2026-11-29T14:00:56Z",
+    "2026-11-29T18:00:59Z"
+   ],
+   "allegrolokalnie.pl-oferta201859.sbs": [
+    "2026-12-01T21:01:09Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "allegrolokalnie.pl-oferta2947.lol": [
+    "2026-11-22T22:00:41Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "allegrolokalnie.pl-oferta38025.cfd": [
+    "2026-11-29T02:00:56Z",
+    "2026-11-29T18:00:59Z"
+   ],
+   "allegrolokalnie.pl-oferta49329.sbs": [
+    "2026-11-26T01:01:04Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "allegrolokalnie.pl-oferta5733.shop": [
+    "2026-11-25T22:23:38Z",
+    "2026-11-28T11:53:07Z"
+   ],
+   "allegrolokalnie.pl-oferta573938.lol": [
+    "2026-11-23T21:12:20Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "allegrolokalnie.pl-oferta749370.lol": [
+    "2026-11-22T11:00:44Z",
+    "2026-11-22T11:31:05Z"
+   ],
+   "allegrolokalnie.pl-oferta7685948.lol": [
+    "2026-11-24T16:00:48Z",
+    "2026-11-24T17:28:46Z"
+   ],
+   "allegrolokalnie.pl-oferta809543.shop": [
+    "2026-11-25T22:00:45Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "allegrolokalnie.pl-oferta8219319391.sbs": [
+    "2026-12-03T01:00:50Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegrolokalnie.pl-oferta842165.cfd": [
+    "2026-11-27T02:00:51Z",
+    "2026-11-27T11:00:51Z"
+   ],
+   "allegrolokalnie.pl-oferta847583.sbs": [
+    "2026-12-02T17:01:14Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegrolokalnie.pl-oferta853654898.cfd": [
+    "2026-11-21T23:00:54Z",
+    "2026-11-22T00:00:47Z"
+   ],
+   "allegrolokalnie.pl-oferta90196601.icu": [
+    "2026-11-29T14:00:56Z",
+    "2026-11-29T18:00:59Z"
+   ],
+   "allegrolokalnie.pl-oferta9845654.shop": [
+    "2026-11-24T23:01:08Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "allegrolokalnie.pl-ogloszenie279875016.cfd": [
+    "2026-11-22T22:00:41Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "allegrolokalnie.pl-ogloszenie483926047.cfd": [
+    "2026-11-23T08:53:21Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "allegrolokalnie.pl-ogloszezenie91824.shop": [
+    "2026-11-26T02:14:57Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "allegrolokalnie.pl-oqloszenie9184192159126235125.sbs": [
+    "2026-11-22T07:00:46Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "allegrolokalnie.pl-oqloszenie91861419412159235125.sbs": [
+    "2026-11-23T10:00:47Z",
+    "2026-11-24T05:53:41Z"
+   ],
+   "allegrolokalnie.pl-oqloszenie9318592960125512.sbs": [
+    "2026-11-24T21:16:28Z",
+    "2026-11-24T23:01:08Z"
+   ],
+   "allegrolokalnie.pl-payviaallegro83962864.cfd": [
+    "2026-12-01T06:00:52Z",
+    "2026-12-01T18:00:52Z"
+   ],
+   "allegrolokalnie.pl-prywatnie897142.shop": [
+    "2026-11-26T23:00:42Z",
+    "2026-11-27T06:00:42Z"
+   ],
+   "allegrolokalnie.pl145.sbs": [
+    "2026-11-25T22:00:45Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "allegrolokalnie.pl2059.sbs": [
+    "2026-11-29T02:00:56Z",
+    "2026-11-29T11:00:51Z"
+   ],
+   "allegrolokalnie.plszybkie-zakupy-aukcja230.top": [
+    "2026-11-27T02:00:51Z",
+    "2026-11-27T11:00:51Z"
+   ],
+   "allegrolokalnie.pm-offera12812.top": [
+    "2026-11-29T00:00:55Z",
+    "2026-11-29T05:00:54Z"
+   ],
+   "allegrolokalnie.poland-order.sbs": [
+    "2026-11-29T02:00:56Z",
+    "2026-11-29T11:00:51Z"
+   ],
+   "allegrolokalnie.poland321.sbs": [
+    "2026-11-28T14:00:50Z",
+    "2026-11-28T23:00:57Z"
+   ],
+   "allegrolokalnie.post2offer.top": [
+    "2026-12-04T13:00:55Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "allegrolokalnie.postoffer.cyou": [
+    "2026-11-23T08:00:56Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "allegrolokalnie.postoffer2.top": [
+    "2026-11-30T09:00:47Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "allegrolokalnie.postoffers.cfd": [
+    "2026-11-22T07:00:46Z",
+    "2026-11-22T11:31:05Z"
+   ],
+   "allegrolokalnie.postoffers.top": [
+    "2026-11-21T23:50:05Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "allegrolokalnie.postofferz.top": [
+    "2026-12-05T15:00:40Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "allegrolokalnie.pp-inpost.cfd": [
+    "2026-11-28T04:00:42Z",
+    "2026-11-28T06:00:47Z"
+   ],
+   "allegrolokalnie.prod24.top": [
+    "2026-11-26T14:58:02Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegrolokalnie.pspsp.sbs": [
+    "2026-11-24T19:19:48Z",
+    "2026-11-24T23:01:08Z"
+   ],
+   "allegrolokalnie.pwpspwssws.sbs": [
+    "2026-12-03T13:31:48Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegrolokalnie.pwpwpspwsps.sbs": [
+    "2026-12-03T15:01:11Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegrolokalnie.reservationpoland-pl.cfd": [
+    "2026-11-29T02:00:56Z",
+    "2026-11-29T11:00:51Z"
+   ],
+   "allegrolokalnie.rezerwacja175798.click": [
+    "2026-11-28T00:00:44Z",
+    "2026-11-29T23:57:27Z"
+   ],
+   "allegrolokalnie.rezerwacja2048.sbs": [
+    "2026-11-26T23:00:42Z",
+    "2026-11-26T23:42:45Z"
+   ],
+   "allegrolokalnie.rezerwacja468173.click": [
+    "2026-12-02T01:00:52Z",
+    "2026-12-02T06:00:50Z"
+   ],
+   "allegrolokalnie.rezerwacja517221.click": [
+    "2026-11-23T12:00:50Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "allegrolokalnie.rezerwacja902778.click": [
+    "2026-12-01T00:01:12Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "allegrolokalnie.sdspds.sbs": [
+    "2026-11-27T02:00:51Z",
+    "2026-11-27T06:00:42Z"
+   ],
+   "allegrolokalnie.sjalsasss.top": [
+    "2026-11-27T10:00:41Z",
+    "2026-11-27T11:00:51Z"
+   ],
+   "allegrolokalnie.sklsklpss.top": [
+    "2026-11-24T23:01:08Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegrolokalnie.smart-95582.cfd": [
+    "2026-11-23T06:00:49Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "allegrolokalnie.spalsjas.top": [
+    "2026-11-27T21:00:46Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "allegrolokalnie.spnspmspn.top": [
+    "2026-11-25T06:00:47Z",
+    "2026-11-25T06:00:47Z"
+   ],
+   "allegrolokalnie.swsws.skin": [
+    "2026-12-02T22:00:54Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "allegrolokalnie.swswss.shop": [
+    "2026-11-26T18:00:40Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "allegrolokalnie.swswsws.sbs": [
+    "2026-11-26T23:00:42Z",
+    "2026-11-26T23:42:45Z"
+   ],
+   "allegrolokalnie.szybkie-zakupy-aukcja23029.top": [
+    "2026-11-26T01:01:04Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "allegrolokalnie.top": [
+    "2026-11-28T18:00:44Z",
+    "2026-11-28T23:00:57Z"
+   ],
+   "allegrolokalnie.transakcja9191.sbs": [
+    "2026-11-20T01:01:06Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "allegrolokalnie.uppdw.sbs": [
+    "2026-11-24T05:53:41Z",
+    "2026-11-29T18:00:59Z"
+   ],
+   "amazon-europe.club": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "amazon-game-online.life": [
+    "2026-11-22T07:00:46Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "amazon-harshdeep.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "amazon-order-service.us": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "amazon-section-opal.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "amazon-signin-update-payment-secure-billing-mainapp.52-234-33-034.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "amazon-signin-update-payment-secure-billing-mainapp.82-119-81-020.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "amazon-signin-update-payment-secure-verify-billing-mainapp.161-35-102-243.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "amazon-signin-update-payment-secure-verify-billing-mainsec.52-234-33-034.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "amazon-slot.bar": [
+    "2026-12-04T16:01:05Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "amazon-slots.buzz": [
+    "2026-11-25T18:00:42Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "amazon-slots.digital": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "amazon-slots.rest": [
+    "2026-12-04T22:00:46Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "amazon-v2.isha-dev.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "amazon.account-update.amazon.co.jp.c729c2ca6218415d1f5c9ed250dd84c244eb3506.ph": [
+    "2026-11-26T18:00:40Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "amazon.biowikiweb.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "amazon.co.jp.updateasd.mwhpkg.ph": [
+    "2026-11-30T18:01:03Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "amazon.co.jp.updatejp2.kqhzkl.ph": [
+    "2026-12-03T18:01:08Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "amazon.discoveryloft.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "amazon.support24h.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "americanexpresstransportation.com": [
+    "2026-11-29T06:00:53Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "amnesiacuracao.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ampun-google-ga-lagi-lagi-deh.pages.dev": [
+    "2026-12-03T03:00:52Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "an-usps.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "an.cnba-binance.com.cn": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "an.web-binance-ba.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "an.web-cn-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "an.zhorg-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "anacms1.coinbase-secured.com": [
+    "2026-11-19T18:00:41Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "analytics-google.wallet-veriffy.com": [
+    "2026-11-21T18:00:21Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "apac2-o25.coinbase.com.lc": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "apac2.coinbase.com.lc": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "apexrecoveryconsulting.com.glovonetwork.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "api.hotmail666.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "api.icloud-lost.us": [
+    "2026-11-29T23:57:27Z",
+    "2026-11-29T23:57:27Z"
+   ],
+   "apis.coinbase-secured.com": [
+    "2026-11-28T06:00:47Z",
+    "2026-11-28T23:00:57Z"
+   ],
+   "app-facebook.blogspot.com": [
+    "2026-11-23T14:00:50Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "app-trezor-starts.pages.dev": [
+    "2026-11-17T20:46:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "app.8331202-coinbase.com": [
+    "2026-12-05T06:00:39Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "app.cnba-binance.com.cn": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "app.googleoa.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "app.kucoin108.com": [
+    "2026-11-20T14:00:45Z",
+    "2026-11-25T06:00:47Z"
+   ],
+   "app.web-binance-ba.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "app.web-cn-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "app.zhorg-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "app81-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "apple-supportt.click": [
+    "2026-11-28T14:00:50Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "appleid-icloudmac.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "appleid-support-security-verify.167-71-10-235.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "appleid-support-security-verify.167-71-169-104.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "appleinc-support.info": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "argocts.com": [
+    "2026-11-20T06:00:44Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "arpa.org.bd": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-24T17:28:46Z"
+   ],
+   "ashy-moss-0bc074f03.5.azurestaticapps.net": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "at.binance-web.com": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "athome-www.paypal-login.antimoney-laundering.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "att-mail-com-110087.square.site": [
+    "2026-11-21T01:21:42Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "attmail8566575.weebly.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ausweis-kraken.com": [
+    "2026-12-04T00:00:57Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "auth-metamask.pages.dev": [
+    "2026-11-16T18:21:11Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "auto.chatgptown.cn": [
+    "2026-11-15T17:45:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "autoconfig.glovonetwork.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "autodiscover.icloudservice.nl": [
+    "2026-11-24T09:01:04Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "axm-amazon.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "b.cnba-binance.com.cn": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "b.web-binance-ba.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "b.web-cn-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "b.zhorg-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "backup.coinbase-backup.com": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bankofamericaglobal.net": [
+    "2026-11-30T18:01:03Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "bankofamericatreasury.info": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "barclaysiportalfraudcentre.com": [
+    "2026-11-17T20:46:59Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "barclaysnetchatinfo.com": [
+    "2026-11-27T18:00:56Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "bas.api.usps.zda.com": [
+    "2026-11-20T01:17:38Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bbva.e-docssign.net": [
+    "2026-11-23T02:00:46Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bbva.nuvasafe.com": [
+    "2026-11-21T14:00:39Z",
+    "2026-11-22T11:31:05Z"
+   ],
+   "bbvaexperiences.com": [
+    "2026-11-22T18:00:38Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bbvalues.uk": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "berbagi-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "beta-instagram.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bill-account-netflix-dashboard.15-204-230-53.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bill-account-netflix-dashboard.3-129-34-49.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "bill-account-netflix-dashboard.8-219-97-148.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bill-netflix-dashboard-account.03-022-22-000.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bill-netflix-dashboard-account.104-248-114-136.cpanel.site": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "bill-netflix-dashboard-account.167-71-143-126.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "bill-netflix-dashboard-account.193-146-211-80.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "bill-netflix-dashboard-account.52-234-33-034.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "billings-apple.shop": [
+    "2026-11-25T06:00:47Z",
+    "2026-11-25T06:00:47Z"
+   ],
+   "binance-channel.com": [
+    "2026-12-05T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "binance-co.github.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "binance-ltd.com": [
+    "2026-11-19T06:00:54Z",
+    "2026-11-22T06:00:42Z"
+   ],
+   "binance-promo-code.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "binance-red-packet.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "binance-referral-code-btcbonus.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "binance-register.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "binance-shuttle.com": [
+    "2026-12-05T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "binance-verif.com": [
+    "2026-11-15T01:49:20Z",
+    "2026-12-05T12:02:37Z"
+   ],
+   "binance3.github.io": [
+    "2026-11-17T02:25:55Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "binanceii.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "binancelivetrade.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "binancenn.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "binanceokc.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "binancereferralid.github.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "binancethperks.com": [
+    "2026-11-29T00:00:55Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "binancewallett.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "binancezhongwenguanwangdd.org.cn": [
+    "2026-12-04T16:01:05Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "blog.ww6.icloudhelp.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bob2.paypal-updates.antimoney-laundering.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "boost-coinbase-verify.web.app": [
+    "2026-11-22T02:00:46Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bqdyfcls.trendyolal31.coinbase-assists.com": [
+    "2026-11-26T23:42:45Z",
+    "2026-11-26T23:42:45Z"
+   ],
+   "bradesco-app-redesign.vercel.app": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "bradesco-conviteprincipal.com": [
+    "2026-11-24T00:00:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bradesco-principalconvite.world": [
+    "2026-11-24T00:00:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bradesco.beneficios-pj.com": [
+    "2026-11-25T00:00:51Z",
+    "2026-11-25T12:00:52Z"
+   ],
+   "bradesco.especialistajuridico.digital": [
+    "2026-11-29T14:00:56Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "bradescobeneficios.app.br": [
+    "2026-11-16T18:21:11Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "bradescoblack-convite.com": [
+    "2026-11-18T11:28:50Z",
+    "2026-12-03T12:01:07Z"
+   ],
+   "bradescoblackconvite.world": [
+    "2026-11-25T06:00:47Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bradescochat.com": [
+    "2026-11-17T02:25:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bradescoconviteblackclub.world": [
+    "2026-11-20T18:00:44Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bradescodigital-american.express": [
+    "2026-11-25T00:00:51Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bradescoempresabanking.com": [
+    "2026-11-16T18:21:11Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "bradesconvitecenturion.com": [
+    "2026-11-18T20:23:05Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bradescoprincipalinvestimentos.com": [
+    "2026-11-17T02:25:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "brasil-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bridge-trezr-io-sso.square.site": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "brimembal.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "britishamazon.shop": [
+    "2026-12-01T10:00:59Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "buscarmi-icloud.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bv.binance-web.com": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "bybit-binance.com.cn": [
+    "2026-11-21T18:00:21Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "c67b0c24-27dd-4c22-88d1-d2616db49038.coinbase-secured.com": [
+    "2026-11-26T18:00:40Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "call.whatsapp.com-n8a2i.beloaki.buzz": [
+    "2026-11-22T02:00:46Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "canada.com-microsoft-onedrive.ca": [
+    "2026-12-03T00:00:53Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "captcha.kraken--17att.net": [
+    "2026-11-28T04:00:42Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "captcha.kraken-17--at.net": [
+    "2026-11-28T09:00:39Z",
+    "2026-12-03T12:01:07Z"
+   ],
+   "captcha.kraken-cc.com": [
+    "2026-12-04T09:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "cash-app-en.com": [
+    "2026-11-24T18:00:41Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "cashapp-account-recovery-verify.165-154-255-254.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "cashapp-account-security-check.165-154-255-254.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "cashapp-liart.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "cashapp-secure-account-access.165-154-255-254.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "cashapp-secures.io": [
+    "2026-12-01T14:00:53Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "cashapp-verify-payment-info.165-154-255-254.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "cceng.netflixuae.com": [
+    "2026-11-26T06:00:43Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "cdm.binance-web.com": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ce83-4c29-5133-c0inbase-list.pages.dev": [
+    "2026-12-02T14:01:08Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "centre-google.com": [
+    "2026-11-23T18:00:48Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "cf.780411.xyz": [
+    "2026-11-30T01:23:52Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "chatgpt-vwas-us.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "chatgpt0005.eu.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "chatgpts.co.kr": [
+    "2026-11-17T20:46:59Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "chatgpttrainingforemployees.com": [
+    "2026-11-19T03:00:48Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "chatgptupd.com": [
+    "2026-11-17T07:42:56Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "chinese.cnba-binance.com.cn": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "chinese.web-binance-ba.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "chinese.web-cn-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "chinese.zhorg-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "ci1.binance-web.com": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "citigroupbk.co": [
+    "2026-12-02T23:01:08Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "citrix-secure-access.com": [
+    "2026-11-25T00:00:51Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "click-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "clickhere-whatsapponly.pages.dev": [
+    "2026-11-27T18:00:56Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "clientes-netflix.com": [
+    "2026-11-30T18:01:03Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "clientverification-scotiabank.com": [
+    "2026-11-28T06:00:47Z",
+    "2026-11-28T11:53:07Z"
+   ],
+   "cn.cnba-binance.com.cn": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "cn.web-binance-ba.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "cn.web-cn-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "cn.zhorg-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "cnba-binance.com.cn": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "cns.cnba-binance.com.cn": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "cns.web-binance-ba.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "cns.web-cn-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "cns.zhorg-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "cnw-binance.com.cn": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "coinbase-advanced-trial.pages.dev": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "coinbase-backup.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "coinbase-billing.com": [
+    "2026-11-29T17:40:04Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "coinbase-connetct.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "coinbase-lock.com": [
+    "2026-11-17T20:46:59Z",
+    "2026-11-24T05:53:41Z"
+   ],
+   "coinbase-login.framer.ai": [
+    "2026-12-05T02:00:40Z",
+    "2026-12-05T12:02:37Z"
+   ],
+   "coinbase-recover.vercel.app": [
+    "2026-11-22T02:00:46Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "coinbase-supportdesk.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "coinbase-vault.firebaseapp.com": [
+    "2026-12-05T02:00:40Z",
+    "2026-12-05T12:02:37Z"
+   ],
+   "coinbase.am.in": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "coinbase.securelinkvault.com": [
+    "2026-11-19T06:00:54Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "coinbase2017.net": [
+    "2026-11-19T00:00:52Z",
+    "2026-12-05T12:02:37Z"
+   ],
+   "coinbasecd.com": [
+    "2026-11-22T18:00:38Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "coinbasechat.vercel.app": [
+    "2026-11-22T02:00:46Z",
+    "2026-12-02T06:00:50Z"
+   ],
+   "coinbasecover.com": [
+    "2026-11-17T02:25:55Z",
+    "2026-11-24T17:28:46Z"
+   ],
+   "coinbaselock.com": [
+    "2026-12-03T06:00:50Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "coinbaseplogininin.gitbook.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "coinbaseprotect.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "coinbaseprovip.vip": [
+    "2026-11-25T17:00:44Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "coinbasesd.com": [
+    "2026-12-01T10:00:59Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "coinbasevip2012.net": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T12:02:37Z"
+   ],
+   "coinbasewalletsupport.vercel.app": [
+    "2026-12-05T02:00:40Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "collectableswall.ebaymclaren-austin.eventshouse.app": [
+    "2026-12-04T14:00:53Z",
+    "2026-12-05T15:00:40Z"
+   ],
+   "coma3.coinbase-secured.com": [
+    "2026-11-26T23:42:45Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "comcast-myxfinity-payments.165-154-235-118.cpanel.site": [
+    "2026-11-30T13:48:57Z",
+    "2026-12-04T00:00:57Z"
+   ],
+   "comcast.fqtjw.com": [
+    "2026-11-23T02:00:46Z",
+    "2026-11-24T17:28:46Z"
+   ],
+   "comcastbhdj.weebly.com": [
+    "2026-12-04T02:01:04Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "comcasttvcustomersupport.pages.dev": [
+    "2026-11-29T23:00:49Z",
+    "2026-11-29T23:57:27Z"
+   ],
+   "comcastupdate1b.weebly.com": [
+    "2026-11-24T02:00:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "comtqnxbwrc.coinbase-secured.com": [
+    "2026-11-24T18:00:41Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "comunamazon.org": [
+    "2026-11-24T11:00:44Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "comwtsfiopg.coinbase-secured.com": [
+    "2026-11-21T18:00:21Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "comwww.coinbase-secured.com": [
+    "2026-11-21T00:00:43Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "confluence.coinbaseweb3wallet.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "connect.secure.wellsfargo.comwellsfargo.com": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-04T12:00:53Z"
+   ],
+   "conversion-scotiabank.vercel.app": [
+    "2026-11-29T02:00:56Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "copilot.m365cloud-microsoft.com": [
+    "2026-11-18T20:23:05Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "correosicri.cc": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "correosncr.cc": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "correosprepago.bnext.es": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "cp.s158.as.paypal-com-aspi-dll.us": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "cpa.freeopenai.me": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "cpanel.cash-app-en.com": [
+    "2026-11-24T18:00:41Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "cpanel.glovonetwork.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "cpanel.login-microsoft-update-billing-online-secure-mainapp.20-14-89-105.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "cpcontacts.8331202-coinbase.com": [
+    "2026-12-04T23:47:21Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "creyt.cl": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "cs.glallegro.com": [
+    "2026-11-23T18:00:48Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "cs18-ord.paypal-com-aspi-dll.us": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "csi-new-console.cloud.hropenai.cn": [
+    "2026-12-03T18:01:08Z",
+    "2026-12-04T06:00:50Z"
+   ],
+   "d76-usw.accounts-paypal.antimoney-laundering.org": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "d8ea-4c29-5133-c0inbase-list.pages.dev": [
+    "2026-12-02T14:01:08Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "dashboard-netflix-en-us-verification.51-79-117-114.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "dashboard.coinbase-secured.com": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "dcl5-ord.cs18-ord.paypal-com-aspi-dll.us": [
+    "2026-12-02T00:01:02Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "de-paypal-sec.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "de.binance-web.com": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "delicate-night-63ee.s-ramosmark3.workers.dev": [
+    "2026-11-29T02:00:56Z",
+    "2026-11-29T05:00:54Z"
+   ],
+   "dhl-express-dev.firebaseapp.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "dhl-express-test.lobster-cloud.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "dhl-express.llaanidads.com": [
+    "2026-11-25T14:00:44Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "dhl-paketstatus.de": [
+    "2026-11-28T13:00:41Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "dhlexpress-logistics.site": [
+    "2026-11-28T17:00:45Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "dhlexpressservice.com": [
+    "2026-11-27T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "diogoss120.github.io": [
+    "2026-11-19T14:00:48Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "do4.binance-web.com": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "docs--trezr-css.gitbook.io": [
+    "2026-11-22T02:00:46Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "docs-google.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "docs-ledgrr-eng.square.site": [
+    "2026-12-03T02:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "docusign-eab.pages.dev": [
+    "2026-11-30T07:54:49Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "docusign-server-stat-8mty.bolt.host": [
+    "2026-12-03T19:01:13Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "docusign-static-page-ofzj.bolt.host": [
+    "2026-12-03T19:01:13Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "docusign-verify.pages.dev": [
+    "2026-11-26T09:00:43Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "docusign-view-m-document.pages.dev": [
+    "2026-12-01T15:00:58Z",
+    "2026-12-01T18:00:52Z"
+   ],
+   "docusign.com.myfolder.secure-docusign.preview.smallflyingarts.net": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "docusignenev.ddns.net": [
+    "2026-12-02T10:00:56Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "docusignenvelop.ddns.net": [
+    "2026-11-30T13:48:57Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "domain.onedrive-live-shared-folder-attachment-microsoft365.com": [
+    "2026-11-16T18:21:11Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "dow-nload-ledger-live--doc.typedream.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "download-outlook.com": [
+    "2026-11-23T23:01:09Z",
+    "2026-11-29T23:57:27Z"
+   ],
+   "dpd-bexnaro.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "dpd-calnori.com": [
+    "2026-11-15T17:45:41Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "dpd-calviro.click": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "dpd-cenviro.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "dpd-ie-kmr.club": [
+    "2026-11-18T20:23:05Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "dpd-ie-pack.club": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "dpd-ie-pack.vip": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "dpd-ie-pzr.club": [
+    "2026-11-15T17:45:41Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "dpd-ie-twn.link": [
+    "2026-11-20T18:00:44Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "dpd-malvexa.click": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "dpd-packages.club": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "dpd-paketkosten.click": [
+    "2026-11-27T14:00:54Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "dpd-polska.com": [
+    "2026-11-25T06:00:47Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "dpd-ravlimo.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "dpd-suivi-colis.com": [
+    "2026-11-19T18:00:41Z",
+    "2026-11-24T05:53:41Z"
+   ],
+   "dpd-telvora.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "dpd-xelvora.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "dpd.cuj.temporary.site": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "dpdacvjwe.top": [
+    "2026-11-25T18:00:42Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "dpdaudyc.com": [
+    "2026-12-03T03:00:52Z",
+    "2026-12-05T15:00:40Z"
+   ],
+   "dpdr.us": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "dr.binance-web.com": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "dropbox.rev.it": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "dropboxpdf.com": [
+    "2026-11-27T23:00:43Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "dropboxxesmailyamailapp.top": [
+    "2026-11-22T06:00:42Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "dss-br.coinbase.com.lc": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "dwp.binance-web.com": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "dy.binance-web.com": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ebay-app.com": [
+    "2026-11-23T18:00:48Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ebay-globalmall.vip": [
+    "2026-12-05T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ebay-globalstore.com": [
+    "2026-12-05T06:00:39Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ebay-lwholesale.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "ebay-phone-number.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ebay-seller-center-managedpayments.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ebay-wholesalestore.vip": [
+    "2026-12-05T06:00:39Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ebay.zco.mx": [
+    "2026-11-28T01:24:46Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ebayreviewa.com": [
+    "2026-12-02T00:01:02Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ee.binance-web.com": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "email.microsofth.com": [
+    "2026-11-22T06:00:42Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "en-ledgre.pages.dev": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "en-ledgrr.pages.dev": [
+    "2026-11-27T19:00:51Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "en-trezor-suite-io.square.site": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-28T23:00:57Z"
+   ],
+   "en-whatsapp.com": [
+    "2026-11-24T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "en.hsbcorpfinancial.com": [
+    "2026-11-25T21:00:49Z",
+    "2026-11-28T06:00:47Z"
+   ],
+   "ene.binance-web.com": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "epicgenetics.com": [
+    "2026-12-05T06:00:39Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "epicgtx.com": [
+    "2026-12-05T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "es-netflix-dashboard.com": [
+    "2026-11-17T02:25:55Z",
+    "2026-11-27T06:00:42Z"
+   ],
+   "esteva0almeida.github.io": [
+    "2026-11-16T07:52:26Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "eu-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "everythingturfpros.com": [
+    "2026-11-24T02:00:55Z",
+    "2026-11-26T23:42:45Z"
+   ],
+   "exclusive-openseamints.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "exodus-web3-saport.square.site": [
+    "2026-11-24T02:00:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "exoduswallethelpcenter.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "f005.backblazeb2.com": [
+    "2026-12-02T14:01:08Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "f1r.binance-web.com": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "f8.binance-web.com": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "faceb0okk.blogspot.com": [
+    "2026-12-03T02:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebok-facebook.blogspot.com": [
+    "2026-11-16T07:52:26Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook--br.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-2-0-dun.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-2025.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-247-support.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "facebook-5645464.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-9.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-account-login-page.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-alpha.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-ba.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-benjamin.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-carol.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-cdn.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-channel.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-coin.xyz": [
+    "2026-12-01T16:00:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-community.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-delta-three.vercel.app": [
+    "2026-11-25T14:00:44Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "facebook-developers.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-do.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-esp.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-eu.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-facebook1.blogspot.com": [
+    "2026-11-21T01:21:42Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "facebook-fansdanssapage.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-fati.blogspot.com": [
+    "2026-11-25T14:00:44Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-fb-com.blogspot.com": [
+    "2026-11-21T01:21:42Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-five-gamma.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-germany.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-groups-new.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-hack-accounts.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-hr.blogspot.com": [
+    "2026-11-21T01:21:42Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "facebook-ic.blogspot.com": [
+    "2026-11-24T14:00:43Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-links.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-login-be.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-login-it.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-login-login.blogspot.com": [
+    "2026-11-21T01:21:42Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "facebook-login-page-kappa.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-login-page.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-login-pages.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-login-web.github.io": [
+    "2026-12-02T14:01:08Z",
+    "2026-12-04T12:00:53Z"
+   ],
+   "facebook-login.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-logo.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-meta-reels-1.pages.dev": [
+    "2026-11-25T07:00:53Z",
+    "2026-11-25T12:00:52Z"
+   ],
+   "facebook-new-security.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-ng.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-notification.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-official-page.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-photo5.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-profile-login.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-pt.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-rus.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-services-login.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-source.blogspot.com": [
+    "2026-11-21T01:21:42Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "facebook-space.blogspot.com": [
+    "2026-11-21T14:00:39Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-system.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-theta.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-trk.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-verification-system3.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-verification-system5.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-view.slplus.pro": [
+    "2026-11-25T14:00:44Z",
+    "2026-11-26T06:00:43Z"
+   ],
+   "facebook-visitantes.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-vn-com.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook-xi-coral.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook.beritanasional.eu.org": [
+    "2026-11-20T14:00:45Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook.com.securedacess.group.zsoon.eu": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook.sagers.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook.tamil.bid": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook1019key.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook24-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebook7-facebook.blogspot.com": [
+    "2026-11-20T01:17:38Z",
+    "2026-11-22T06:00:42Z"
+   ],
+   "facebookaccountsmanager.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookahla.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookbfacebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookbusiines.github.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookcomprimisingourrights.blogspot.com": [
+    "2026-11-27T14:00:54Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "facebookctf.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookcustomersupportnumber25.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "facebookfakelogin.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookhints.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookinsight-jp.com": [
+    "2026-11-21T18:00:21Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "facebookk.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooklivepage.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooklogin-page.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooklogin123.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooklogin17.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooklogin18.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooklogin19.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooklogin21.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooklogin239.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooklogin333.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooklogin99999.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookloginapp.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooklogincc.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookloginf.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookloginfriends.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "facebookloginguidance.blogspot.com": [
+    "2026-11-21T14:00:39Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "facebookloginid.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooklogininfo.blogspot.com": [
+    "2026-11-21T14:00:39Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "facebookloginpage2.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookloginpage2025.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookloginreview.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookloginsignub.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookloginss.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookloginuser.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-27T18:00:56Z"
+   ],
+   "facebookmail-facebook.blogspot.com": [
+    "2026-11-21T01:21:42Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "facebookpage-noreplycenter.com": [
+    "2026-11-26T14:00:45Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookpagemanagement.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookpageslinkk.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooksecurityhelp.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookshops.best": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooksociallink.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebooktechnicalsupportnumber123.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookverifyyouraccount.blogspot.com": [
+    "2026-11-21T01:21:42Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "facebookwebsite9.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "fedex.apple-cl0ud.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "fedexasset.co": [
+    "2026-12-05T09:00:42Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "fedexasset.pro": [
+    "2026-11-18T20:23:05Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "fedexdelivery.pages.dev": [
+    "2026-11-22T20:00:38Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "fedexinvoicedelivery.pages.dev": [
+    "2026-11-25T06:00:47Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "fedexmx.app": [
+    "2026-12-05T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "fedexsv.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "fedexxinvoicecustom.pages.dev": [
+    "2026-12-02T06:00:50Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "fnamazon.com": [
+    "2026-11-28T18:00:44Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "forsakens-crew-teman-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "fotos-icloud.info": [
+    "2026-11-20T18:00:44Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "fr.track-dhl-express.com": [
+    "2026-12-03T18:01:08Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "free-steam-account.pages.dev": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "freecash-netflix.pages.dev": [
+    "2026-12-02T06:00:50Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "frizurak.account-paypal.antimoney-laundering.org": [
+    "2026-12-02T06:00:50Z",
+    "2026-12-02T06:00:50Z"
+   ],
+   "ft.binance-web.com": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ftw.alibaba99.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "fw.binance-web.com": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "fwd.coinbase-secured.com": [
+    "2026-11-21T06:00:53Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "fy.binance-web.com": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "game-amazon.best": [
+    "2026-11-17T20:46:59Z",
+    "2026-11-29T18:00:59Z"
+   ],
+   "gar.binance-web.com": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "gdrive-google.duckdns.org": [
+    "2026-11-29T17:40:04Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "gestorweb.cl": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "get-googlemeet.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "getdigicore.com": [
+    "2026-11-27T14:00:54Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ggzh-google.com.cn": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "githubinform.netflixuae.com": [
+    "2026-11-29T06:00:53Z",
+    "2026-11-29T23:57:27Z"
+   ],
+   "githubsubs.netflixuae.com": [
+    "2026-11-26T06:00:43Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "gloronyan.github.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "gls-groaup.bond": [
+    "2026-11-28T18:00:44Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "gls-link.app": [
+    "2026-11-23T18:00:48Z",
+    "2026-11-28T11:53:07Z"
+   ],
+   "gls-protect.pro": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "google-8t7.pages.dev": [
+    "2026-11-28T06:00:47Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "google-account-signin.com": [
+    "2026-11-23T06:00:49Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "google-advertising.co.za": [
+    "2026-11-26T06:00:43Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "google-apk.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "google-aplication.download": [
+    "2026-11-23T06:00:49Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "google-contacts.email": [
+    "2026-12-01T00:01:12Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "google-drive-jp.com": [
+    "2026-12-03T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "google-live-maps-view.com": [
+    "2026-11-21T18:00:21Z",
+    "2026-11-22T06:00:42Z"
+   ],
+   "google-meet-app.com": [
+    "2026-11-24T02:00:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "google-play-love-meet-new-people-download-this.pages.dev": [
+    "2026-12-04T23:47:21Z",
+    "2026-12-05T06:00:39Z"
+   ],
+   "google-play-lovefindyoursoulmate-download-site-dating-app.pages.dev": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "google-play-lovemeetnewpeople-chat.pages.dev": [
+    "2026-11-30T18:01:03Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "google-playlove-meetnewpeople-download-site.pages.dev": [
+    "2026-12-03T18:01:08Z",
+    "2026-12-04T00:00:57Z"
+   ],
+   "google-santamaria.pages.dev": [
+    "2026-12-05T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "google-static-09.com": [
+    "2026-11-23T21:12:20Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "google-zpnoyy.onyxcaotings.com": [
+    "2026-12-03T13:31:48Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "google.drive03.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "google1208.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "google1308.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "google28.m4ntapaset.ink": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "google29.m4ntapaset.ink": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "google32.m4ntapaset.ink": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "google56.cn": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "googleads-g-doubleclick.wallet-veriffy.com": [
+    "2026-11-21T18:00:21Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "googleapps.lk": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googlebr.com": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googlecloudservices.com": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googlecontacts.email": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googlee.gd.cn": [
+    "2026-11-26T18:00:40Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "googlee.sc.cn": [
+    "2026-11-26T18:00:40Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "googleepkay.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googleeppay.com": [
+    "2026-11-26T23:42:45Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googleeptay.com": [
+    "2026-11-15T17:45:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googleepway.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googleguestservices.com": [
+    "2026-11-17T20:46:59Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "googleinv.pages.dev": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-04T12:00:53Z"
+   ],
+   "googlel0gin.netlify.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googlelikenadav.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googlelogos.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googlemeet-join.com": [
+    "2026-11-15T20:18:03Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "googlenewsgh.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "googleplaiby.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googleplaydown.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googleplsky.com": [
+    "2026-11-21T00:00:43Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googlerecovery.email": [
+    "2026-12-01T00:01:12Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googlerelayinbox.blogspot.com": [
+    "2026-11-21T14:00:39Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "googlesupportt.netlify.app": [
+    "2026-11-19T14:00:48Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "grupodns.com.br": [
+    "2026-12-03T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "guess.elcorteingles-esqq55.sbs": [
+    "2026-12-02T11:00:55Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "hameem.net": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-22T11:31:05Z"
+   ],
+   "hans.binance-zh.cn": [
+    "2026-11-18T20:23:05Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "hans.cnba-binance.com.cn": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "hans.web-binance-ba.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "hans.web-cn-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "hans.zhorg-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "hawkinsinc.microsoft-alerts.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "hctaemon.coinbase-assists.com": [
+    "2026-12-04T00:00:57Z",
+    "2026-12-04T00:00:57Z"
+   ],
+   "help-docs-metamask.gitbook.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-27T18:00:56Z"
+   ],
+   "help.kraken-tor.co.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "hke-whatsapp.com": [
+    "2026-11-25T06:00:47Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "hkk-whatsapp.com": [
+    "2026-11-25T06:00:47Z",
+    "2026-11-29T18:00:59Z"
+   ],
+   "hofmemorabilia.ebaymclaren-austin.eventshouse.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "home-facebook.blogspot.com": [
+    "2026-11-22T14:00:38Z",
+    "2026-11-24T17:28:46Z"
+   ],
+   "home.cnba-binance.com.cn": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "home.web-binance-ba.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "home.web-cn-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "home.zhorg-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "hostmaster.microsofth.com": [
+    "2026-11-22T06:00:42Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "hotmail-two.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "hotmail666.com": [
+    "2026-11-19T00:00:52Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "hsbc-sec.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "hsbcau.jrni.com": [
+    "2026-11-25T14:00:44Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "hsbcfrance.v-psp.com": [
+    "2026-11-23T02:00:46Z",
+    "2026-11-23T16:00:49Z"
+   ],
+   "hsbcnetcustomerchat.com": [
+    "2026-11-22T06:00:42Z",
+    "2026-11-27T18:00:56Z"
+   ],
+   "hsbcnetlivesupportchat.com": [
+    "2026-11-27T22:00:44Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "hsbcpersonalbanking.com": [
+    "2026-11-20T06:00:44Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "hsbcprivatebanksupport.com": [
+    "2026-11-16T18:21:11Z",
+    "2026-12-04T00:00:57Z"
+   ],
+   "https--www--roblox.com": [
+    "2026-11-28T01:24:46Z",
+    "2026-11-28T23:00:57Z"
+   ],
+   "https-wvvw--roblox.co": [
+    "2026-12-02T02:00:51Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "https-wwwv-roblox.co": [
+    "2026-11-28T14:00:50Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "i37.paypal-updates.antimoney-laundering.org": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "icloud-a-in.com": [
+    "2026-12-02T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "icloud-apple.co": [
+    "2026-11-27T06:00:42Z",
+    "2026-11-27T11:00:51Z"
+   ],
+   "icloud-apple1.shop": [
+    "2026-11-24T18:00:41Z",
+    "2026-11-25T06:00:47Z"
+   ],
+   "icloud-findmy-live.info": [
+    "2026-11-20T00:00:47Z",
+    "2026-11-23T00:00:40Z"
+   ],
+   "icloud-finm.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "icloud-fotos.app": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "icloud-id.rip": [
+    "2026-11-17T02:25:55Z",
+    "2026-12-05T00:00:50Z"
+   ],
+   "icloud-keychain-customer-care-number.pages.dev": [
+    "2026-12-02T21:00:56Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "icloud-maps-locate.app": [
+    "2026-11-20T00:00:47Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "icloud-my.rip": [
+    "2026-11-17T07:42:56Z",
+    "2026-12-05T06:00:39Z"
+   ],
+   "icloud-ny.rip": [
+    "2026-11-17T20:46:59Z",
+    "2026-12-05T06:00:39Z"
+   ],
+   "icloud-p.com": [
+    "2026-12-02T00:01:02Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "icloud-system-ugrade.xyz": [
+    "2026-12-02T15:00:55Z",
+    "2026-12-03T12:01:07Z"
+   ],
+   "icloud-verification.com": [
+    "2026-11-27T18:00:56Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "icloud.map-supports.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-22T11:31:05Z"
+   ],
+   "icloud.you": [
+    "2026-11-26T06:00:43Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "icloud0411.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "icloudapi.top": [
+    "2026-12-01T08:59:29Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "icloudfindmysoporte.help": [
+    "2026-11-25T18:00:42Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "icloudflndmy.us": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "icloudmaps.app": [
+    "2026-11-25T18:00:42Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "icloudmx-ayuda.help": [
+    "2026-11-26T18:00:40Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "icloudsmydevice.us": [
+    "2026-12-05T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "icloudsupportpr.ink": [
+    "2026-11-27T18:00:56Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "id-paypalservice.dev": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ijpress.account-paypal.antimoney-laundering.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "info-eng-ledgerlive-learn.typedream.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "info-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ingdirect-accesoweb-login.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ingdirect-clienteweb-login.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "ingdirect-gestionservicio.com": [
+    "2026-11-20T06:00:44Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "ingdirect-incidencias-app.com": [
+    "2026-11-29T06:00:53Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ingdirect-iniciosoporte.com": [
+    "2026-11-17T02:25:55Z",
+    "2026-11-26T23:42:45Z"
+   ],
+   "ingdirect-plataforma-clientes.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "ingdirect-portal-ingreso.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ingdirect-servicios-clientes.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "ingdirect-usuario-login.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "iniciamazon.com.br": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-12.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "instagram-2-blond.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-baittouts-login.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-cam.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-change-password.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-chi.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-cloud.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-coin.org": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-copy.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-fe.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-five-gamma.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-frontpage.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-groupe-invite.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-inky.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-jennifer.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-login-page-two.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-login-pi-seven.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-login.desireblueuniforms.com": [
+    "2026-11-19T14:00:48Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "instagram-login.hashnode.dev": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-new-version.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-one-alpha.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-open.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-profile-789.vercel.app": [
+    "2026-11-22T02:00:46Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "instagram-register.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-services.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-session.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "instagram-stories-facebook-1.pages.dev": [
+    "2026-11-25T05:00:50Z",
+    "2026-11-25T12:00:52Z"
+   ],
+   "instagram-tip.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram-zeta.vercel.app": [
+    "2026-11-19T14:00:48Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagram.dothome.co.kr": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "instagram030.github.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "instagram157.github.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "instagram90sedition.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramaccount.info": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramchatsview999.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramcoverrbrasilinstagram.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramdefrancisco.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramfollowers146.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramfollowers7894.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramfollowersfake.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramlikescheap.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramlogin-k.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramlogin124.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramlogin24.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramlogin68.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramlogin74.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramlogin77.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramlogin99.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramloginpage111.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramloginpassword.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagrammalo.blogspot.com": [
+    "2026-11-21T14:00:39Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramrecovery.blogspot.com": [
+    "2026-11-22T14:00:38Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramsnp.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramsupporte.vercel.app": [
+    "2026-11-28T14:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramsupportverify.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "instagramusicabrasilinstagram.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "io-docs--trezor.gitbook.io": [
+    "2026-11-22T02:00:46Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "io-trezostarts.pages.dev": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ios.cnba-binance.com.cn": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ios.web-binance-ba.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "ios.web-cn-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "ios.zhorg-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "itau-cassino.com": [
+    "2026-11-15T09:14:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "itau-snowy.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "itau.granometrics.io": [
+    "2026-11-26T12:00:42Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "itaucotascontempladas.com.br": [
+    "2026-11-28T00:00:44Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "itauhomeinstbank.ooguy.com": [
+    "2026-11-27T20:00:39Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "itcserv.net": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "itm.ebay.co.uk.6e960cfc01e049.de": [
+    "2026-12-04T14:00:53Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "j-ctagroup.paypal-support.antimoney-laundering.org": [
+    "2026-11-25T18:00:42Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "jayaram0550.github.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "jnqa-whatsapp.com": [
+    "2026-12-01T00:01:12Z",
+    "2026-12-02T06:00:50Z"
+   ],
+   "join-my-group-whatsapp-bwh.pages.dev": [
+    "2026-11-23T18:00:48Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "join-my-group-whatsapp-ewm.pages.dev": [
+    "2026-11-27T07:00:46Z",
+    "2026-11-27T11:00:51Z"
+   ],
+   "josebernardinogonza-pixel.github.io": [
+    "2026-11-15T01:49:20Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "jp-coinbase.com": [
+    "2026-11-22T18:00:38Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "jsqnjzyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "jszjissd.ph-whatsapp.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kelissa.org": [
+    "2026-11-25T14:00:44Z",
+    "2026-11-26T00:00:53Z"
+   ],
+   "kg5.04d.mytemp.website": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kie3ei-19.lulitagood544305gw10tr7g.workers.dev": [
+    "2026-11-30T13:48:57Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "kie3ei-7.lulitagood544305gw10tr7g.workers.dev": [
+    "2026-11-30T13:48:57Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "klarnaplayes.shop": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kmwp-whatsapp.com": [
+    "2026-12-01T00:01:12Z",
+    "2026-12-02T06:00:50Z"
+   ],
+   "kora-office365.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kraken--17att.net": [
+    "2026-11-28T00:00:44Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kraken-17--at.net": [
+    "2026-11-28T01:00:41Z",
+    "2026-12-03T12:01:07Z"
+   ],
+   "kraken-24.net": [
+    "2026-11-25T22:00:45Z",
+    "2026-12-04T00:00:57Z"
+   ],
+   "kraken-binance.cn": [
+    "2026-11-21T18:00:21Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "kraken-cc.com": [
+    "2026-11-27T23:00:43Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kraken-exchange.help": [
+    "2026-11-21T00:00:43Z",
+    "2026-11-26T06:00:43Z"
+   ],
+   "kraken-onion.cc": [
+    "2026-12-02T17:01:14Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kraken-site.shop": [
+    "2026-11-24T08:00:45Z",
+    "2026-11-25T12:00:52Z"
+   ],
+   "kraken-v2tor.info": [
+    "2026-12-01T00:01:12Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ktp3ze-2.innapreston544306gwtjh64s.workers.dev": [
+    "2026-11-30T13:48:57Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "ktp3ze-5.innapreston544306gwtjh64s.workers.dev": [
+    "2026-11-30T13:48:57Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "kuc0inlgin2.gitbook.io": [
+    "2026-11-29T14:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kuc0inlgin5.gitbook.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kucoin-referral-code-pt.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kucoinapp.pages.dev": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kucoinblock.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kucoindeep.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kucoinlogin.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kucoinloginii-1.gitbook.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kucoinloign.gitbook.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kucoinnxlogis.gitbook.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kucoinprologin.gitbook.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kucoinrewards.blogspot.com": [
+    "2026-11-17T02:25:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kucoinspro.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "kzxysgitlab.coinbase-secured.com": [
+    "2026-11-26T23:42:45Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "l-whatsapp.com": [
+    "2026-11-30T18:01:03Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "lapaca.webdirecto.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-27T11:00:51Z"
+   ],
+   "ld-icloud.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ld-icloud.info": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "learn.microsofth.com": [
+    "2026-11-22T06:00:42Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "ledger-live-download-sso-conect.typedream.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ledger-live-login-access.pages.dev": [
+    "2026-11-27T02:00:51Z",
+    "2026-11-27T06:00:42Z"
+   ],
+   "ledger-live-login-web.square.site": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ledgerlive-app-web.pages.dev": [
+    "2026-11-21T18:00:21Z",
+    "2026-11-22T00:00:47Z"
+   ],
+   "ledgerlive-desktop--get.pages.dev": [
+    "2026-11-23T18:00:48Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "ledgerlive-desktop-eu.pages.dev": [
+    "2026-11-23T14:00:50Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "ledgrr-start-info.gitbook.io": [
+    "2026-11-22T02:00:46Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ledgrr-strt-auth-io.square.site": [
+    "2026-11-17T02:25:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ledzer-live.square.site": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "leia-santander.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "lewisc99.github.io": [
+    "2026-11-18T20:23:05Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "lgincdn.microsoftspros.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "link.fedexmx.app": [
+    "2026-12-05T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "link.m365cloud-microsoft.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "lite.paypal-login.antimoney-laundering.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T00:00:40Z"
+   ],
+   "live-ledgre.com": [
+    "2026-11-18T11:28:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "live.microsoft-login.cloud": [
+    "2026-11-26T00:00:53Z",
+    "2026-11-26T06:00:43Z"
+   ],
+   "livepackagetracking.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "lmomimro.barclaysea.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "log--ledgrelive--connect.pages.dev": [
+    "2026-11-29T02:00:56Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "log-in-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "login-appleid.info": [
+    "2026-12-05T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "login-coinbase.net": [
+    "2026-11-21T18:00:21Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "login-dev.instagram-services.com": [
+    "2026-11-20T18:00:44Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "login-east3.cashappps.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "login-facebookaccount.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "login-microsoftonline-42.pages.dev": [
+    "2026-11-29T17:40:04Z",
+    "2026-11-29T18:00:59Z"
+   ],
+   "login-my-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "login-outlook365.yzz.me": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "login-page-instagram.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "login-page-instagram.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "login-xfinitysimple.weebly.com": [
+    "2026-11-19T02:00:49Z",
+    "2026-11-28T23:00:57Z"
+   ],
+   "login.agentforce.cc": [
+    "2026-11-17T02:25:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "login.coinbase-secured.com": [
+    "2026-11-20T00:00:47Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "login.icloudhelp.com": [
+    "2026-11-21T00:00:43Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "login.m-microsoft.com": [
+    "2026-11-19T00:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "login.microsoftonline.bamboohr.app": [
+    "2026-11-19T01:15:22Z",
+    "2026-11-25T12:00:52Z"
+   ],
+   "login.microsoftonline.rcm-portal.at": [
+    "2026-11-19T18:00:41Z",
+    "2026-11-24T05:53:41Z"
+   ],
+   "login.microsoftonline.xrb.okx.mybluehost.me": [
+    "2026-11-20T18:00:44Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "login.microsoftspros.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "loginlive.microsoftspros.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "loginms.microsoft-login.cloud": [
+    "2026-11-26T00:00:53Z",
+    "2026-11-26T06:00:43Z"
+   ],
+   "loginw.microsoftspros.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "logistics.cn-fedex.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "lonato-cc-il-leone-shopping-center.vodafone-on-line.it": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id": [
+    "2026-11-29T17:40:04Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id": [
+    "2026-11-29T17:40:04Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "lovefive-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "lovelybake.googlecloudservices.com": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "lukas.paypal-com-aspi-dll.us": [
+    "2026-12-02T00:01:02Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "lut.openanthropic.com": [
+    "2026-11-18T20:23:05Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "ly-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "m-facebookk.com.vn": [
+    "2026-11-29T03:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "m-whatsapp.net": [
+    "2026-11-20T18:00:44Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "m.citex-pro.com": [
+    "2026-11-20T18:00:44Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "m.web-binance-ba.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "m.web-cn-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "m.yahoo-c7entertainment.com.cn": [
+    "2026-11-26T20:00:44Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "m.zhorg-binance.com.cn": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "ma-amazon.com": [
+    "2026-12-04T23:47:21Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "macieladvogados.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "madison.paypal-updates.antimoney-laundering.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "mail.bankofamerica-tx.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mail.bbvaexperiences.com": [
+    "2026-11-22T18:00:38Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mail.cash-app-en.com": [
+    "2026-11-24T18:00:41Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mail.cashapp-account-security-check.165-154-255-254.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mail.cashapp-secure-account-access.165-154-255-254.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mail.coinbase-backup.com": [
+    "2026-11-26T18:00:40Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mail.coinbase-secured.com": [
+    "2026-11-24T18:00:41Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "mail.epicgtx.com": [
+    "2026-12-05T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mail.glovonetwork.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mail.googlenewsgh.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "mail.login.microsoftonline.xrb.okx.mybluehost.me": [
+    "2026-11-20T18:00:44Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mail.netflixpayment.info": [
+    "2026-11-30T18:01:03Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "mail.outlookmails.de": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mail.swift-hsbc.com": [
+    "2026-11-18T20:23:05Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mail03.icloudservice.nl": [
+    "2026-11-24T09:01:04Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "mail04.icloudservice.nl": [
+    "2026-11-24T09:01:04Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "manage-cashapp-accountinformation.165-154-255-254.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "manchesterorganics.in-onedrive.com": [
+    "2026-12-04T09:57:12Z",
+    "2026-12-04T12:00:53Z"
+   ],
+   "marcosmarroquin23.github.io": [
+    "2026-11-15T01:49:20Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "matheusmartino97.github.io": [
+    "2026-11-22T02:00:46Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "maytheek.com": [
+    "2026-11-23T06:00:49Z",
+    "2026-11-25T12:00:52Z"
+   ],
+   "mb-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "meet-googlee46347975696.pages.dev": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "meet-googlee7563454656.pages.dev": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "meet-googlee7823629056.pages.dev": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "meme-facebook.blogspot.com": [
+    "2026-11-21T14:00:39Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "meraksoul.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mercadonacapitalai.com": [
+    "2026-11-30T23:01:09Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "mercadonagpt-pt.fyi": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamask-ai-agent.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-28T11:53:07Z"
+   ],
+   "metamask-connect.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamask-docs-git-dependabot-npmandya-5f7441-consensys-ddffed67.vercel.app": [
+    "2026-11-22T14:00:38Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "metamask-launchpad.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "metamask-login.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamask-six.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamask-telegram.pages.dev": [
+    "2026-11-29T23:57:27Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "metamask-walent.gitbook.io": [
+    "2026-12-04T02:01:04Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamask-wallet.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamask-web.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamask.ledgerwallet.support": [
+    "2026-12-05T07:00:40Z",
+    "2026-12-05T12:02:37Z"
+   ],
+   "metamask173.blogspot.com": [
+    "2026-11-26T14:00:45Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamaskchromeextensionn.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-24T17:28:46Z"
+   ],
+   "metamaskcryptocards.com": [
+    "2026-11-30T13:48:57Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamaskdiuxtension.gitbook.io": [
+    "2026-11-20T14:00:45Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamaskemailverification.com": [
+    "2026-11-17T02:25:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamaskextensionnn.gitbook.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamaskexzxtension.gitbook.io": [
+    "2026-11-25T14:00:44Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "metamaskiologii.gitbook.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamaskoanlogin.gitbook.io": [
+    "2026-11-19T01:15:22Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "metamaskrlmxten.gitbook.io": [
+    "2026-11-29T14:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamaskscdn-webio.framer.website": [
+    "2026-12-02T02:00:51Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "metamasksdiohrome.gitbook.io": [
+    "2026-11-25T14:00:44Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamaskuxlogen.gitbook.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "metamaskwallett.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-24T17:28:46Z"
+   ],
+   "mi-santander.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "microsoft-login-verify.online": [
+    "2026-11-25T19:00:46Z",
+    "2026-11-26T00:00:53Z"
+   ],
+   "microsoft-online.gr": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "microsoft-telemetry.at": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "microsoft.o356.ee": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "microsoft.pedrolllogroup.com": [
+    "2026-11-25T14:00:44Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "microsoft.updata.net.cn": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "microsoft0117.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "microsoft365businessbasic.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "microsoft365updates.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "microsoftcom-link.com": [
+    "2026-11-25T03:00:52Z",
+    "2026-11-25T12:00:52Z"
+   ],
+   "microsoftedge.microsofth.com": [
+    "2026-11-22T06:00:42Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "microsofth.com": [
+    "2026-11-22T06:00:42Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "microsoftjk.eu.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "microsoftonline-billing-verification-secured-help.52-234-33-034.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "microsoftsignin.azurewebsites.net": [
+    "2026-11-23T14:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "microsoftwordob.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mirror-google.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "monjaro-amazon.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "moonstream-instagram-com.vercel.app": [
+    "2026-11-18T20:23:05Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "movistar-recaudo-epayc.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "movistararena.cl": [
+    "2026-11-20T21:00:43Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "mp.microsofth.com": [
+    "2026-11-22T06:00:42Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "mqklzsuh.coinbase-secured.com": [
+    "2026-11-19T00:00:52Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "mta-sts.google-alerter.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "multimedia-penetration-gba-perry.trycloudflare.com": [
+    "2026-11-25T00:00:51Z",
+    "2026-11-27T11:00:51Z"
+   ],
+   "my-coinbase.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "my-kraken.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "my-kraken.ru": [
+    "2026-12-01T13:00:58Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "my-spotify.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mydhlapp.com": [
+    "2026-11-29T06:00:53Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "mylogin-microsoftonline.com": [
+    "2026-11-23T18:00:48Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "name-chatgpt.com": [
+    "2026-12-05T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "neda-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflix-actualizar.com": [
+    "2026-11-29T00:00:55Z",
+    "2026-11-29T18:00:59Z"
+   ],
+   "netflix-bobby.web.app": [
+    "2026-11-27T02:00:51Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "netflix-catalogue.com": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflix-clon-eight-beta.vercel.app": [
+    "2026-11-25T14:00:44Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "netflix-col.vercel.app": [
+    "2026-11-25T14:00:44Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "netflix-convert-arsya.pages.dev": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "netflix-coral-zeta.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflix-dashboard-login.23-099-70-096.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "netflix-dashboard-login.8-219-97-148.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflix-help.syracusehousepainters.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflix-homepage-pi.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflix-log-in-dashboard.167-71-143-126.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "netflix-login.blogspot.com": [
+    "2026-11-21T14:00:39Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "netflix-register.help": [
+    "2026-11-25T18:00:42Z",
+    "2026-11-28T11:53:07Z"
+   ],
+   "netflix-seven-rose.vercel.app": [
+    "2026-11-27T02:00:51Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "netflix-signin-update-billing-secured-mainapp-payment-decline.104-248-114-136.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "netflix-signin-update-billing-secured-mainapp-payment-decline.161-35-102-243.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "netflix-signin-update-payment-secure-verify-billing-mainapp.52-234-33-034.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "netflix-signin-update-payment-secured-billing-mainapp.52-234-33-034.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflix-signin-update-payment-secured-billing-mainsec.51-79-117-114.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "netflix-signin-update-payment-secured-billing-verify-account.104-248-114-136.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "netflix-signin-update-payment-secured-billing-verify-account.167-71-10-235.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "netflix-signin-update-payment-secured-billing-verifying.161-35-102-243.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "netflix-signin-update-payment-secured-billing-verifying.167-71-10-235.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "netflix-signin-update-payment-verify-billing-mainapp.104-248-114-136.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "netflix-signin-verifying-billing-secure-payment-update.52-166-65-2.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "netflix-signin-verifying-billing-secure-payment-update.52-234-33-034.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "netflix-signin-verifying-billing-secure-payment-update.82-119-81-020.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "netflix-support-center.com": [
+    "2026-11-28T06:00:47Z",
+    "2026-11-28T23:00:57Z"
+   ],
+   "netflix-update.employmentlawyerlongisland.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflix-updateinfo.com": [
+    "2026-11-18T20:23:05Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflix-updatepayment.com": [
+    "2026-11-17T02:25:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflix-upgrade.com": [
+    "2026-11-17T02:25:55Z",
+    "2026-11-25T12:00:52Z"
+   ],
+   "netflix-web-site-three.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflix.ky": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "netflix.memberaccess-recovery.23-99-70-96.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "netflix.paineljota.top": [
+    "2026-11-24T02:00:55Z",
+    "2026-11-24T17:28:46Z"
+   ],
+   "netflix.surf": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflix.vpnuse.eu.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflix6.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflixa.shop": [
+    "2026-11-17T07:42:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflixbymanoj.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflixcol.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "netflixfeitoaqui.com.br": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflixinyourneighborhoodnm.com": [
+    "2026-11-24T05:53:41Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "netflixmedia.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflixquebec.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflixsupport.help": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflixv1.activisionvip.net": [
+    "2026-11-30T01:23:52Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "netflixvoid.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflixy-bixy.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "netflixzap.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "network-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "new-netflix-eight.vercel.app": [
+    "2026-12-04T02:01:04Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "node.coinbase-secured.com": [
+    "2026-11-21T00:00:43Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "noreply-icloud.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "notexistslqthujai.netflix-signin-verifying-billing-secure-payment-update.40-113-33-046.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "notexistsnotexistsbill-account-netflix.40-113-33-46.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "notexistssocxqnfn.netflix-signin-update-payment-secured-billing-mainsec.23-099-70-096.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "notexistswww.amazon-signin-update-payment-secure-verify-billing-mainsec.23-099-70-096.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "notexistswww.codrfpkl.netflix-signin-update-payment-secured-billing-mainsec.104-243-38-18.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "notexistswww.netflix-signin-update-payment-secured-billing-mainapp.161-35-102-243.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "notexistswww.netflix-signin-update-payment-secured-billing-mainsec.52-176-40-210.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "notexistswww.notexistswww.www.www.bill-account-netflix.40-113-33-46.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "notexistswww.notexistswww.www.www.netflix-dashboard-login.167-71-143-126.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "notexistswww.ntbnbkct.netflix-signin-update-payment-secured-billing-mainsec.167-71-10-235.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "notexistswww.www.amazon-signin-update-payment-secure-verify-billing-mainsec.40-113-33-046.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "notexistswww.www.bill-netflix-dashboard-account.52-166-65-002.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "notexistswww.www.dashboard-netflix-en-us-verification.23-099-70-096.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "notexistswww.www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.03-129-34-049.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "notexistswww.www.www.bill-account-netflix.40-113-33-46.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "notexistswww.www.www.lqthujai.netflix-signin-verifying-billing-secure-payment-update.40-113-33-046.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "notexistswww.www.www.netflix-signin-update-payment-secured-billing-mainsec.52-176-40-210.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "notexistswww.www.www.www.www.www.account-netflix-payment.52-166-65-2.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "notifications.microsoft-ssl.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ns1.az": [
+    "2026-11-22T02:00:46Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "nw-facebook.blogspot.com": [
+    "2026-11-21T01:21:42Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "nyc.netflix-switzerlandch.com": [
+    "2026-11-15T17:45:41Z",
+    "2026-11-22T00:00:47Z"
+   ],
+   "nzgh-whatsapp.com": [
+    "2026-12-01T00:01:12Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "o-web-whatsapp.com": [
+    "2026-12-03T06:00:50Z",
+    "2026-12-03T12:01:07Z"
+   ],
+   "oauthe-xfinity-comm.weebly.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "oauthe-xfinity.weebly.com": [
+    "2026-11-25T14:00:44Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "oauthes-xfinity.weebly.com": [
+    "2026-11-28T14:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "office365-authenticator.com": [
+    "2026-11-21T00:00:43Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "office365.internal-alerts.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "office365.rricrosoft-offices.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "office365licensingsupport.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "office365thunderbirdsetup.pages.dev": [
+    "2026-11-25T17:00:44Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "oilmarkgroup.com": [
+    "2026-12-02T02:00:51Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "olashilex.github.io": [
+    "2026-12-02T14:01:08Z",
+    "2026-12-05T15:00:40Z"
+   ],
+   "olx.allegrolokalnie.top": [
+    "2026-11-28T08:00:41Z",
+    "2026-11-28T23:00:57Z"
+   ],
+   "onedrive.at-us.therelayservice.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "onedrivemainfiledocument.com": [
+    "2026-11-29T17:40:04Z",
+    "2026-11-29T18:00:59Z"
+   ],
+   "open-instagram.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "openai--ads.com": [
+    "2026-11-19T04:00:50Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "openanthropic.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "opensea-six.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "opensea-team.help": [
+    "2026-11-17T07:42:56Z",
+    "2026-11-28T11:53:07Z"
+   ],
+   "openseadeals.shop": [
+    "2026-11-23T18:00:48Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "opensealogin1.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "openseaproks007.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "openseavxr.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ossama-instagram.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ouegw.org.cn": [
+    "2026-12-04T23:47:21Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "outlook-8.onrender.com": [
+    "2026-11-25T14:00:44Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "outlook-cloud-microsoft-aakalgaaaaaahyqdeapmec2bya.com": [
+    "2026-11-28T18:00:44Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "outlook-confirm.com": [
+    "2026-12-03T06:00:50Z",
+    "2026-12-03T06:00:50Z"
+   ],
+   "outlook-live365.github.io": [
+    "2026-11-15T13:58:02Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "outlook-mailer.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "outlook-notifications.com": [
+    "2026-11-22T18:00:38Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "outlook-portal.pages.dev": [
+    "2026-11-30T18:01:03Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "outlook-silk-nine.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "outlook.accountonline-officeportal.lunarvelvetshell.org": [
+    "2026-11-24T18:00:41Z",
+    "2026-11-27T06:00:42Z"
+   ],
+   "outlook.microsoftspros.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "outlook.verifytoken.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "outlook.webaccess-alert.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "outlookmail.social": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "outlookmails.de": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "outlookquarantinenotice.com": [
+    "2026-11-18T20:23:05Z",
+    "2026-11-27T11:00:51Z"
+   ],
+   "outlooksa.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "packaging.onedrive.business": [
+    "2026-11-21T06:00:53Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "page-instagram.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "page-kucoin-en-us.typedream.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "pagina-inicial-instagram-anesoledar.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "pagina-inicial-instagram.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "paivudinho.github.io": [
+    "2026-11-27T14:00:54Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "parentlinkportal.com": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "paxgold-binance.com.cn": [
+    "2026-11-21T18:00:21Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "pay.paykmc.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "payoneer-s2.paypal-com-aspi-dll.us": [
+    "2026-12-02T06:00:50Z",
+    "2026-12-02T06:00:50Z"
+   ],
+   "paypal-4389id.icu": [
+    "2026-11-30T16:00:59Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "paypal-password.antimoney-laundering.org": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T00:00:50Z"
+   ],
+   "paypal-password.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "paypal-verify.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3faee8d569c51c61ce.qubetracker.com": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "paypal.com-login-account.horizonorganicgrowingyears.com": [
+    "2026-12-01T06:00:52Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "paypal.com-support-cgi-bin-account-helpweb-help.old.prodrivers.eu": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "paypal.com.cgi-bin.cmd.login-submit.dispatch.5885d80a13c0db1f8e263663d3faee8db2b24fervtvtb45n7b84f.rodjagalli.com": [
+    "2026-12-02T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "paypal.com.us-cgi-bin.webscr-cmd-login-run.telar.cl": [
+    "2026-11-23T18:00:48Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "paypal.com.yunjin-tec.com": [
+    "2026-11-27T14:00:54Z",
+    "2026-12-04T12:00:53Z"
+   ],
+   "paypal.kinoloft.de": [
+    "2026-11-26T18:00:40Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "paypalacc.shop": [
+    "2026-11-21T17:00:45Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "paypalcorp.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "paypall.shop": [
+    "2026-11-21T17:00:45Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "pdev.paypal-verification.antimoney-laundering.org": [
+    "2026-11-25T06:00:47Z",
+    "2026-11-25T06:00:47Z"
+   ],
+   "perfectgiftchoice.life": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ph.dev3.account-paypal.antimoney-laundering.org": [
+    "2026-11-29T00:00:55Z",
+    "2026-11-29T05:00:54Z"
+   ],
+   "photos-instagram.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "php-intesasanpaolo-assistenza.wasmer.app": [
+    "2026-11-23T14:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "phpmyadmin.coinbase-secured.com": [
+    "2026-11-15T17:45:41Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "platform-kraken.cc": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "play-amazon.site": [
+    "2026-11-25T04:00:53Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "play.googleappsbr.com": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "playstore-google.click": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "playstore-google.info": [
+    "2026-12-03T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "plugins.sugar-outlook.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "pochtabank.pay.www.yandex.ozon.paypal-caseid89.paypalmoneyfree.com": [
+    "2026-12-05T06:00:39Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "porrtal-stpmex.com": [
+    "2026-11-15T01:49:20Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "portal.sso.us-east-1.armazon.me": [
+    "2026-11-28T19:19:36Z",
+    "2026-11-29T11:00:51Z"
+   ],
+   "portall-stpmex.com": [
+    "2026-11-15T01:49:20Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "pousadaparaisodocarmo.com.br": [
+    "2026-11-15T01:49:20Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "powerbi.microsofth.com": [
+    "2026-11-22T06:00:42Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "premio-instagram.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "premium-scotiabank.vercel.app": [
+    "2026-11-29T02:00:56Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "prestamo-santander-cliente.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "prime-atualizacaocadastral-amazon.top": [
+    "2026-11-24T18:00:41Z",
+    "2026-11-24T23:01:08Z"
+   ],
+   "primequill.wolfpackadventure.surf": [
+    "2026-11-25T17:00:44Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "procasmexico.com": [
+    "2026-11-19T06:00:54Z",
+    "2026-11-25T18:00:42Z"
+   ],
+   "products.microsoftspros.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "profil-facebook-saya.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "r-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "r-icloud.com": [
+    "2026-11-22T06:00:42Z",
+    "2026-11-22T06:00:42Z"
+   ],
+   "random.microsofth.com": [
+    "2026-11-22T06:00:42Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "rcb.cuj.temporary.site": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "rd.coinbase-assists.com": [
+    "2026-12-04T00:00:57Z",
+    "2026-12-04T00:00:57Z"
+   ],
+   "reactivar-microsoft-live.iceiy.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-24T11:00:44Z"
+   ],
+   "recover-paypal-p73809.com": [
+    "2026-11-15T17:45:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "recreate-instagrampage.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "redeemgift-amazon.com": [
+    "2026-11-28T00:00:44Z",
+    "2026-12-03T12:01:07Z"
+   ],
+   "reg-kraken.ru": [
+    "2026-12-01T14:00:53Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "remboursement-confirmation-vinted.bolt.host": [
+    "2026-11-30T18:01:03Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "renouveler-spotify.com": [
+    "2026-11-16T00:55:32Z",
+    "2026-11-22T00:00:47Z"
+   ],
+   "res.microsoftspros.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "reserveringenavonturenboerderij.nl": [
+    "2026-11-15T01:49:20Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "resultados.santanderarena.cl": [
+    "2026-11-16T07:52:26Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "rewardsplatform.microsofth.com": [
+    "2026-11-22T06:00:42Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "rgnmsfve.mgsfpgkn.zyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "roblox.com.am": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "roblox.com.bo": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "roblox.com.bz": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-24T00:00:55Z"
+   ],
+   "roblox.com.ee": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "roblox.com.et": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "roblox.com.gr": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "roblox.com.gt": [
+    "2026-11-17T20:46:59Z",
+    "2026-11-22T06:00:42Z"
+   ],
+   "roblox.com.kz": [
+    "2026-11-20T16:00:44Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "roblox.com.ml": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-22T06:00:42Z"
+   ],
+   "roblox.com.pt": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "roblox.com.ss": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "roblox.com.sy": [
+    "2026-11-20T01:17:38Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ruddycruzc.github.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "s1027ipmi.paypal-updates.antimoney-laundering.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "samplel-ks6yxvur5-instagramm.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "sandbox.fifa-careerportal.com": [
+    "2026-11-22T18:00:38Z",
+    "2026-11-26T06:00:43Z"
+   ],
+   "santander-bloquear.com": [
+    "2026-11-23T06:00:49Z",
+    "2026-11-23T12:00:50Z"
+   ],
+   "santander-comprovante-fr8kq2lm7xv9pqa4nx.duckdns.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "santander-comprovante-r7kqtg9ycnkpzgxvzk.duckdns.org": [
+    "2026-11-18T22:14:16Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "santander-dev-week.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "santander-inicio.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "santander-revogar.com": [
+    "2026-11-27T06:00:42Z",
+    "2026-11-29T23:57:27Z"
+   ],
+   "santander.centralempresas.pro": [
+    "2026-11-28T14:00:50Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "santander2026.dothome.co.kr": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "saque-instagram.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "sbobet.uspsstampcollectors.com": [
+    "2026-11-21T06:00:53Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "schubert-kamphausen.de": [
+    "2026-11-25T14:00:44Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "seaxzh.cam": [
+    "2026-11-19T01:15:22Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "secret-trezor-io.pages.dev": [
+    "2026-11-21T14:00:39Z",
+    "2026-11-22T11:31:05Z"
+   ],
+   "secure-bridge-trezr-apps.typedream.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-01T12:01:05Z"
+   ],
+   "securedsupport-coinbase.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "securee-comcast.net": [
+    "2026-11-22T23:00:44Z",
+    "2026-11-23T00:00:40Z"
+   ],
+   "security-awareness.microsoft365.studio": [
+    "2026-11-23T06:00:49Z",
+    "2026-11-23T16:00:49Z"
+   ],
+   "security-eng.coinbase-secured.com": [
+    "2026-11-21T00:00:43Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "security-kraken.com": [
+    "2026-12-01T06:00:52Z",
+    "2026-12-01T18:00:52Z"
+   ],
+   "security-server-stat-kng4.bolt.host": [
+    "2026-11-17T02:25:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "security.email-microsoft.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "selliue-3ae-12.odakeegan74330j2.workers.dev": [
+    "2026-11-29T14:00:56Z",
+    "2026-11-29T23:57:27Z"
+   ],
+   "selliue-3ae-16.odakeegan74330j2.workers.dev": [
+    "2026-11-29T14:00:56Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "selliue-3ae-19.odakeegan74330j2.workers.dev": [
+    "2026-11-29T14:00:56Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "selliue-3ae-6.odakeegan74330j2.workers.dev": [
+    "2026-11-29T14:00:56Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "selliue-3ae-9.odakeegan74330j2.workers.dev": [
+    "2026-11-29T14:00:56Z",
+    "2026-11-29T18:00:59Z"
+   ],
+   "send-secure-trustwallet-usdt-bip20.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "server4.netflix-switzerlandch.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-22T00:00:47Z"
+   ],
+   "seurexpress.wpenginepowered.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "sexy-whatsapp.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "shares.onedrive1.com": [
+    "2026-11-26T18:00:40Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "shiny-forest-1d9f.sigmundbaron255mlg3.workers.dev": [
+    "2026-11-26T14:00:45Z",
+    "2026-11-26T23:42:45Z"
+   ],
+   "signin.aws.login.emekastudios.co.za": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "signin.broker": [
+    "2026-11-28T14:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "signin.google-k12-alert.com": [
+    "2026-11-21T18:00:21Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "simulador-credito-auto-bbva.ideeo.mx": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-28T17:00:45Z"
+   ],
+   "sip.coinbase-secured.com": [
+    "2026-11-29T06:00:53Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "site.com-microsoftonline-ondrive.ca": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "sitemaps.fifa-hiring.com": [
+    "2026-11-25T06:00:47Z",
+    "2026-11-25T12:00:52Z"
+   ],
+   "siyarata-assets-web.whatsappapk.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-29T05:00:54Z"
+   ],
+   "siyarata-assets-workbench.whatsappapk.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-29T05:00:54Z"
+   ],
+   "sk-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "smartscreen.microsofth.com": [
+    "2026-11-22T06:00:42Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "smmpanel.today": [
+    "2026-11-26T02:00:46Z",
+    "2026-11-26T06:00:43Z"
+   ],
+   "snmxtehc.coinbase-secured.com": [
+    "2026-11-20T00:00:47Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "spellapp.com": [
+    "2026-11-23T14:00:50Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "spire-binance.com.cn": [
+    "2026-11-22T18:00:38Z",
+    "2026-11-27T18:00:56Z"
+   ],
+   "sports.netflixuae.com": [
+    "2026-11-21T18:00:21Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "spotify-client-beta.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "spotify-clon-by-akshit.netlify.app": [
+    "2026-11-15T01:49:20Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "spotify-login-teal.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "spotify-music-dev.netlify.app": [
+    "2026-12-03T13:31:48Z",
+    "2026-12-05T15:00:40Z"
+   ],
+   "spotify-profile.herokuapp.com": [
+    "2026-12-04T02:01:04Z",
+    "2026-12-05T15:00:40Z"
+   ],
+   "spotify-react-omega-murex.vercel.app": [
+    "2026-11-27T14:00:54Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "spotify.arfatech.in": [
+    "2026-11-22T14:00:38Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "spotifymode.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "spotifypremiumapk.pk": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "spotifypremiumm.com.in": [
+    "2026-12-03T02:00:52Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "spotifypremiummodapk.com.co": [
+    "2026-11-21T06:00:53Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "spotifypremiummodapk.io.in": [
+    "2026-11-22T02:00:46Z",
+    "2026-11-22T06:00:42Z"
+   ],
+   "spotifypremiumz.net": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "spotifyprimiumapk.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "spotifysvotingslink.ct.ws": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "spotifyzonepro-dl.fwh.is": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "spwww.paypal-updates.antimoney-laundering.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-23T00:00:40Z"
+   ],
+   "srcds1023-bom1.paypal-com-aspi-dll.us": [
+    "2026-12-02T06:00:50Z",
+    "2026-12-02T06:00:50Z"
+   ],
+   "sscope.sa": [
+    "2026-12-02T14:01:08Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "sso-auth.com": [
+    "2026-11-17T20:46:59Z",
+    "2026-11-22T20:00:38Z"
+   ],
+   "sso-site-ledgrr.square.site": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "sso-trezor-io-start-cdn-en.typedream.app": [
+    "2026-11-29T02:00:56Z",
+    "2026-11-29T18:00:59Z"
+   ],
+   "start-ledgren.zapier.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "start-ledgrr.pages.dev": [
+    "2026-11-29T11:00:51Z",
+    "2026-11-29T11:00:51Z"
+   ],
+   "steamcommunity-com.steam000.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "steamcommunity.blog": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "steamcommunity.ing": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "stericycle.bill-account-netflix.52-176-40-210.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "stericycle.www.bill-account-netflix.52-176-40-210.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "stericycle.www.www.dashboard-netflix-en-us-verification.23-099-70-096.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "stericycle.www.www.www.bill-netflix-dashboard-account.52-166-65-002.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "stericycle.www.www.www.dashboard-netflix-en-us-verification.104-243-38-18.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "steuerquimica.cl": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "strutsupportsystems.com": [
+    "2026-11-29T14:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "sue-wellsfargo.com": [
+    "2026-11-15T17:45:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "suite-app-docs-trezr.typedream.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "suite-trezor-auth-sso.typedream.app": [
+    "2026-12-04T14:00:53Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "support-apple.help": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "support-appleld.info": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "support-barclays-inc.info": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "support-center-apple.wasmer.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "support-google.help": [
+    "2026-12-05T02:00:40Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "support-ledgrcom-start-web.typedream.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-26T06:00:43Z"
+   ],
+   "support.google.com.search.er.in": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "support.zoom.us.on1.d165.dpdns.org": [
+    "2026-11-30T18:01:03Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "support.zoom.us.sgvip12.skylar.web.id": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "support.zoom.us.trojan.d165.dpdns.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "support.zoom.us.vless.d165.dpdns.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "supporte-icloud.com": [
+    "2026-11-30T06:00:45Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "swmxnamazon.co.jp.updaterji.mwhpkg.ph": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "t4-kraken.com": [
+    "2026-11-20T00:00:47Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "tara-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "tb-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "teachschool.up.railway.app": [
+    "2026-11-24T14:00:43Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "teams-google.com": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "teams.microsoftonline-sharepoint.online": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "temuvsamazon.com": [
+    "2026-12-01T22:00:56Z",
+    "2026-12-05T15:00:40Z"
+   ],
+   "test.jsqnjzyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "testing.coinbase-secured.com": [
+    "2026-11-20T00:00:47Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "theamazon.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "tk-binance.cn": [
+    "2026-11-26T14:00:45Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "token-whatsapp.com": [
+    "2026-11-27T18:00:56Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "tqnxbwrc.coinbase-secured.com": [
+    "2026-11-26T23:42:45Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "trac6.accounts-paypal.antimoney-laundering.org": [
+    "2026-12-03T00:00:53Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "trackingnumbers.org": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "transfer-trust-wallet-1-ivory.vercel.app": [
+    "2026-11-28T01:24:46Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "trezo-io-helpe.pages.dev": [
+    "2026-11-27T06:00:42Z",
+    "2026-11-27T11:00:51Z"
+   ],
+   "trezo.shop": [
+    "2026-12-05T06:00:39Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "trezoorr--thego.gitbook.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "trezor-eo-startd.pages.dev": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "trezor-login-us-auth-start.typedream.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-25T06:00:47Z"
+   ],
+   "trezor-suite-eng-sushi.wasmer.app": [
+    "2026-11-27T14:00:54Z",
+    "2026-11-27T18:00:56Z"
+   ],
+   "trezor-suite-minsa.wasmer.app": [
+    "2026-11-26T14:00:45Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "trezor.ledgerwallet.support": [
+    "2026-12-05T07:00:40Z",
+    "2026-12-05T12:02:37Z"
+   ],
+   "trezorguide.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "trezoriowlte.gitbook.io": [
+    "2026-11-23T14:00:50Z",
+    "2026-11-24T23:01:08Z"
+   ],
+   "trezorsuite-app.gitbook.io": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "trezrhiwanlt.gitbook.io": [
+    "2026-11-17T02:25:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "tron-binance.cn": [
+    "2026-11-21T18:00:21Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "truegamefishing.com": [
+    "2026-11-18T11:28:50Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "trust-wallet-omega.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "trust-wallet.daservglobal.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "trustwallet-helpcenter.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "trustwallet-ownership.net": [
+    "2026-11-27T06:00:42Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "trustwallet-page.com": [
+    "2026-11-28T16:00:46Z",
+    "2026-12-01T18:00:52Z"
+   ],
+   "trustwallet-tokentwtowner.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "trustwallet.com-2fa.vip": [
+    "2026-11-22T02:00:46Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "trustwallet.com-chz.vip": [
+    "2026-12-02T02:00:51Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "trustwallet.com-gpt.vip": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "trustwallet.com-info.vip": [
+    "2026-11-17T20:46:59Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "trustwallet.com-ok.vip": [
+    "2026-11-15T13:58:02Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "trustwalletindia-beta.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "trustwalletinternational.com": [
+    "2026-11-28T23:00:57Z",
+    "2026-11-29T18:00:59Z"
+   ],
+   "tunishopia.tn": [
+    "2026-11-15T17:45:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "tvkrqejy.netflix-signin-verifying-billing-secure-payment-update.15-204-247-101.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "twitterbikeusahq.shop": [
+    "2026-11-21T12:00:38Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "twittergroup.netflixuae.com": [
+    "2026-11-21T18:00:21Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "twittertots.coinbase-assists.com": [
+    "2026-12-04T00:00:57Z",
+    "2026-12-04T00:00:57Z"
+   ],
+   "twitterw-wiki.com": [
+    "2026-11-15T17:45:41Z",
+    "2026-11-24T11:00:44Z"
+   ],
+   "uniswap-binance.cn": [
+    "2026-11-21T18:00:21Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "update-your-paypal.com.gruposuplidores.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "urmwzapi.coinbase-secured.com": [
+    "2026-11-28T06:00:47Z",
+    "2026-11-28T06:00:47Z"
+   ],
+   "us-2dq.paypal-support.antimoney-laundering.org": [
+    "2026-11-28T00:00:44Z",
+    "2026-11-28T06:00:47Z"
+   ],
+   "us13zoom.us": [
+    "2026-11-23T18:00:48Z",
+    "2026-11-24T11:00:44Z"
+   ],
+   "us14zoom.us": [
+    "2026-11-23T18:00:48Z",
+    "2026-11-24T11:00:44Z"
+   ],
+   "us22zoom.us": [
+    "2026-11-25T18:00:42Z",
+    "2026-11-26T11:00:41Z"
+   ],
+   "us23zoom.us": [
+    "2026-11-26T18:00:40Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "us24zoom.us": [
+    "2026-11-28T18:00:44Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "us25zoom.us": [
+    "2026-11-30T18:01:03Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "us26zoom.us": [
+    "2026-11-30T18:01:03Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "us27zoom.us": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "us30zoom.us": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "usdt.hotmail666.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "user.coinbase-secured.com": [
+    "2026-11-21T18:00:21Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "uso4zoom.us": [
+    "2026-11-21T18:00:21Z",
+    "2026-11-24T11:00:44Z"
+   ],
+   "usps-orders.com": [
+    "2026-11-26T18:00:40Z",
+    "2026-11-27T18:00:56Z"
+   ],
+   "usps-vmts.azurewebsites.net": [
+    "2026-11-24T02:00:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "usps.avaturefed.net": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "uspsaunitedworkforce.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "uspseast.us": [
+    "2026-12-04T18:00:59Z",
+    "2026-12-04T18:00:59Z"
+   ],
+   "uspss.pages.dev": [
+    "2026-11-16T07:52:26Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "uspssmartparcellocker.tech": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "uspsstampcollectors.com": [
+    "2026-11-21T06:00:53Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "uttarafoundationbd.microsoftlab.net": [
+    "2026-12-03T03:00:52Z",
+    "2026-12-05T16:00:39Z"
+   ],
+   "v0-exodus-wallet-app.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "v0-rebrand-to-coinbase.vercel.app": [
+    "2026-12-01T02:00:59Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "v0-trezor-suite-website.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "v1-coinbase.com": [
+    "2026-11-24T18:00:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "v3ille.netflix-verification.fr": [
+    "2026-11-15T17:45:41Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "venditoriamazon.com": [
+    "2026-11-18T11:28:50Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "vendruco2.github.io": [
+    "2026-11-22T02:00:46Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "verif-identite-vinted-compte.bolt.host": [
+    "2026-12-01T22:00:56Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "verificarcuenta-micros0ft2026way.zya.me": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "verify-google-app.netlify.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "verify.coinbase-invest.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "verifyaccount-google.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-26T23:42:45Z"
+   ],
+   "viewpackagetracking.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "vinted.pl-412542.cfd": [
+    "2026-12-04T16:52:53Z",
+    "2026-12-05T00:00:50Z"
+   ],
+   "vinted.pl-643639l4.cfd": [
+    "2026-12-02T21:00:56Z",
+    "2026-12-03T12:01:07Z"
+   ],
+   "vinted.pl-oferta-8208-8028-9028-8039.sbs": [
+    "2026-12-04T11:00:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "vinted.pl-oferta-9312-39123-342132-2312.sbs": [
+    "2026-11-30T01:23:52Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "vinted.pl-oferta19027150.sbs": [
+    "2026-12-04T22:00:46Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "vinted.pl-payviaallegro83962864.cfd": [
+    "2026-12-01T10:40:42Z",
+    "2026-12-01T18:00:52Z"
+   ],
+   "vinted.pl564356.shop": [
+    "2026-12-04T21:00:53Z",
+    "2026-12-05T00:00:50Z"
+   ],
+   "vinted.repair": [
+    "2026-12-03T18:01:08Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "vodafone-admin-app.netlify.app": [
+    "2026-11-22T14:00:38Z",
+    "2026-11-29T11:00:51Z"
+   ],
+   "vodafone-business-berlin.de": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "vodafone-business-berlin.store": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "vodafone-dachau.de": [
+    "2026-12-04T14:00:53Z",
+    "2026-12-05T15:00:40Z"
+   ],
+   "vodafone-on-line.it": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-26T18:00:40Z"
+   ],
+   "vodafoner.top": [
+    "2026-12-04T23:47:21Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "vvapi.googlemapp.com": [
+    "2026-12-03T18:01:08Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "vvxhfgtt.amazon-signin-update-payment-secure-verify-billing-mainsec.167-71-10-235.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "vxeqptds.trendyolal31.coinbase-assists.com": [
+    "2026-12-04T00:00:57Z",
+    "2026-12-04T00:00:57Z"
+   ],
+   "w1-whatsapp.com.cn": [
+    "2026-11-21T18:00:21Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "wahat-ipp.sa-onedrive.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "waleed-rafi.github.io": [
+    "2026-12-05T14:00:42Z",
+    "2026-12-05T15:00:40Z"
+   ],
+   "wallet.trezor.io.258660e1-client.id": [
+    "2026-11-28T18:00:44Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "waniakanwal13.github.io": [
+    "2026-11-22T14:00:38Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "wbr-accountcapabilities-pa-googleapis-com-74e403f04cba0091.craftedbyecho.com": [
+    "2026-11-29T06:00:53Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "wbr-passwordsleakcheck-pa-googleapis-com-becf32ff0cd20307.craftedbyecho.com": [
+    "2026-11-29T06:00:53Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "wbr-update-googleapis-com-b37d6661baab456a.craftedbyecho.com": [
+    "2026-11-29T06:00:53Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "wc-020cba42b24a.ouxhbuse.netflix-signin-verifying-billing-secure-payment-update.104-243-38-18.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "wc-13d0baf9cf59.ouxhbuse.netflix-signin-verifying-billing-secure-payment-update.104-243-38-18.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "wc-3b870a52efd3.ouxhbuse.netflix-signin-verifying-billing-secure-payment-update.104-243-38-18.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "wc-3b870a52efd3.www.ouxhbuse.netflix-signin-verifying-billing-secure-payment-update.104-243-38-18.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "wc-691207f1b1df.ouxhbuse.netflix-signin-verifying-billing-secure-payment-update.104-243-38-18.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "wc-f388a5c139b0.www.ouxhbuse.netflix-signin-verifying-billing-secure-payment-update.104-243-38-18.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "web-trezor-io-start-us.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "web.chatgptaigt.com": [
+    "2026-12-05T07:00:40Z",
+    "2026-12-05T15:00:40Z"
+   ],
+   "web.whatsappe.us.cc": [
+    "2026-11-25T14:00:44Z",
+    "2026-11-28T06:00:47Z"
+   ],
+   "webmail.glovonetwork.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "webmail.icloudservice.nl": [
+    "2026-11-24T09:01:04Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "webmail.login-microsoft-update-billing-online-secure-mainapp.20-14-89-105.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T17:28:46Z"
+   ],
+   "webmail.netflixpayment.info": [
+    "2026-11-30T18:01:03Z",
+    "2026-12-02T12:01:15Z"
+   ],
+   "webpage-edge-start-trezo.pages.dev": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "webproxy.goku8.workers.dev": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "wellsfargo.com-account-verification.flipd.gg": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-01T18:00:52Z"
+   ],
+   "wellsfargobanking.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "wellsfargocentersuites.com": [
+    "2026-11-28T04:00:42Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "wellsfargochatservices.com": [
+    "2026-12-01T06:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "wellsfargocustomerservice.com": [
+    "2026-11-29T00:00:55Z",
+    "2026-12-01T18:00:52Z"
+   ],
+   "whatsapp-dp-images.in": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsapp-fast.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsapp-groub.pages.dev": [
+    "2026-11-30T21:00:59Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "whatsapp-gruppo-connect.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-22T18:00:38Z"
+   ],
+   "whatsapp-iamsuyash.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsapp-integrator.pages.dev": [
+    "2026-11-26T00:00:53Z",
+    "2026-11-26T06:00:43Z"
+   ],
+   "whatsapp-leados-web.pages.dev": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "whatsapp-main.vercel.app": [
+    "2026-12-05T02:00:40Z",
+    "2026-12-05T15:00:40Z"
+   ],
+   "whatsapp-online.me": [
+    "2026-11-19T16:00:52Z",
+    "2026-11-22T06:00:42Z"
+   ],
+   "whatsapp-pc.com.cn": [
+    "2026-11-22T18:00:38Z",
+    "2026-11-26T00:00:53Z"
+   ],
+   "whatsapp-pussy-blonde.pages.dev": [
+    "2026-11-29T12:00:45Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "whatsapp-sex-2ew.pages.dev": [
+    "2026-11-30T05:00:46Z",
+    "2026-11-30T06:00:45Z"
+   ],
+   "whatsapp-sex-7hf.pages.dev": [
+    "2026-11-21T19:00:42Z",
+    "2026-11-22T00:00:47Z"
+   ],
+   "whatsapp-sex-free.pages.dev": [
+    "2026-12-04T06:00:50Z",
+    "2026-12-04T12:00:53Z"
+   ],
+   "whatsapp-verify.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsapp.blogspot.com": [
+    "2026-12-03T13:31:48Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsapp.certif-account.com": [
+    "2026-11-27T18:00:56Z",
+    "2026-11-28T06:00:47Z"
+   ],
+   "whatsapp.checkleaked.cc": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-01T15:00:58Z"
+   ],
+   "whatsapp.dir.com.my": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-02T00:01:02Z"
+   ],
+   "whatsapp.emeklialbay.site": [
+    "2026-11-19T14:00:48Z",
+    "2026-12-03T12:01:07Z"
+   ],
+   "whatsapp.tamil.bid": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsapp.viewclass.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsapp.waplusapks.net": [
+    "2026-12-03T13:31:48Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsapp1-4f3.pages.dev": [
+    "2026-11-29T03:00:52Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "whatsapp11-cnj.pages.dev": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsapp2233.com": [
+    "2026-11-27T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsapp724.blogspot.com": [
+    "2026-12-03T13:31:48Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsappcampaign.online": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsappfreewhatsapp.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsappjeni.online": [
+    "2026-12-04T07:45:19Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsappmebeton.site": [
+    "2026-11-27T18:00:56Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "whatsappo-ten.vercel.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsappzen.com": [
+    "2026-12-03T18:01:08Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "whatsappzoeiras.blogspot.com": [
+    "2026-11-21T01:21:42Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "whm.8331202-coinbase.com": [
+    "2026-12-04T23:47:21Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "windows-ledger-live.typedream.app": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "winnersvoyagetours.com": [
+    "2026-11-20T14:00:45Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "wise-transfer.com": [
+    "2026-11-17T02:25:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "worldtk-whatsapp.com.cn": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "wvvw--roblox.com": [
+    "2026-12-04T02:01:04Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "ww-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "www-binance-us.com": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "www-google-uk.wallet-veriffy.com": [
+    "2026-11-21T18:00:21Z",
+    "2026-11-22T06:00:42Z"
+   ],
+   "www-google.wallet-veriffy.com": [
+    "2026-11-21T18:00:21Z",
+    "2026-11-22T11:31:05Z"
+   ],
+   "www-icloud.my": [
+    "2026-12-05T06:00:39Z",
+    "2026-12-05T06:00:39Z"
+   ],
+   "www-instagram-com-erru.fronx.my.id": [
+    "2026-11-23T02:00:46Z",
+    "2026-11-23T18:00:48Z"
+   ],
+   "www-kucoin.pages.dev": [
+    "2026-11-28T20:00:53Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "www.amazon-signin-update-payment-secure-billing-mainapp.3-129-34-49.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.amazon-signin-update-payment-secure-verify-billing-mainapp.167-71-10-235.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.amazon-signin-update-payment-secure-verify-billing-mainsec.167-71-169-104.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.amazon-signin-update-payment-secure-verify-billing-mainsec.3-129-34-49.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.amazon-signin-update-payment-secure-verify-billing-mainsec.40-113-33-46.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.appleid-support-security-verify.40-113-33-046.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.appleid-support-security-verify.51-79-117-114.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.bill-account-netflix-dashboard.15-204-247-101.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "www.bill-netflix-dashboard-account.3-129-34-49.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.cbndbysw.login.microsoftonline-billing-verification-secured-help.03-129-34-049.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.dashboard-netflix-en-us-verification.167-71-10-235.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "www.gtxwdxyq.amazon-signin-update-payment-secure-billing-mainapp.40-113-33-46.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.login.microsoftonline-billing-verification-secured-help.03-129-34-049.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.login.microsoftonline-billing-verification-secured-help.167-71-169-104.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "www.netflix-dashboard-login.03-022-22-000.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "www.netflix-signin-update-payment-secured-billing-mainapp.35-179-33-128.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "www.netflix-signin-update-payment-secured-billing-mainsec.40-113-33-46.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.netflix-signin-verifying-billing-secure-payment-update.212-227-255-11.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-23T00:00:40Z"
+   ],
+   "www.notexistsntbnbkct.netflix-signin-update-payment-secured-billing-mainsec.167-71-10-235.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.notexistswww.notexistswww.www.www.bill-account-netflix.40-113-33-46.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.nvdqmmgf.amazon-signin-update-payment-secure-billing-mainapp.3-129-34-49.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.stericycle.amazon-signin-update-payment-secure-verify-billing-mainsec.167-71-143-126.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.stericycle.dashboard-netflix-en-us-verification.23-099-70-096.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.vkpsourd.login.microsoftonline-billing-verification-secured-help.54-037-73-097.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "www.wc-020cba42b24a.www.ouxhbuse.netflix-signin-verifying-billing-secure-payment-update.104-243-38-18.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.wthpqpte.login.microsoftonline-billing-verification-secured-help.54-037-73-097.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "www.www.30ee17940a1b0dec.www.netflix.memberaccess-recovery.40-113-33-046.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.amazon-signin-update-payment-secure-billing-mainapp.51-79-117-114.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.51-79-117-114.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.netflix-dashboard-login.52-234-33-034.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "www.www.netflix-signin-update-payment-secure-verify-billing-mainapp.167-71-10-235.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.netflix-signin-update-payment-secure-verify-billing-mainapp.167-71-169-104.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.netflix-signin-update-payment-secure-verify-billing-mainapp.51-79-117-114.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.netflix-signin-update-payment-secure-verify-billing-mainapp.52-234-33-034.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "www.www.netflix-signin-update-payment-secured-billing-mainsec.54-037-73-097.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "www.www.netflix.memberaccess-recovery.51-79-117-114.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.paypal.com.under-security.in": [
+    "2026-11-28T18:00:44Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "www.www.uhrmwpzj.netflix-signin-update-payment-secured-billing-mainsec.15-204-247-101.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.wc-691207f1b1df.ouxhbuse.netflix-signin-verifying-billing-secure-payment-update.104-243-38-18.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.54-037-73-097.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "www.www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "www.www.www.appleid-support-security-verify.51-79-117-114.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.dwiylwkp.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "www.www.www.fbfjglke.netflix-signin-update-payment-secured-billing-mainapp.40-113-33-046.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "www.www.www.netflix-dashboard-login.51-79-117-114.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.netflix-log-in-dashboard.167-71-10-235.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.netflix-signin-update-payment-secured-billing-mainapp.52-234-07-169.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "www.www.www.netflix-signin-update-payment-secured-billing-mainsec.03-129-34-049.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.netflix-signin-update-payment-secured-billing-mainsec.23-99-70-96.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.netflix-signin-update-payment-secured-billing-mainsec.52-234-07-169.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "www.www.www.netflix.memberaccess-recovery.15-204-247-101.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.40-113-33-046.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.www.appleid-support-security-verify.52-176-40-210.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "www.www.www.www.netflix-signin-update-payment-secured-billing-mainapp.40-113-33-046.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.www.netflix-signin-update-payment-secured-billing-mainsec.52-234-07-169.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "www.www.www.www.netflix.memberaccess-recovery.23-099-70-096.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.www.www.amazon-signin-update-payment-secure-billing-mainapp.52-176-40-210.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.03-129-34-049.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "www.www.www.www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.51-79-117-114.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "www.www.www.www.www.netflix-dashboard-login.23-099-70-096.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-24T13:00:49Z"
+   ],
+   "www.www.www.xxdjqszw.amazon-signin-update-payment-secure-verify-billing-mainsec.52-234-07-169.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-12-03T18:01:08Z"
+   ],
+   "www.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "www1.coinbase-login-usa.com": [
+    "2026-11-16T07:52:26Z",
+    "2026-12-02T18:00:56Z"
+   ],
+   "wwwhelp.paypal.support.clientid32988932.geosolum.com.br": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "xbna-whatsapp.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-01T18:00:52Z"
+   ],
+   "xfinity-106534.square.site": [
+    "2026-11-24T14:00:43Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "xfinity-account-access.weebly.com": [
+    "2026-12-05T02:00:40Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "xfinity-billing.com": [
+    "2026-11-21T23:50:05Z",
+    "2026-11-23T00:00:40Z"
+   ],
+   "xfinity-voice-message.framer.website": [
+    "2026-11-29T14:00:56Z",
+    "2026-11-30T12:00:49Z"
+   ],
+   "xfinitydesktoplogin.weebly.com": [
+    "2026-11-29T02:00:56Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "xfinityecure.weebly.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "xfinityinfoltdorgltd.weebly.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "xfinityloggingin.weebly.com": [
+    "2026-11-24T02:00:55Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "xfinitymailogs.weebly.com": [
+    "2026-11-22T02:00:46Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "xfinitysigninpages.weebly.com": [
+    "2026-12-05T02:00:40Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "xfinityteamhelper.weebly.com": [
+    "2026-11-26T02:00:46Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "xfinityteamlogin.weebly.com": [
+    "2026-11-26T02:00:46Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "xfinityupdateinfo.weebly.com": [
+    "2026-11-18T20:23:05Z",
+    "2026-11-23T06:00:49Z"
+   ],
+   "xfinityupdates.com": [
+    "2026-11-30T03:00:42Z",
+    "2026-12-01T00:01:12Z"
+   ],
+   "xfinitywebslogin.weebly.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "xkhr-whatsapp.com": [
+    "2026-12-01T06:00:52Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "xr-amazon.com": [
+    "2026-11-29T17:40:04Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "xucoxuqh.amazon-signin-update-payment-secure-verify-billing-mainsec.54-037-73-097.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "yahoo-9game.com.cn": [
+    "2026-11-26T20:00:44Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "yahoo-c7entertainment.com.cn": [
+    "2026-11-26T20:00:44Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "yahoo888.xyz": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "yahooinfo.coinbase-secured.com": [
+    "2026-11-25T00:00:51Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "ym.icloudapi.top": [
+    "2026-12-01T08:59:29Z",
+    "2026-12-03T00:00:53Z"
+   ],
+   "ym.icloudapi.xyz": [
+    "2026-11-29T11:00:51Z",
+    "2026-11-30T18:01:03Z"
+   ],
+   "youknowwho-67.github.io": [
+    "2026-11-28T01:24:46Z",
+    "2026-11-28T18:00:44Z"
+   ],
+   "z-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "z-instagram.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "zaltiel.com.do": [
+    "2026-11-14T21:52:17Z",
+    "2026-11-27T23:00:43Z"
+   ],
+   "zbgv-whatsapp.com": [
+    "2026-12-01T18:00:52Z",
+    "2026-12-01T18:00:52Z"
+   ],
+   "zdxj-whatsapp.com": [
+    "2026-12-01T06:00:52Z",
+    "2026-12-01T06:00:52Z"
+   ],
+   "zeta-facebook.blogspot.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "zh-google-chrome.com": [
+    "2026-11-14T21:52:17Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "zh.cnw-binance.com.cn": [
+    "2026-12-02T18:00:56Z",
+    "2026-12-05T18:00:41Z"
+   ],
+   "zinqfbqw.amazon-signin-update-payment-secure-verify-billing-mainsec.52-166-65-002.cpanel.site": [
+    "2026-11-18T01:38:25Z",
+    "2026-11-22T19:19:33Z"
+   ],
+   "zkqw-whatsapp.com": [
+    "2026-12-01T06:00:52Z",
+    "2026-12-01T06:00:52Z"
+   ]
+  }
+ },
+ "source_counts": {
+  "cert-pl": 127798,
+  "destroylist": 237903,
+  "hagezi-tif": 869485,
+  "phishunt": 785
+ },
+ "version": 1
+}
