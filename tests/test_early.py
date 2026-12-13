@@ -587,3 +587,137 @@ class CatchAllTests(unittest.TestCase):
         self.assertEqual(self.web.lookups, [])
         self.ca(T0 + catchall.RECHECK, c.known).catchalls(["c.ph"])
         self.assertEqual(len(self.web.lookups), catchall.PROBES)
+
+
+# ------------------------------------------- slow pages and failures ---
+class SlowServer:
+    """A response that hands over one byte per read, each read taking a second."""
+
+    def __init__(self, clock: list[float]) -> None:
+        self.clock = clock
+
+    def read1(self, n: int) -> bytes:
+        self.clock[0] += 1.0
+        return b"x"
+
+
+class PageDeadlines(unittest.TestCase):
+    setUp, tearDown = EarlyWarningTests.setUp, EarlyWarningTests.tearDown
+    ew, run_once = EarlyWarningTests.ew, EarlyWarningTests.run_once
+
+    def borderline_pending(self) -> None:
+        self.run_once(T0)
+        self.web.size = 3 * ct.TILE
+        self.web.tiles[2] = names_tile([["facebook-gifts.com"]])
+
+    def state(self) -> dict:
+        return json.loads((self.dist / "state" / "early-warning.json").read_text())
+
+    def test_read_stops_at_the_deadline(self) -> None:
+        clock = [0.0]
+        data = pagecheck.read_until(SlowServer(clock), pagecheck.MAX_PAGE, 25.0, lambda: clock[0])
+        self.assertEqual(len(data), 25)                    # what arrived, not 400 KB
+
+    def test_try_is_saved_before_the_page_is_fetched(self) -> None:
+        self.borderline_pending()
+        seen_tries = []
+
+        def page(host: str) -> pagecheck.Page | None:
+            seen_tries.append(self.state()["pending"][host]["tries"])
+            return None
+        self.web.page = page
+        self.run_once(T0 + dt.timedelta(minutes=30))
+        self.assertEqual(seen_tries, [1])
+
+    def test_a_page_that_never_answers_does_not_hold_up_the_run(self) -> None:
+        import threading
+        self.borderline_pending()
+        release = threading.Event()
+        self.addCleanup(release.set)
+
+        def page(host: str) -> pagecheck.Page | None:
+            release.wait(30)
+            return None
+        self.web.page = page
+        with mock.patch.object(early, "PAGE_BUDGET", dt.timedelta(seconds=0.2)):
+            r = self.run_once(T0 + dt.timedelta(minutes=30))
+        self.assertTrue(any("page checks out of time: 1 abandoned" in n for n in r.notes), r.notes)
+        self.assertEqual(self.state()["pending"]["facebook-gifts.com"]["tries"], 1)
+
+    def test_checks_that_never_started_keep_their_try(self) -> None:
+        import threading
+        self.run_once(T0)
+        self.web.size = 3 * ct.TILE
+        self.web.tiles[2] = names_tile([["facebook-gifts.com"], ["facebook-shop.com"]])
+        release = threading.Event()
+        self.addCleanup(release.set)
+        started = []
+
+        def page(host: str) -> pagecheck.Page | None:
+            started.append(host)
+            if len(started) == 1:
+                release.wait(30)                    # the only worker is stuck on the first
+            return None
+        self.web.page = page
+        with mock.patch.object(early, "PAGE_BUDGET", dt.timedelta(seconds=0.2)), \
+                mock.patch.object(early, "PAGE_WORKERS", 1):
+            r = self.run_once(T0 + dt.timedelta(minutes=30))
+        self.assertTrue(any("1 abandoned, 1 left for the next run" in n for n in r.notes), r.notes)
+        pending = self.state()["pending"]
+        self.assertEqual(pending[started[0]]["tries"], 1)
+        other = ({"facebook-gifts.com", "facebook-shop.com"} - {started[0]}).pop()
+        self.assertEqual(pending[other]["tries"], 0)
+
+
+class DetectorFailure(unittest.TestCase):
+    def setUp(self) -> None:
+        from tests.test_pipeline import FakeWeb
+        self.tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.tmp)
+        self.dist, self.cache = self.tmp / "dist", self.tmp / "cache"
+        self.ct, self.feeds = FakeCT(), FakeWeb()
+        self.broken = False
+
+    def get(self, u: str) -> bytes:
+        if u.startswith(LOG_URL) or u in (early.LOG_LIST_URL, PSL_URL, TRANCO_URL):
+            if self.broken and u.endswith("/checkpoint"):
+                raise RuntimeError("unexpected trouble")
+            return self.ct.get(u)
+        return self.feeds.get(u)
+
+    def build(self, now: dt.datetime):
+        return Builder(repo=ROOT, dist=self.dist, cache=self.cache, get=self.get, now=now, min_entries=1,
+                       page_get=self.ct.page, resolve=self.ct.resolve).run(["complement", "early-warning"])
+
+    def test_failure_keeps_previous_hosts_and_the_other_lists(self) -> None:
+        self.build(T0)
+        self.ct.size = 3 * ct.TILE
+        self.ct.tiles[2] = names_tile([["paypal-login-verify.com"]])
+        self.build(T0 + dt.timedelta(minutes=30))
+        saved = (self.dist / "state" / "early-warning.json").read_text()
+        self.broken = True
+        rep = self.build(T0 + dt.timedelta(minutes=90))
+        self.assertTrue(rep.builds["complement"].published, rep.builds["complement"].failure)
+        self.assertTrue(rep.builds["early-warning"].published, rep.builds["early-warning"].failure)
+        self.assertIn("\npaypal-login-verify.com\n", (self.dist / "early-warning" / "domains.txt").read_text())
+        self.assertEqual(rep.sources["ct-lookalikes"].how, "failed")
+        self.assertTrue(any("detector failed" in w and "RuntimeError" in w for w in rep.warnings), rep.warnings)
+        self.assertEqual((self.dist / "state" / "early-warning.json").read_text(), saved)
+
+    def test_failure_with_nothing_saved_skips_only_early_warning(self) -> None:
+        self.broken = True
+        self.ct.get(early.LOG_LIST_URL)
+        rep = self.build(T0)
+        self.assertTrue(rep.builds["complement"].published, rep.builds["complement"].failure)
+        self.assertFalse(rep.builds["early-warning"].published)
+        self.assertIn("no usable copy of ct-lookalikes", rep.builds["early-warning"].failure)
+        self.assertFalse((self.dist / "early-warning").exists())
+
+    def test_corrupt_tile_only_pauses_that_log(self) -> None:
+        self.build(T0)
+        self.ct.size = 3 * ct.TILE
+        self.ct.tiles[2] = b"\x1f\x8b" + b"not really gzip"
+        rep = self.build(T0 + dt.timedelta(minutes=30))
+        self.assertTrue(rep.builds["early-warning"].published, rep.builds["early-warning"].failure)
+        self.assertEqual(rep.sources["ct-lookalikes"].how, "scanned")
+        self.assertTrue(any("will retry" in n for n in rep.sources["ct-lookalikes"].notes))

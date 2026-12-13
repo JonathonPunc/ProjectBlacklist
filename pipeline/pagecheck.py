@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import http.client
 import re
+import time
 import urllib.error
 import urllib.request
 from collections.abc import Callable, Iterable
@@ -20,6 +21,11 @@ from urllib.parse import urlsplit
 BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 MAX_PAGE = 400_000
+# A whole page check, start to finish. The socket timeout only bounds each
+# read, so a server that sends a byte every few seconds could otherwise hold
+# a worker (and the run) for hours.
+PAGE_DEADLINE = 25.0
+CHUNK = 64 * 1024
 
 _PASSWORD = re.compile(r"<input[^>]*type\s*=\s*[\"']?password", re.I)
 _SECRET = re.compile(r"seed phrase|recovery phrase|secret recovery|private key|mnemonic|"
@@ -38,8 +44,25 @@ class Page:
 PageGetter = Callable[[str], "Page | None"]
 
 
-def fetch_page(host: str, *, timeout: float = 8) -> Page | None:
-    """GET https://host/. None if it can't be reached at all."""
+def read_until(resp, limit: int, stop: float, clock: Callable[[], float] = time.monotonic) -> bytes:
+    """Read up to limit bytes, giving up at clock() >= stop with what has
+    arrived. Uses read1, which returns after one read from the socket, so a
+    slow server can't keep a single call going past the deadline."""
+    chunks: list[bytes] = []
+    got = 0
+    while got < limit and clock() < stop:
+        chunk = resp.read1(min(CHUNK, limit - got))
+        if not chunk:
+            break
+        chunks.append(chunk)
+        got += len(chunk)
+    return b"".join(chunks)
+
+
+def fetch_page(host: str, *, timeout: float = 8, deadline: float = PAGE_DEADLINE) -> Page | None:
+    """GET https://host/. None if it can't be reached at all. Whatever has
+    arrived after `deadline` seconds is judged as the page."""
+    stop = time.monotonic() + deadline
     req = urllib.request.Request(f"https://{host}/", headers={
         "User-Agent": BROWSER_UA, "Accept": "text/html,application/xhtml+xml,*/*;q=0.8",
         "Accept-Language": "en-US,en;q=0.9"})
@@ -49,7 +72,7 @@ def fetch_page(host: str, *, timeout: float = 8) -> Page | None:
             ctype = resp.headers.get("Content-Type", "")
             if ctype and "html" not in ctype.lower():
                 return Page(final, "")
-            data = resp.read(MAX_PAGE)
+            data = read_until(resp, MAX_PAGE, stop)
             charset = resp.headers.get_content_charset() or "utf-8"
     except urllib.error.HTTPError as exc:
         return Page(urlsplit(exc.geturl() or "").hostname or host, "")
