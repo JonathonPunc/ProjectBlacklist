@@ -110,6 +110,18 @@ class Lookalike(unittest.TestCase):
         self.assertGreater(len(d.brands), 20)
         self.assertGreaterEqual(d.score("paypal-login-verify.com").score, FLAG)
 
+    def test_real_config_false_positives_seen_in_production(self) -> None:
+        d = Detector.load(ROOT / "data" / "brands.toml", PublicSuffixList(PSL_PLUS))
+        # Walmart's own domains.
+        self.assertIsNone(d.score("mfa.wal-mart.com"))
+        self.assertIsNone(d.score("support.walmartdataventures.com"))
+        # "gmail" inside another word: Chiang Mai, someone's address as a name.
+        for host in ("chiangmailocal.org", "support.imgmail.com", "update.txgzgmail.example.com"):
+            s = d.score(host)
+            self.assertNotEqual(s.brand, "Google", host)
+        self.assertGreaterEqual(d.score("gmail-login-verify.com").score, FLAG)
+        self.assertGreaterEqual(d.score("secure-gmail-login.com").score, FLAG)
+
 
 # ---------------------------------------------------------------- CT ---
 
@@ -204,7 +216,7 @@ class FakeCT:
         self.pages: dict[str, pagecheck.Page | None] = {}
         self.calls: list[str] = []
         self.page_calls: list[str] = []
-        self.dns: dict[str, frozenset[str] | None] = {}    # exact names, or "*.ending" for a catch-all
+        self.dns: dict[str, frozenset[str] | str | None] = {}  # exact names, or "*.ending"; "timeout" times out
         self.lookups: list[str] = []
 
     def get(self, u: str) -> bytes:
@@ -231,14 +243,17 @@ class FakeCT:
 
     def resolve(self, host: str) -> frozenset[str] | None:
         self.lookups.append(host)
-        if host in self.dns:
-            return self.dns[host]
-        labels = host.split(".")
-        for i in range(1, len(labels)):
-            wild = "*." + ".".join(labels[i:])
-            if wild in self.dns:
-                return self.dns[wild]
-        return None
+        got = self.dns.get(host)
+        if host not in self.dns:
+            labels = host.split(".")
+            for i in range(1, len(labels)):
+                wild = "*." + ".".join(labels[i:])
+                if wild in self.dns:
+                    got = self.dns[wild]
+                    break
+        if got == "timeout":
+            raise catchall.TryAgain(host)
+        return got
 
 
 class EarlyWarningTests(unittest.TestCase):
@@ -425,6 +440,34 @@ class EarlyWarningTests(unittest.TestCase):
         self.assertIn("whatsapp-gifts.com", json.loads(path.read_text())["pending"])   # back for a check
         self.assertIn("whatsapp-gifts.com", self.web.page_calls)
 
+    def test_names_under_a_wildcard_domain_need_page_proof(self) -> None:
+        self.run_once(T0)
+        path = self.dist / "state" / "early-warning.json"
+        state = json.loads(path.read_text())
+        old = {"first": early._iso(T0), "flagged": early._iso(T0), "score": 4,
+               "reasons": ["brand PayPal", "words secure"]}
+        state["flagged"] = {"secure.paypal.wild-host.com": old,
+                            "account.paypal.wild-host.com": {**old, "confirmed": {"at": early._iso(T0), "by": "x"}}}
+        path.write_text(json.dumps(state))
+        self.web.dns = {"*.wild-host.com": frozenset({"192.0.2.10"}),           # answers any name
+                        "*.paypal-login-verify.com": frozenset({"192.0.2.20"})}  # so does this, but its own name is the brand's
+        self.web.pages["secure.paypal.wild-host.com"] = pagecheck.Page(
+            "secure.paypal.wild-host.com", "<title>Hosted by Example Hosting</title><p>Your web hotel</p>")
+        self.web.pages["login.paypal.wild-host.com"] = pagecheck.Page(
+            "login.paypal.wild-host.com", "<title>PayPal</title><form><input type='password'></form>")
+        self.web.size = 3 * ct.TILE
+        self.web.tiles[2] = names_tile([["login.paypal.wild-host.com"], ["secure.paypal-login-verify.com"]])
+        r = self.run_once(T0 + dt.timedelta(minutes=30))
+        self.assertEqual(r.hosts, {"account.paypal.wild-host.com",       # another feed listed it
+                                   "login.paypal.wild-host.com",         # its page proved it
+                                   "secure.paypal-login-verify.com"})
+        self.assertTrue(any("wildcard domains: 1 new names and 1 held" in n for n in r.notes), r.notes)
+        state = json.loads(path.read_text())
+        self.assertTrue(state["pending"]["secure.paypal.wild-host.com"]["wildcard"])
+        self.assertIn("under a domain that answers any name",
+                      state["flagged"]["login.paypal.wild-host.com"]["reasons"])
+        self.assertEqual(state["wildcards"]["wild-host.com"]["ips"], ["192.0.2.10"])
+
     def test_log_failure_keeps_cursor(self) -> None:
         self.run_once(T0)
         self.web.size = 3 * ct.TILE
@@ -577,6 +620,35 @@ class CatchAllTests(unittest.TestCase):
     def test_failed_lookup_is_neither(self) -> None:
         self.web.dns = {"*.nl": frozenset({"192.0.2.1"}), "gone.nl": None}
         self.assertEqual(self.ca().unregistered(["gone.nl"]), (set(), set()))
+
+    def test_wildcard_domains(self) -> None:
+        self.web.dns = {"*.wild-host.com": frozenset({"192.0.2.10"}),
+                        "own.wild-host.com": frozenset({"198.51.100.5"}),
+                        "*.workers.dev": frozenset({"104.21.0.1"})}
+        hosts = ["update.sharepoint.wild-host.com", "own.wild-host.com", "wild-host.com",
+                 "login.paypal-tools.com", "x.paypal-login.workers.dev"]
+        wild, settled = self.ca().wildcard(hosts)
+        self.assertEqual(wild, {"update.sharepoint.wild-host.com"})
+        self.assertEqual(settled, set(hosts))        # a platform's tenants are never doubted
+
+    def test_timeouts_are_retried_not_remembered(self) -> None:
+        self.web.dns = {"*.slow-host.com": "timeout", "*.ph": "timeout"}
+        c = self.ca()
+        self.assertEqual(c.wildcard(["a.b.slow-host.com"]), (set(), set()))
+        self.assertEqual(c.unregistered(["paypal-login.ph"]), (set(), set()))
+        self.assertNotIn("slow-host.com", c.domains)
+        self.assertNotIn("ph", c.known)
+        self.web.dns = {"*.slow-host.com": frozenset({"192.0.2.10"})}
+        self.assertEqual(c.wildcard(["a.b.slow-host.com"])[0], {"a.b.slow-host.com"})
+
+    def test_resolve_tells_a_timeout_from_no_such_name(self) -> None:
+        import socket
+        for errno, expect in ((socket.EAI_AGAIN, catchall.TryAgain), (socket.EAI_NONAME, None)):
+            with mock.patch.object(socket, "getaddrinfo", side_effect=socket.gaierror(errno, "x")):
+                if expect is None:
+                    self.assertIsNone(catchall.resolve("a.example.com"))
+                else:
+                    self.assertRaises(expect, catchall.resolve, "a.example.com")
 
     def test_probe_results_expire(self) -> None:
         c = self.ca()

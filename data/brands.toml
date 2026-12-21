@@ -4,7 +4,7 @@
 #         look-alike tricks such as 0->o, rn->m and lookalike Unicode letters)
 #         scores high. Also matched with one typo (paypai, netfiix).
 #         Names listed in `word_start` too only count at the start of a word
-#         (icloud-verify, not multicloud).
+#         (icloud-verify, not multicloud; gmail-login, not chiangmailocal).
 # weak    names that are also ordinary words: they only count as a whole
 #         word (chase-login, not purchased), and need other evidence too.
 # domains registrable domains the brand really owns. Hosts on them are never
@@ -73,6 +73,7 @@ domains = ["apple.com", "icloud.com", "me.com", "mzstatic.com", "apple-cloudkit.
 [[brand]]
 name = "Google"
 strong = ["gmail"]
+word_start = ["gmail"]
 weak = ["google"]
 domains = ["google.com", "gmail.com", "googleusercontent.com", "googleapis.com", "gstatic.com", "youtube.com", "goo.gl", "googlemail.com", "withgoogle.com", "google.dev", "web.app", "firebaseapp.com"]
 
@@ -239,7 +240,7 @@ domains = ["ebay.com", "ebay.co.uk", "ebay.de", "ebay.fr", "ebay.it", "ebay.es",
 [[brand]]
 name = "Walmart"
 strong = ["walmart"]
-domains = ["walmart.com", "walmart.ca", "walmartimages.com", "walmart.net"]
+domains = ["walmart.com", "walmart.ca", "walmartimages.com", "walmart.net", "wal-mart.com", "walmartdataventures.com"]
 
 [[brand]]
 name = "Venmo"

@@ -10,6 +10,10 @@ scores every hostname (pipeline.lookalike), and:
 
 Names that only lead to a registry's catch-all server (pipeline.catchall)
 were never registered, so they're skipped, and dropped if already held.
+Names under a registered domain that answers for any name were picked by
+whoever asked for the certificate, often a scanner, so the name alone
+doesn't count: they get a page check like a borderline name, unless the
+registered domain's own name already looks like the brand's.
 
 Flagged hosts stay listed for TTL. To measure how well this works, each run
 also notes when a flagged host shows up in one of the other feeds (phishunt,
@@ -55,6 +59,7 @@ RECHECK_AFTER = dt.timedelta(minutes=50)  # just under the hourly run, which oft
 MAX_TRIES = 3
 PENDING_FOR = dt.timedelta(days=1)
 TTL = dt.timedelta(days=14)
+WILDCARD_REASON = "under a domain that answers any name"
 
 
 def _iso(t: dt.datetime) -> str:
@@ -107,7 +112,7 @@ class EarlyWarning:
         self.pending: dict[str, dict] = data.get("pending", {})
         self.flagged: dict[str, dict] = data.get("flagged", {})
         self.catchall = catchall.CatchAll(detector.psl, resolve or catchall.resolve,
-                                          data.get("catchall", {}), now)
+                                          data.get("catchall", {}), now, data.get("wildcards", {}))
 
     # -- certificates -------------------------------------------------------
     def _new_names(self, notes: list[str]) -> tuple[set[str], int]:
@@ -251,6 +256,40 @@ class EarlyWarning:
             self.pending.pop(h, None)
         return len(junk)
 
+    def _wildcard(self, hosts) -> tuple[set[str], set[str]]:
+        """(hosts whose name was picked under a domain answering any name,
+        hosts settled either way). See pipeline.catchall.wildcard."""
+        doubt, settled = [], set()
+        for h in hosts:
+            reg = self.det.psl.registrable(h)
+            s = self.det.score(reg) if reg else None
+            if s is not None and s.score >= FLAG - 1:
+                settled.add(h)                    # the owner chose a brand-like name
+            else:
+                doubt.append(h)
+        wild, done = self.catchall.wildcard(doubt)
+        return wild, settled | done
+
+    def _to_page_check(self, host: str, score: int, reasons: list[str], brand: str,
+                       first: str | None = None) -> None:
+        self.pending[host] = {"first": first or _iso(self.now), "last": _iso(self.now), "tries": 0,
+                              "score": score, "reasons": [*reasons, WILDCARD_REASON],
+                              "brand": brand, "wildcard": True}
+
+    def _demote_wildcards(self) -> int:
+        """Send held names flagged by name alone under a wildcard domain to a
+        page check. Each name is looked at once."""
+        todo = [h for h, f in self.flagged.items()
+                if not f.get("wildcard_checked") and not f.get("confirmed") and not self._page_proof(h, f)]
+        wild, settled = self._wildcard(todo)
+        for h in settled - wild:
+            self.flagged[h]["wildcard_checked"] = True
+        for h in wild:
+            f = self.flagged.pop(h)
+            s = self.det.score(h)
+            self._to_page_check(h, f["score"], f["reasons"], s.brand if s else "", first=f["first"])
+        return len(wild)
+
     def _flag(self, host: str, score: int, reasons: list[str], *, first: str | None = None) -> None:
         if host not in self.flagged:
             self.flagged[host] = {"first": first or _iso(self.now), "flagged": _iso(self.now),
@@ -281,6 +320,7 @@ class EarlyWarning:
         notes: list[str] = []
         self._rescore()
         dropped = self._drop_unregistered()
+        demoted = self._demote_wildcards()
         names, certs = self._new_names(notes)
         hosts = {normalize(n[2:] if n.startswith("*.") else n) for n in names}
         hosts.discard(None)
@@ -300,11 +340,16 @@ class EarlyWarning:
             if s is not None and (s.score >= FLAG or (s.score == FLAG - 1 and h not in self.pending)):
                 candidates.append((h, s))
         junk, real = self.catchall.unregistered(h for h, _ in candidates)
+        wild, _ = self._wildcard(h for h, s in candidates if s.score >= FLAG and h not in junk)
         new_flags = new_pending = 0
         for h, s in candidates:
             if h in junk:
                 continue
-            if s.score >= FLAG:
+            if h in wild:
+                if h not in self.pending:
+                    self._to_page_check(h, s.score, s.reasons, s.brand)
+                    new_pending += 1
+            elif s.score >= FLAG:
                 self._flag(h, s.score, s.reasons)
                 self.pending.pop(h, None)
                 new_flags += 1
@@ -329,6 +374,9 @@ class EarlyWarning:
             traps = sorted(e for e, k in self.catchall.known.items() if k["ips"])
             notes.append(f"catch-all endings ({', '.join(traps)}): skipped {len(junk):,} new names "
                          f"and dropped {dropped:,} held ones that nobody registered")
+        if wild or demoted:
+            notes.append(f"wildcard domains: {len(wild):,} new names and {demoted:,} held ones "
+                         f"sent to a page check instead of flagged by name")
         if self.seen is not None:
             regs = set(reg_of.values())
             warm = "" if self.seen.warm else " (still warming up: most look new for the first 60 days)"
@@ -340,7 +388,7 @@ class EarlyWarning:
     def save(self) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         data = {"cursors": self.cursors, "pending": self.pending, "flagged": self.flagged,
-                "catchall": self.catchall.known}
+                "catchall": self.catchall.known, "wildcards": self.catchall.domains}
         tmp = self.path.with_suffix(".tmp")
         tmp.write_text(json.dumps(data, indent=1, sort_keys=True) + "\n", encoding="utf-8")
         tmp.replace(self.path)
