@@ -440,33 +440,63 @@ class EarlyWarningTests(unittest.TestCase):
         self.assertIn("whatsapp-gifts.com", json.loads(path.read_text())["pending"])   # back for a check
         self.assertIn("whatsapp-gifts.com", self.web.page_calls)
 
-    def test_names_under_a_wildcard_domain_need_page_proof(self) -> None:
-        self.run_once(T0)
+    def wildcard_run(self, held: dict[str, dict], new: list[str], now: dt.datetime, tile: int = 2) -> early.Result:
+        """Add held names to the state, then run with certificates for new."""
         path = self.dist / "state" / "early-warning.json"
         state = json.loads(path.read_text())
         old = {"first": early._iso(T0), "flagged": early._iso(T0), "score": 4,
                "reasons": ["brand PayPal", "words secure"]}
-        state["flagged"] = {"secure.paypal.wild-host.com": old,
-                            "account.paypal.wild-host.com": {**old, "confirmed": {"at": early._iso(T0), "by": "x"}}}
+        state["flagged"].update({h: {**old, **extra} for h, extra in held.items()})
         path.write_text(json.dumps(state))
-        self.web.dns = {"*.wild-host.com": frozenset({"192.0.2.10"}),           # answers any name
-                        "*.paypal-login-verify.com": frozenset({"192.0.2.20"})}  # so does this, but its own name is the brand's
-        self.web.pages["secure.paypal.wild-host.com"] = pagecheck.Page(
-            "secure.paypal.wild-host.com", "<title>Hosted by Example Hosting</title><p>Your web hotel</p>")
-        self.web.pages["login.paypal.wild-host.com"] = pagecheck.Page(
-            "login.paypal.wild-host.com", "<title>PayPal</title><form><input type='password'></form>")
-        self.web.size = 3 * ct.TILE
-        self.web.tiles[2] = names_tile([["login.paypal.wild-host.com"], ["secure.paypal-login-verify.com"]])
-        r = self.run_once(T0 + dt.timedelta(minutes=30))
-        self.assertEqual(r.hosts, {"account.paypal.wild-host.com",       # another feed listed it
-                                   "login.paypal.wild-host.com",         # its page proved it
-                                   "secure.paypal-login-verify.com"})
-        self.assertTrue(any("wildcard domains: 1 new names and 1 held" in n for n in r.notes), r.notes)
-        state = json.loads(path.read_text())
-        self.assertTrue(state["pending"]["secure.paypal.wild-host.com"]["wildcard"])
-        self.assertIn("under a domain that answers any name",
-                      state["flagged"]["login.paypal.wild-host.com"]["reasons"])
-        self.assertEqual(state["wildcards"]["wild-host.com"]["ips"], ["192.0.2.10"])
+        self.web.size = (tile + 1) * ct.TILE
+        self.web.tiles[tile] = names_tile([[n] for n in new])
+        r = self.run_once(now)
+        self.state = json.loads(path.read_text())
+        return r
+
+    def test_a_pile_of_names_under_a_wildcard_domain_needs_page_proof(self) -> None:
+        self.run_once(T0)
+        self.web.dns = {"*.wild-host.com": frozenset({"192.0.2.10"}),
+                        "*.paypal-login-verify.com": frozenset({"192.0.2.20"})}
+        junk = [f"x{i}.secure-paypal.wild-host.com" for i in range(early.PILE)]
+        own = [f"x{i}.secure.paypal-login-verify.com" for i in range(early.PILE)]   # its own name is the brand's
+        for h in junk:
+            self.web.pages[h] = pagecheck.Page(h, "<title>Hosted by Example Hosting</title>")
+        r = self.wildcard_run(dict.fromkeys(junk + own, {}), [], T0 + dt.timedelta(minutes=30))
+        self.assertEqual(r.hosts, set(own))
+        self.assertTrue(any(f"0 new names and {early.PILE} held" in n for n in r.notes), r.notes)
+        self.assertTrue(self.state["pending"][junk[0]]["wildcard"])
+        # Remembered: once they're gone, one more name doesn't start a new pile,
+        # but a page that asks for a password still gets a name listed.
+        bad = "login.paypal.wild-host.com"
+        self.web.pages[bad] = pagecheck.Page(bad, "<title>PayPal</title><form><input type='password'></form>")
+        r = self.wildcard_run({}, ["new.secure-paypal.wild-host.com", bad], T0 + dt.timedelta(days=2), tile=3)
+        self.assertEqual(r.hosts, set(own) | {bad})
+        self.assertFalse(set(junk) & set(self.state["pending"]))
+
+    def test_a_few_names_under_a_wildcard_domain_still_count(self) -> None:
+        self.run_once(T0)
+        self.web.dns = {"*.find-help.com": frozenset({"192.0.2.10"})}
+        held = [f"x{i}.secure-paypal.find-help.com" for i in range(early.PILE - 2)]
+        r = self.wildcard_run(dict.fromkeys(held, {}), ["login.paypal.find-help.com"], T0 + dt.timedelta(minutes=30))
+        self.assertEqual(r.hosts, {*held, "login.paypal.find-help.com"})
+        self.assertNotIn("find-help.com", self.state["wildcards"])       # not even looked up
+
+    def test_a_pile_with_a_proven_name_still_counts(self) -> None:
+        proofs = {"confirmed": {"at": early._iso(T0), "by": "x"}}, {"reasons": ["page asks for a password and names paypal"]}
+        for i, proof in enumerate(proofs):
+            self.run_once(T0)
+            self.web.dns = {f"*.scam{i}-host.com": frozenset({"192.0.2.10"})}
+            held = {f"x{n}.secure-paypal.scam{i}-host.com": {} for n in range(early.PILE)}
+            held[f"x0.secure-paypal.scam{i}-host.com"] = proof
+            r = self.wildcard_run(held, [], T0 + dt.timedelta(minutes=30))
+            self.assertLessEqual(set(held), r.hosts)
+
+    def test_a_pile_of_real_names_still_counts(self) -> None:
+        self.run_once(T0)                                    # no made-up name resolves here
+        held = dict.fromkeys((f"x{i}.secure-paypal.plain-host.com" for i in range(early.PILE)), {})
+        r = self.wildcard_run(held, [], T0 + dt.timedelta(minutes=30))
+        self.assertEqual(r.hosts, set(held))
 
     def test_log_failure_keeps_cursor(self) -> None:
         self.run_once(T0)

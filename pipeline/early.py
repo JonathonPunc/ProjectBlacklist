@@ -10,10 +10,12 @@ scores every hostname (pipeline.lookalike), and:
 
 Names that only lead to a registry's catch-all server (pipeline.catchall)
 were never registered, so they're skipped, and dropped if already held.
-Names under a registered domain that answers for any name were picked by
-whoever asked for the certificate, often a scanner, so the name alone
-doesn't count: they get a page check like a borderline name, unless the
-registered domain's own name already looks like the brand's.
+When PILE or more flagged names sit under one registered domain that answers
+for any name, a scanner probably made them up, so the name alone doesn't
+count: they get a page check like a borderline name. Scammers use such
+domains too, so names still count when there are only a few, when the domain's
+own name looks like a brand's, or when another feed or a page check has
+caught any name on it.
 
 Flagged hosts stay listed for TTL. To measure how well this works, each run
 also notes when a flagged host shows up in one of the other feeds (phishunt,
@@ -30,7 +32,7 @@ import datetime as dt
 import json
 import statistics
 import time
-from collections.abc import Callable
+from collections.abc import Callable, Iterable
 import zlib
 from concurrent.futures import ThreadPoolExecutor, wait
 from dataclasses import dataclass, field
@@ -63,6 +65,7 @@ RECHECK_AFTER = dt.timedelta(minutes=50)  # just under the hourly run, which oft
 MAX_TRIES = 3
 PENDING_FOR = dt.timedelta(days=1)
 TTL = dt.timedelta(days=14)
+PILE = 10                         # flagged names under one domain that make it suspect as scanner junk
 WILDCARD_REASON = "under a domain that answers any name"
 
 
@@ -115,6 +118,10 @@ class EarlyWarning:
         self.cursors: dict[str, int] = data.get("cursors", {})
         self.pending: dict[str, dict] = data.get("pending", {})
         self.flagged: dict[str, dict] = data.get("flagged", {})
+        # Domains whose names piled up, and when one was last seen. Remembered so
+        # that they don't have to pile up again once the first ones are gone.
+        self.piles: dict[str, str] = {d: t for d, t in data.get("piles", {}).items()
+                                      if now - _parse(t) <= TTL}
         self.catchall = catchall.CatchAll(detector.psl, resolve or catchall.resolve,
                                           data.get("catchall", {}), now, data.get("wildcards", {}))
 
@@ -282,38 +289,53 @@ class EarlyWarning:
             self.pending.pop(h, None)
         return len(junk)
 
-    def _wildcard(self, hosts) -> tuple[set[str], set[str]]:
-        """(hosts whose name was picked under a domain answering any name,
-        hosts settled either way). See pipeline.catchall.wildcard."""
-        doubt, settled = [], set()
+    def _wildcard(self, hosts: Iterable[str]) -> tuple[set[str], set[str]]:
+        """(hosts that are part of a pile under a domain answering any name,
+        hosts looked up and found not to be). See PILE."""
+        reg = self.det.psl.registrable
+        under: dict[str, set[str]] = {}
         for h in hosts:
-            reg = self.det.psl.registrable(h)
-            s = self.det.score(reg) if reg else None
-            if s is not None and s.score >= FLAG - 1:
-                settled.add(h)                    # the owner chose a brand-like name
-            else:
-                doubt.append(h)
-        wild, done = self.catchall.wildcard(doubt)
-        return wild, settled | done
+            r = reg(h)
+            if r and r != h:
+                under.setdefault(r, set()).add(h)
+        held: dict[str, set[str]] = {}
+        caught = set()                            # domains with a name proven bad
+        for h, f in self.flagged.items():
+            r = reg(h)
+            if r in under or r in self.piles:
+                held.setdefault(r, set()).add(h)
+                if f.get("confirmed") or self._page_proof(h, f):
+                    caught.add(r)
+        for r in caught:
+            self.piles.pop(r, None)
+        doubt = []
+        for r, hs in under.items():
+            s = self.det.score(r)
+            if (r not in caught and (r in self.piles or len(hs | held.get(r, set())) >= PILE)
+                    and not (s is not None and s.score >= FLAG - 1)):   # the owner chose a brand-like name
+                doubt += hs
+        wild, settled = self.catchall.wildcard(doubt)
+        for h in wild:
+            self.piles[reg(h)] = _iso(self.now)
+        return wild, settled - wild
 
-    def _to_page_check(self, host: str, score: int, reasons: list[str], brand: str,
-                       first: str | None = None) -> None:
-        self.pending[host] = {"first": first or _iso(self.now), "last": _iso(self.now), "tries": 0,
+    def _to_page_check(self, host: str, score: int, reasons: list[str], brand: str) -> None:
+        self.pending[host] = {"first": _iso(self.now), "last": _iso(self.now), "tries": 0,
                               "score": score, "reasons": [*reasons, WILDCARD_REASON],
                               "brand": brand, "wildcard": True}
 
     def _demote_wildcards(self) -> int:
-        """Send held names flagged by name alone under a wildcard domain to a
-        page check. Each name is looked at once."""
+        """Send held names flagged by name alone in a pile under a wildcard
+        domain to a page check. Each is looked up once."""
         todo = [h for h, f in self.flagged.items()
                 if not f.get("wildcard_checked") and not f.get("confirmed") and not self._page_proof(h, f)]
         wild, settled = self._wildcard(todo)
-        for h in settled - wild:
+        for h in settled:
             self.flagged[h]["wildcard_checked"] = True
         for h in wild:
             f = self.flagged.pop(h)
             s = self.det.score(h)
-            self._to_page_check(h, f["score"], f["reasons"], s.brand if s else "", first=f["first"])
+            self._to_page_check(h, f["score"], f["reasons"], s.brand if s else "")
         return len(wild)
 
     def _flag(self, host: str, score: int, reasons: list[str], *, first: str | None = None) -> None:
@@ -415,7 +437,8 @@ class EarlyWarning:
         """Write state; memory=False skips the (large) domain memory."""
         self.path.parent.mkdir(parents=True, exist_ok=True)
         data = {"cursors": self.cursors, "pending": self.pending, "flagged": self.flagged,
-                "catchall": self.catchall.known, "wildcards": self.catchall.domains}
+                "catchall": self.catchall.known, "wildcards": self.catchall.domains,
+                "piles": self.piles}
         tmp = self.path.with_suffix(".tmp")
         tmp.write_text(json.dumps(data, indent=1, sort_keys=True) + "\n", encoding="utf-8")
         tmp.replace(self.path)
