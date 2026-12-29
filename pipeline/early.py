@@ -27,7 +27,8 @@ import json
 import statistics
 import time
 from collections.abc import Callable
-from concurrent.futures import ThreadPoolExecutor
+import zlib
+from concurrent.futures import ThreadPoolExecutor, wait
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -51,6 +52,9 @@ CT_CHUNK = 1_000                  # tiles read from one log before switching to 
 CT_WORKERS = 16
 PAGE_CHECKS = 3_000               # per run; about an hour's borderline names plus re-checks
 PAGE_WORKERS = 128
+# All page checks in one run. With CT_BUDGET this keeps the detector well
+# inside the job's 40-minute limit, so the other lists still get published.
+PAGE_BUDGET = dt.timedelta(minutes=10)
 RECHECK_AFTER = dt.timedelta(minutes=50)  # just under the hourly run, which often starts late
 MAX_TRIES = 3
 PENDING_FOR = dt.timedelta(days=1)
@@ -149,7 +153,8 @@ class EarlyWarning:
                     for _, ns in ct.read_names(log, pos, stop, self.get, workers=CT_WORKERS):
                         certs += 1
                         names.update(ns)
-                except (FetchError, ValueError) as exc:
+                except (FetchError, ValueError, OSError, EOFError, zlib.error) as exc:
+                    # OSError, EOFError and zlib.error: a corrupt or cut-off gzip tile.
                     notes.append(f"{log.name}: {exc}; will retry from entry {pos:,}")
                     work.remove(w)
                     continue
@@ -203,12 +208,33 @@ class EarlyWarning:
                                          -_parse(self.pending[h]["first"]).timestamp()))[:PAGE_CHECKS]
         if not due:
             return 0
-        with ThreadPoolExecutor(PAGE_WORKERS) as pool:
-            pages = list(pool.map(self.page_get, due))
-        for host, page in zip(due, pages):
+        # Count the try before fetching, and save, so a run that never gets
+        # past this point (killed at the job's time limit, say) doesn't leave
+        # the same hosts waiting at zero tries for the next run to hang on.
+        for host in due:
+            self.pending[host]["tries"] += 1
+            self.pending[host]["last"] = _iso(self.now)
+        self.save(memory=False)
+        pool = ThreadPoolExecutor(PAGE_WORKERS)
+        futures = {pool.submit(self.page_get, h): h for h in due}
+        done, late = wait(futures, timeout=PAGE_BUDGET.total_seconds())
+        # Don't wait for stragglers: each one ends by its own deadline
+        # (pagecheck.PAGE_DEADLINE). Checks that never started get their try back.
+        pool.shutdown(wait=False, cancel_futures=True)
+        unstarted = [futures[f] for f in late if f.cancelled()]
+        for host in unstarted:
+            self.pending[host]["tries"] -= 1
+        if late:
+            notes.append(f"page checks out of time: {len(late) - len(unstarted)} abandoned, "
+                         f"{len(unstarted)} left for the next run")
+        for fut in done:
+            host = futures[fut]
             p = self.pending[host]
-            p["tries"] += 1
-            p["last"] = _iso(self.now)
+            try:
+                page = fut.result()
+            except Exception as exc:                  # a page getter bug shouldn't end the run
+                notes.append(f"page check of {host} failed: {type(exc).__name__}: {exc}")
+                continue
             if page is None:
                 continue
             kind, why = pagecheck.verdict(page, self._terms(p["brand"]), self._owned,
@@ -218,7 +244,7 @@ class EarlyWarning:
                 del self.pending[host]
             elif kind == "brand-site":
                 del self.pending[host]
-        return len(due)
+        return len(due) - len(unstarted)
 
     # -- bookkeeping --------------------------------------------------------
     def _rescore(self) -> None:
@@ -337,12 +363,24 @@ class EarlyWarning:
                          + ("; started a new generation" if self.seen.rotated else ""))
         return Result(set(self.flagged), notes, self._stats())
 
-    def save(self) -> None:
+    def save(self, *, memory: bool = True) -> None:
+        """Write state; memory=False skips the (large) domain memory."""
         self.path.parent.mkdir(parents=True, exist_ok=True)
         data = {"cursors": self.cursors, "pending": self.pending, "flagged": self.flagged,
                 "catchall": self.catchall.known}
         tmp = self.path.with_suffix(".tmp")
         tmp.write_text(json.dumps(data, indent=1, sort_keys=True) + "\n", encoding="utf-8")
         tmp.replace(self.path)
-        if self.seen is not None:
+        if memory and self.seen is not None:
             self.seen.save()
+
+
+def previous_hosts(dist: Path, now: dt.datetime) -> set[str] | None:
+    """Hosts the last good run listed and still within TTL, for a run where the
+    detector failed. None if there is no readable saved state."""
+    path = dist / "state" / "early-warning.json"
+    try:
+        flagged = json.loads(path.read_text(encoding="utf-8")).get("flagged", {})
+        return {h for h, f in flagged.items() if now - _parse(f["flagged"]) <= TTL}
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return None

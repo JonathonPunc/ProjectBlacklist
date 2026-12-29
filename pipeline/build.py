@@ -17,6 +17,7 @@ from .catchall import Resolver
 from .feeds import FEEDS, Feed
 from .fetch import FetchError, Getter, cached
 from .early import EarlyWarning
+from .early import previous_hosts as early_previous_hosts
 from .guard import Guard, load_tranco
 from .hosts import PublicSuffixList, normalize
 from .lookalike import Detector
@@ -177,12 +178,28 @@ class Builder:
     def _collect(self, feed: Feed, src: lic.Source, state: State) -> set[str] | None:
         rep = self.report.sources.setdefault(src.id, SourceReport(src.id))
         if feed.kind == "detector":
-            det = Detector.load(self.repo / "data" / "brands.toml", self.guard.psl)
-            memory = SeenDomains(self.seen, self.now) if self.seen else None
-            self.early = EarlyWarning(dist=self.dist, cache=self.cache, get=self.get, detector=det,
-                                      now=self.now, page_get=self.page_get, seen=memory,
-                                      resolve=self.resolve)
-            result = self.early.run()
+            # The detector is experimental and reaches out to CT logs and
+            # strangers' web pages. Whatever goes wrong there must not stop
+            # the other lists, so any failure keeps the hosts it listed before.
+            try:
+                det = Detector.load(self.repo / "data" / "brands.toml", self.guard.psl)
+                memory = SeenDomains(self.seen, self.now) if self.seen else None
+                self.early = EarlyWarning(dist=self.dist, cache=self.cache, get=self.get, detector=det,
+                                          now=self.now, page_get=self.page_get, seen=memory,
+                                          resolve=self.resolve)
+                result = self.early.run()
+            except Exception as exc:
+                self.early = None                     # its state stays as the last good run left it
+                why = f"{type(exc).__name__}: {exc}"
+                previous = early_previous_hosts(self.dist, self.now)
+                rep.how = "failed"
+                if previous is None:
+                    rep.notes.append(f"detector failed ({why}) and no earlier hosts to fall back on")
+                    self.report.warnings.append(f"{src.id}: detector failed, left out of this run: {why}")
+                    return None
+                rep.notes.append(f"detector failed ({why}); kept the {len(previous):,} hosts it listed before")
+                self.report.warnings.append(f"{src.id}: detector failed, kept its previous hosts: {why}")
+                return previous
             rep.how = "scanned"
             rep.notes += result.notes
             self.report.early = result.stats
@@ -239,7 +256,10 @@ class Builder:
         without its size-trusted sources, which is what the swing check compares
         while all of those sources are still there."""
         if build in NO_GATES:
-            return ""
+            # No size checks, but an empty list because a source is missing
+            # (the detector failed with nothing to fall back on) isn't published.
+            missing = [s.id for s in self.reg.feeding(build) if s.id not in present]
+            return f"no usable copy of {', '.join(missing)}" if missing else ""
         if len(hosts) < self.min_entries:
             return f"only {len(hosts)} entries (minimum {self.min_entries})"
         prev, n = state.build_counts.get(build), len(hosts)
@@ -342,8 +362,12 @@ class Builder:
             kept[sid] = ok
 
         if self.early:
-            self.early.confirm(self._other_feeds(kept, state))
-            self.early.save()
+            try:
+                self.early.confirm(self._other_feeds(kept, state))
+                self.early.save()
+            except Exception as exc:
+                self.report.warnings.append(f"early warning: couldn't save its state: "
+                                            f"{type(exc).__name__}: {exc}")
 
         for build in builds:
             rep = self.report.builds[build] = BuildReport(build, previous=state.build_counts.get(build))
